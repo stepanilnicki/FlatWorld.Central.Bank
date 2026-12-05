@@ -315,7 +315,6 @@ function setLanguage(value) {
 const locale = () => language === 'en' ? 'en-GB' : 'ru-RU';
 exports.locale = locale;
 exports.dictionary = {
-    "Beta 1: проверка перед официальным запуском.": "Beta 1: pre-release testing.",
     "Требуются права администратора.": "Administrator access required.",
     "Сохранение меняет настройки. При следующем запуске Cron просроченные закрытые публикации и сообщения могут быть удалены без восстановления.": "Saving changes the settings. At the next Cron run, expired closed posts and messages may be permanently deleted.",
     "Я понимаю последствия изменения сроков хранения": "I understand the consequences of changing retention periods",
@@ -325,14 +324,13 @@ exports.dictionary = {
     "Загрузить более ранние сообщения": "Load earlier messages",
     "Уведомление прочитано.": "Notification read.",
     "Сообщение отправлено.": "Message sent.",
-    "Тестовая облачная версия: все основные разделы подключены.": "Cloud preview: all main sections are connected.",
     "Обсудить в чате": "Discuss in chat",
     "Написать сообщение": "Send a message",
     "Не удалось связаться с сервером.": "Could not connect to the server.",
     "Нужен публичный ключ Supabase, не секретный.": "Use a Supabase public key, not a secret key.",
     "Предыдущая операция не подтверждена. Повтори её с теми же данными.": "The previous operation is unconfirmed. Retry it using the same details.",
     "Проверь введённые данные.": "Check the entered data.",
-    "Пароль: минимум 12 символов и не более 72 байт.": "Password: at least 12 characters and no more than 72 bytes.",
+    "Пароль: минимум 12 символов, до 72 байт, строчные и заглавные латинские буквы, цифра и специальный символ.": "Password: at least 12 characters, up to 72 bytes, with lowercase and uppercase Latin letters, a digit and a special character.",
     "Результат операции не подтверждён. Проверь данные перед повтором.": "Operation outcome is unconfirmed. Check the data before retrying.",
     "Локальный выход выполнен, но сервер не подтвердил завершение сессии.": "Signed out locally, but the server did not confirm session termination.",
     "Слишком много попыток входа. Попробуй позже.": "Too many sign-in attempts. Try again later.",
@@ -340,11 +338,8 @@ exports.dictionary = {
     "Из профиля можно открыть перевод, если действие доступно. Никнейм лидера не обязан совпадать с логином.": "You can start a transfer from the profile when allowed. The leader's nickname need not match the login.",
     "Создавать и закрывать счета, управлять балансами, паролями, флагами и заморозкой.": "Create and close accounts, manage balances, passwords, flags and freezes.",
     "Все изменения баланса фиксируются в реестре.": "All balance changes are recorded in the ledger.",
-    "Публичный ключ Supabase": "Supabase public key",
-    "Только sb_publishable_… или legacy anon key. Сохраняется в браузере.": "Only sb_publishable_… or legacy anon key. Saved in your browser.",
     "Не менее 12 символов": "At least 12 characters",
     "Облачная база данных": "Cloud database",
-    "Тестовая облачная версия: сообщения и уведомления пока не подключены.": "Cloud test build: messages and notifications are not connected yet.",
     "Цена или статус изменились. Откройте объявление заново.": "Price or status changed. Reopen the listing.",
     "Связь с сервером не подтверждена. Операции временно заблокированы.": "Server connection is unconfirmed. Operations are temporarily blocked.",
     "Обновить": "Refresh",
@@ -398,7 +393,7 @@ exports.dictionary = {
     "Что удаляется автоматически?": "What is cleaned up automatically?",
     "Реестр переносится в бессрочный архив. Просроченные активные публикации закрываются, завершённые удаляются по выбранному сроку; согласованные сделки сохраняются.": "Ledger entries move to a permanent archive. Expired active posts close; completed posts are removed after the selected period. Agreed deals remain.",
     "Личные сообщения могут храниться бессрочно или удаляться у обоих участников по сроку. Аккаунты и балансы очистка не затрагивает.": "Direct messages can be kept indefinitely or removed for both participants after the retention period. Accounts and balances are not affected.",
-    "Очистка выполняется на сервере каждый час, даже когда сайт закрыт. Изменение настроек не запускает очистку немедленно.": "In the local version, cleanup runs when the site opens and while it is running, not when the site is closed.",
+    "Очистка выполняется на сервере каждый час, даже когда сайт закрыт. Изменение настроек не запускает очистку немедленно.": "Cleanup runs hourly on the server, even when the site is closed. Saving settings does not run cleanup immediately.",
     "Как работает модерация?": "How does moderation work?",
     "FCB может открыть объявление для проверки и закрыть активную публикацию или согласованную сделку.": "FCB can open a post for review and close an active post or agreed deal.",
     "Закрытие неоплаченной сделки не переводит деньги. Для уже оплаченных операций история сохраняется в реестре.": "Closing an unpaid deal does not move money. Completed payments remain in the ledger.",
@@ -1023,6 +1018,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.clearReadNotifications = exports.markAllNotificationsRead = exports.markNotificationRead = exports.unreadNotifications = exports.notificationsFor = exports.deleteMessage = exports.deleteChat = exports.archiveChat = exports.markMessagesRead = exports.sendMessage = exports.messagesWith = exports.isChatArchived = exports.unreadMessages = exports.messageThreads = exports.chatIdentity = exports.chatPeers = exports.setFavorite = exports.deleteComment = exports.addComment = exports.closePost = exports.payPost = exports.buyPost = exports.rejectOffer = exports.acceptOffer = exports.counterOffer = exports.sendOffer = exports.categories = exports.forceDividends = exports.invest = exports.weeklyIncome = exports.SECTORS = exports.resetPassword = exports.createAccount = exports.deleteCountry = exports.freeze = exports.setFlag = exports.updateProfile = exports.adjust = exports.transfer = exports.countryDirectory = exports.countryProfile = exports.countryRanking = exports.archivedLedger = exports.visibleLedger = exports.country = exports.identity = exports.key = exports.when = exports.fmt = exports.MAX = void 0;
 exports.RETENTION_DAYS = void 0;
 exports.validateFlag = validateFlag;
+exports.validatePassword = validatePassword;
 exports.createPost = createPost;
 exports.setRetention = setRetention;
 // Display-only helpers and server command descriptors; no local financial mutations.
@@ -1066,9 +1062,12 @@ const freeze = (d, id, target, frozen) => rpc('fcb_admin_set_frozen', { p_accoun
 exports.freeze = freeze;
 const deleteCountry = (d, id, f) => rpc('fcb_admin_close_country', { p_account_id: f.id, p_disposition: f.disposition, p_confirmation: f.confirmation, p_expected_balance: f.expectedBalance });
 exports.deleteCountry = deleteCountry;
-const createAccount = (d, id, f) => edge({ action: 'create_country', login: f.login, country: f.country, balance: amount(f.balance), flag: validateFlag(f.flag), password: f.password });
+// Match the configured password composition and size before sending account creation/reset.
+function validatePassword(v) { if (typeof v !== 'string' || v.length < 12 || new TextEncoder().encode(v).length > 72 || !/[a-z]/.test(v) || !/[A-Z]/.test(v) || !/[0-9]/.test(v) || !Array.from(v).some(c => { const n = c.charCodeAt(0); return n >= 33 && n <= 47 || n >= 58 && n <= 64 || n >= 91 && n <= 96 || n >= 123 && n <= 126; }))
+    throw Error('FCB_PASSWORD_POLICY'); return v; }
+const createAccount = (d, id, f) => edge({ action: 'create_country', login: f.login, country: f.country, balance: amount(f.balance), flag: validateFlag(f.flag), password: validatePassword(f.password) });
 exports.createAccount = createAccount;
-const resetPassword = (d, id, target, password) => edge({ action: 'reset_password', accountId: target, password });
+const resetPassword = (d, id, target, password) => edge({ action: 'reset_password', accountId: target, password: validatePassword(password) });
 exports.resetPassword = resetPassword;
 // Investment previews are display-only. All deposits and payouts are executed by PostgreSQL.
 exports.SECTORS = Object.freeze({ industry: { name: 'Промышленность', min: 1000 }, infrastructure: { name: 'Инфраструктура', min: 10000 }, urban: { name: 'Градостроительство', min: 25000 } });
@@ -1160,12 +1159,13 @@ function setRetention(db, id, r) {
 },"./repository.js":function(require,module,exports){
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.CloudRepository = exports.RETENTION_DAYS = exports.PROJECT = void 0;
+exports.CloudRepository = exports.RETENTION_DAYS = exports.PUBLISHABLE_KEY = exports.PROJECT = void 0;
 exports.publicKey = publicKey;
 exports.validRetention = validRetention;
-// FCB 7.0.3 beta 1: only authenticated server operations. No local bank database.
+// FCB 7.0: only authenticated server operations. No local bank database.
 exports.PROJECT = 'https://sfdebpnjgmuhtiilggpm.supabase.co';
-const KEY = 'fcb.cloud.public.v1', SESSION = 'fcb.cloud.session.v1';
+exports.PUBLISHABLE_KEY = 'sb_publishable_QgIIEk_d-JVi8SRS2I8Ghw_zWMtSw4m';
+const SESSION = 'fcb.cloud.session.v1';
 function publicKey(k) { if (/^sb_publishable_[A-Za-z0-9_-]+$/.test(k))
     return true; try {
     const s = k.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
@@ -1183,9 +1183,7 @@ catch {
 exports.RETENTION_DAYS = Object.freeze([null, 7, 14, 30, 60, 90]);
 function validRetention(r) { return !!r && typeof r.enabled === 'boolean' && ['ledgerDays', 'activeDays', 'closedDays', 'messageDays'].every(k => exports.RETENTION_DAYS.includes(r[k])); }
 class CloudRepository {
-    constructor(fetcher = globalThis.fetch.bind(globalThis)) { this.fetcher = fetcher; this.key = storage('localStorage', 'getItem', KEY) || ''; this.session = null; this.epoch = 0; this.refreshing = null; }
-    setKey(k) { k = k.trim(); if (!publicKey(k))
-        throw Error('FCB_PUBLIC_KEY_REQUIRED'); this.key = k; storage('localStorage', 'setItem', KEY, k); }
+    constructor(fetcher = globalThis.fetch.bind(globalThis)) { this.fetcher = fetcher; this.key = exports.PUBLISHABLE_KEY; this.session = null; this.epoch = 0; this.refreshing = null; }
     save(s) { if (!s || typeof s.access_token !== 'string' || typeof s.refresh_token !== 'string' || !Number.isFinite(s.expires_at ?? (Date.now() / 1000 + s.expires_in)))
         throw Error('FCB_INVALID_SESSION'); this.session = { access_token: s.access_token, refresh_token: s.refresh_token, expires_at: s.expires_at ?? Math.floor(Date.now() / 1000 + s.expires_in) }; storage('sessionStorage', 'setItem', SESSION, JSON.stringify(this.session)); }
     clear() { this.epoch++; this.session = null; this.refreshing = null; storage('sessionStorage', 'removeItem', SESSION); }
@@ -1394,7 +1392,7 @@ function Field({ label, children, hint }) { return react_1.default.createElement
 function Status({ frozen }) { return react_1.default.createElement("span", { className: 'tag ' + (frozen ? 'bad' : 'good') },
     react_1.default.createElement("i", null),
     frozen ? (0, i18n_js_1.t)("Заморожен") : (0, i18n_js_1.t)("Активен")); }
-const errorText = { FCB_INVALID_RETENTION: "Некорректные сроки хранения.", FCB_ADMIN_REQUIRED: "Требуются права администратора.", FCB_OFFER_CHANGED: "Цена или статус изменились. Откройте объявление заново.", FCB_POST_NOT_OPEN: "Публикация уже закрыта или находится в сделке.", FCB_POST_NOT_FOUND: "Публикация не найдена.", FCB_OFFER_ALREADY_PENDING: "У вас уже есть открытое предложение.", FCB_ALREADY_PAID: "Сделка уже оплачена.", FCB_OFFER_UNAVAILABLE: "Предложение недоступно.", FCB_INVESTMENT_SLOT_USED: 'Инвестиционный слот уже занят.', FCB_INVALID_CREDENTIALS: 'Неверный логин или пароль.', FCB_NETWORK_ERROR: 'Не удалось связаться с сервером.', FCB_PUBLIC_KEY_REQUIRED: 'Нужен публичный ключ Supabase, не секретный.', FCB_PENDING_REQUEST: 'Предыдущая операция не подтверждена. Повтори её с теми же данными.', FCB_ACCOUNT_FROZEN: 'Счёт заморожен.', FCB_INSUFFICIENT_FUNDS: 'Недостаточно доступных средств.', FCB_INVALID_INPUT: 'Проверь введённые данные.', FCB_PASSWORD_POLICY: 'Пароль: минимум 12 символов и не более 72 байт.', FCB_ACCOUNT_ALREADY_EXISTS: 'Логин или название страны уже используется.', FCB_PENDING_DEAL: 'Сначала завершите или отмените согласованные сделки государства.', FCB_OPERATION_UNCERTAIN: 'Результат операции не подтверждён. Проверь данные перед повтором.', FCB_LOGOUT_UNCONFIRMED: 'Локальный выход выполнен, но сервер не подтвердил завершение сессии.', FCB_RATE_LIMITED: 'Слишком много попыток входа. Попробуй позже.' };
+const errorText = { FCB_INVALID_RETENTION: "Некорректные сроки хранения.", FCB_ADMIN_REQUIRED: "Требуются права администратора.", FCB_OFFER_CHANGED: "Цена или статус изменились. Откройте объявление заново.", FCB_POST_NOT_OPEN: "Публикация уже закрыта или находится в сделке.", FCB_POST_NOT_FOUND: "Публикация не найдена.", FCB_OFFER_ALREADY_PENDING: "У вас уже есть открытое предложение.", FCB_ALREADY_PAID: "Сделка уже оплачена.", FCB_OFFER_UNAVAILABLE: "Предложение недоступно.", FCB_INVESTMENT_SLOT_USED: 'Инвестиционный слот уже занят.', FCB_INVALID_CREDENTIALS: 'Неверный логин или пароль.', FCB_NETWORK_ERROR: 'Не удалось связаться с сервером.', FCB_PUBLIC_KEY_REQUIRED: 'Нужен публичный ключ Supabase, не секретный.', FCB_PENDING_REQUEST: 'Предыдущая операция не подтверждена. Повтори её с теми же данными.', FCB_ACCOUNT_FROZEN: 'Счёт заморожен.', FCB_INSUFFICIENT_FUNDS: 'Недостаточно доступных средств.', FCB_INVALID_INPUT: 'Проверь введённые данные.', FCB_PASSWORD_POLICY: 'Пароль: минимум 12 символов, до 72 байт, строчные и заглавные латинские буквы, цифра и специальный символ.', FCB_ACCOUNT_ALREADY_EXISTS: 'Логин или название страны уже используется.', FCB_PENDING_DEAL: 'Сначала завершите или отмените согласованные сделки государства.', FCB_OPERATION_UNCERTAIN: 'Результат операции не подтверждён. Проверь данные перед повтором.', FCB_LOGOUT_UNCONFIRMED: 'Локальный выход выполнен, но сервер не подтвердил завершение сессии.', FCB_RATE_LIMITED: 'Слишком много попыток входа. Попробуй позже.' };
 function Empty({ title, description }) { return react_1.default.createElement("div", { className: "empty" },
     react_1.default.createElement("div", { className: "empty-icon" },
         react_1.default.createElement(lucide_react_1.Inbox, { size: 24 })),
@@ -1438,7 +1436,7 @@ class HelpHeading extends react_1.default.Component {
 class App extends react_1.default.Component {
     constructor() {
         super(...arguments);
-        this.state = { publicKey: repo.key, cloudError: "", ready: false, language: (0, i18n_js_1.getLanguage)(), db: null, userId: null, tab: 'dashboard', fields: { ...newFields }, login: '', password: '', showPassword: false, busy: false, bootError: '', toast: null, modal: null, search: '', filter: 'all', marketStatus: 'all', mobile: false, archiveView: false, profileId: null, investmentAmounts: {}, chatPeer: null, chatDraft: '', chatSearch: '', chatArchived: false, chatLimit: 100, noticeCategory: 'all', noticeUnread: false };
+        this.state = { cloudError: "", ready: false, language: (0, i18n_js_1.getLanguage)(), db: null, userId: null, tab: 'dashboard', fields: { ...newFields }, login: '', password: '', showPassword: false, busy: false, bootError: '', toast: null, modal: null, search: '', filter: 'all', marketStatus: 'all', mobile: false, archiveView: false, profileId: null, investmentAmounts: {}, chatPeer: null, chatDraft: '', chatSearch: '', chatArchived: false, chatLimit: 100, noticeCategory: 'all', noticeUnread: false };
         this.boot = async () => { try {
             if (await repo.restore()) {
                 const db = await repo.read();
@@ -1479,7 +1477,6 @@ class App extends react_1.default.Component {
         } };
         this.login = async (e) => { e.preventDefault(); if (this.pending || !this.state.ready)
             return; this.pending = true; this.setState({ busy: true }); try {
-            repo.setKey(this.state.publicKey);
             await repo.login(this.state.login, this.state.password);
             const db = await repo.read();
             this.setState({ db, userId: db.me.id, tab: db.me.role === 'admin' ? 'admin' : 'dashboard', login: '', password: '', showPassword: false, chatPeer: null, chatDraft: '', chatSearch: '', chatArchived: false, chatLimit: 100, cloudError: '' });
@@ -1663,8 +1660,6 @@ class App extends react_1.default.Component {
                 react_1.default.createElement("h2", null, (0, i18n_js_1.t)("Вход в FCB")),
                 react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Войдите в личный кабинет своего государства.")),
                 s.bootError ? react_1.default.createElement("div", { className: "notice danger" }, (0, i18n_js_1.t)(s.bootError)) : react_1.default.createElement("form", { onSubmit: this.login },
-                    react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Публичный ключ Supabase"), hint: (0, i18n_js_1.t)("Только sb_publishable_… или legacy anon key. Сохраняется в браузере.") },
-                        react_1.default.createElement("input", { required: true, spellCheck: false, autoComplete: "off", value: s.publicKey, onChange: e => this.setState({ publicKey: e.target.value }) })),
                     react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Никнейм / Страна") },
                         react_1.default.createElement("input", { required: true, autoComplete: "username", placeholder: (0, i18n_js_1.t)("Введите логин"), value: s.login, onChange: e => this.setState({ login: e.target.value }) })),
                     react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Пароль") },
@@ -2458,7 +2453,7 @@ class App extends react_1.default.Component {
             case 'account': return [(0, i18n_js_1.t)("Новый аккаунт государства"), react_1.default.createElement("form", { onSubmit: async (e) => { e.preventDefault(); if (this.state.busy || this.state.flagLoading)
                         return; await this.act((d, id) => B.createAccount(d, id, f), (0, i18n_js_1.t)("Аккаунт создан.")); } },
                     react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Логин") }, this.input('login', { required: true, maxLength: 40, autoComplete: 'off', placeholder: 'CountryC' })),
-                    react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Пароль"), hint: (0, i18n_js_1.t)("Не менее 12 символов") }, this.input('password', { required: true, minLength: 12, maxLength: 72, type: 'password', autoComplete: 'new-password' })),
+                    react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Пароль"), hint: (0, i18n_js_1.t)("Пароль: минимум 12 символов, до 72 байт, строчные и заглавные латинские буквы, цифра и специальный символ.") }, this.input('password', { required: true, minLength: 12, maxLength: 72, type: 'password', autoComplete: 'new-password' })),
                     react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Название страны") }, this.input('country', { required: true, maxLength: 80, placeholder: (0, i18n_js_1.t)("Название государства") })),
                     this.flagPicker(),
                     react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Стартовый капитал (f$)") }, this.input('balance', { required: true, type: 'number', min: 0, max: B.MAX, step: 1 })),
@@ -2473,7 +2468,7 @@ class App extends react_1.default.Component {
             case 'password': return [(0, i18n_js_1.t)("Смена пароля"), react_1.default.createElement("form", { onSubmit: async (e) => { e.preventDefault(); if (this.state.busy)
                         return; await this.act((d, id) => B.resetPassword(d, id, a.id, f.password), (0, i18n_js_1.t)("Пароль изменён.")); } },
                     info((0, i18n_js_1.t)("Счёт"), a.country),
-                    react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Новый пароль") }, this.input('password', { required: true, minLength: 12, maxLength: 72, type: 'password', autoComplete: 'new-password' })),
+                    react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Новый пароль"), hint: (0, i18n_js_1.t)("Пароль: минимум 12 символов, до 72 байт, строчные и заглавные латинские буквы, цифра и специальный символ.") }, this.input('password', { required: true, minLength: 12, maxLength: 72, type: 'password', autoComplete: 'new-password' })),
                     react_1.default.createElement("div", { className: "modal-actions" },
                         react_1.default.createElement(Button, { type: "button", kind: "secondary", onClick: this.close }, (0, i18n_js_1.t)("Отмена")),
                         react_1.default.createElement(Button, { disabled: this.state.busy }, (0, i18n_js_1.t)("Сохранить пароль"))))];
@@ -2583,7 +2578,7 @@ class App extends react_1.default.Component {
                 react_1.default.createElement("div", { className: "network" },
                     react_1.default.createElement("span", { className: "live-dot" }),
                     react_1.default.createElement("div", null,
-                        react_1.default.createElement("strong", null, "FCB Cloud \u00B7 Beta 1"),
+                        react_1.default.createElement("strong", null, "FCB Cloud"),
                         react_1.default.createElement("small", null, (0, i18n_js_1.t)("Облачная база данных")))),
                 react_1.default.createElement("div", { className: "profile" },
                     react_1.default.createElement(Avatar, { account: me }),
@@ -2626,10 +2621,6 @@ class App extends react_1.default.Component {
                     react_1.default.createElement("div", { className: "page-date" },
                         react_1.default.createElement(lucide_react_1.Clock, { size: 16 }),
                         new Intl.DateTimeFormat((0, i18n_js_1.locale)(), { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date()))),
-                react_1.default.createElement("div", { className: "notice", style: { marginBottom: 16 } },
-                    (0, i18n_js_1.t)("Beta 1: проверка перед официальным запуском."),
-                    " ",
-                    react_1.default.createElement("button", { className: "btn secondary", disabled: s.busy, onClick: this.refreshCloud }, (0, i18n_js_1.t)("Обновить"))),
                 s.cloudError && react_1.default.createElement("div", { className: "notice danger" },
                     (0, i18n_js_1.t)("Связь с сервером не подтверждена. Операции временно заблокированы."),
                     " \u00B7 ",
