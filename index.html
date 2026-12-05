@@ -315,6 +315,44 @@ function setLanguage(value) {
 const locale = () => language === 'en' ? 'en-GB' : 'ru-RU';
 exports.locale = locale;
 exports.dictionary = {
+    "Beta 1: проверка перед официальным запуском.": "Beta 1: pre-release testing.",
+    "Требуются права администратора.": "Administrator access required.",
+    "Сохранение меняет настройки. При следующем запуске Cron просроченные закрытые публикации и сообщения могут быть удалены без восстановления.": "Saving changes the settings. At the next Cron run, expired closed posts and messages may be permanently deleted.",
+    "Я понимаю последствия изменения сроков хранения": "I understand the consequences of changing retention periods",
+    "Очистка выполняется на сервере каждый час, даже когда сайт закрыт. Изменение настроек не запускает очистку немедленно.": "Cleanup runs on the server hourly, even when the site is closed. Saving settings does not run cleanup immediately.",
+    "Сообщения хранятся на сервере и доступны участникам диалога. Не отправляйте пароли и личные данные.": "Messages are stored on the server and available to chat participants. Do not send passwords or personal information.",
+    "Загрузка сообщений…": "Loading messages…",
+    "Загрузить более ранние сообщения": "Load earlier messages",
+    "Уведомление прочитано.": "Notification read.",
+    "Сообщение отправлено.": "Message sent.",
+    "Тестовая облачная версия: все основные разделы подключены.": "Cloud preview: all main sections are connected.",
+    "Обсудить в чате": "Discuss in chat",
+    "Написать сообщение": "Send a message",
+    "Не удалось связаться с сервером.": "Could not connect to the server.",
+    "Нужен публичный ключ Supabase, не секретный.": "Use a Supabase public key, not a secret key.",
+    "Предыдущая операция не подтверждена. Повтори её с теми же данными.": "The previous operation is unconfirmed. Retry it using the same details.",
+    "Проверь введённые данные.": "Check the entered data.",
+    "Пароль: минимум 12 символов и не более 72 байт.": "Password: at least 12 characters and no more than 72 bytes.",
+    "Результат операции не подтверждён. Проверь данные перед повтором.": "Operation outcome is unconfirmed. Check the data before retrying.",
+    "Локальный выход выполнен, но сервер не подтвердил завершение сессии.": "Signed out locally, but the server did not confirm session termination.",
+    "Слишком много попыток входа. Попробуй позже.": "Too many sign-in attempts. Try again later.",
+    "В профиле страны доступны флаг, публичный никнейм лидера, описание и статус счёта.": "Country profiles show flags, public leader names, descriptions and account status.",
+    "Из профиля можно открыть перевод, если действие доступно. Никнейм лидера не обязан совпадать с логином.": "You can start a transfer from the profile when allowed. The leader's nickname need not match the login.",
+    "Создавать и закрывать счета, управлять балансами, паролями, флагами и заморозкой.": "Create and close accounts, manage balances, passwords, flags and freezes.",
+    "Все изменения баланса фиксируются в реестре.": "All balance changes are recorded in the ledger.",
+    "Публичный ключ Supabase": "Supabase public key",
+    "Только sb_publishable_… или legacy anon key. Сохраняется в браузере.": "Only sb_publishable_… or legacy anon key. Saved in your browser.",
+    "Не менее 12 символов": "At least 12 characters",
+    "Облачная база данных": "Cloud database",
+    "Тестовая облачная версия: сообщения и уведомления пока не подключены.": "Cloud test build: messages and notifications are not connected yet.",
+    "Цена или статус изменились. Откройте объявление заново.": "Price or status changed. Reopen the listing.",
+    "Связь с сервером не подтверждена. Операции временно заблокированы.": "Server connection is unconfirmed. Operations are temporarily blocked.",
+    "Обновить": "Refresh",
+    "Доступный реестр · без эмиссии": "Available ledger · excluding issuance",
+    "Доступный реестр": "Available ledger",
+    "Только средства на счетах государств": "Country balances only",
+    "Создавайте счета государств и управляйте капиталом.": "Create country accounts and manage capital.",
+    "Идёт обновление. Повтори действие.": "Refreshing. Please retry the action.",
     "Справка": "Help",
     "Закрыть подсказку": "Close help",
     "Как работает счёт?": "How does your account work?",
@@ -344,7 +382,7 @@ exports.dictionary = {
     "Как работают сообщения?": "How do messages work?",
     "Одна галочка означает отправку, две — прочтение. Архив скрывает чат только у вас; новое сообщение возвращает его в список.": "One check means sent, two mean read. Archiving hides the chat for you; a new message returns it to the list.",
     "Удаление у себя не влияет на собеседника. Удалить сообщение у всех может только его автор. FCB может установить общий срок хранения.": "Deleting for yourself does not affect the other participant. Only the sender can delete a message for everyone. FCB can set a shared retention period.",
-    "Пока используется локальное хранилище, настоящей конфиденциальности и синхронизации между устройствами нет.": "While local storage is used, there is no true confidentiality or cross-device sync.",
+    "Переписка синхронизируется через сервер. Доступ через приложение есть только у участников; сквозного шифрования нет.": "Messages sync through the server. Only participants have access through the app; there is no end-to-end encryption.",
     "Как работают уведомления?": "How do notifications work?",
     "Здесь появляются события банка, Market, переписок, инвестиций и системных изменений. Из уведомления можно перейти к связанному разделу.": "Bank, Market, chat, investment and system events appear here. Notifications can open related sections.",
     "Хранятся последние 200 уведомлений аккаунта. Очистка прочитанных не удаляет сами операции, сделки или сообщения.": "The last 200 notifications per account are kept. Clearing read notifications does not remove transactions, deals or messages.",
@@ -360,7 +398,7 @@ exports.dictionary = {
     "Что удаляется автоматически?": "What is cleaned up automatically?",
     "Реестр переносится в бессрочный архив. Просроченные активные публикации закрываются, завершённые удаляются по выбранному сроку; согласованные сделки сохраняются.": "Ledger entries move to a permanent archive. Expired active posts close; completed posts are removed after the selected period. Agreed deals remain.",
     "Личные сообщения могут храниться бессрочно или удаляться у обоих участников по сроку. Аккаунты и балансы очистка не затрагивает.": "Direct messages can be kept indefinitely or removed for both participants after the retention period. Accounts and balances are not affected.",
-    "В локальной версии проверка выполняется при открытии сайта и во время его работы, а не на закрытом сайте.": "In the local version, cleanup runs when the site opens and while it is running, not when the site is closed.",
+    "Очистка выполняется на сервере каждый час, даже когда сайт закрыт. Изменение настроек не запускает очистку немедленно.": "In the local version, cleanup runs when the site opens and while it is running, not when the site is closed.",
     "Как работает модерация?": "How does moderation work?",
     "FCB может открыть объявление для проверки и закрыть активную публикацию или согласованную сделку.": "FCB can open a post for review and close an active post or agreed deal.",
     "Закрытие неоплаченной сделки не переводит деньги. Для уже оплаченных операций история сохраняется в реестре.": "Closing an unpaid deal does not move money. Completed payments remain in the ledger.",
@@ -932,8 +970,8 @@ exports.helpTopics = {
     ],
     "countries": [
         "Что видно в каталоге?",
-        "В профиле страны доступны флаг, публичный никнейм лидера, описание, статус счёта и публикации.",
-        "Из профиля можно открыть чат или перевод, если действие доступно. Никнейм лидера не обязан совпадать с логином."
+        "В профиле страны доступны флаг, публичный никнейм лидера, описание и статус счёта.",
+        "Из профиля можно открыть перевод, если действие доступно. Никнейм лидера не обязан совпадать с логином."
     ],
     "myProfile": [
         "Как редактировать профиль?",
@@ -944,7 +982,7 @@ exports.helpTopics = {
         "Как работают сообщения?",
         "Одна галочка означает отправку, две — прочтение. Архив скрывает чат только у вас; новое сообщение возвращает его в список.",
         "Удаление у себя не влияет на собеседника. Удалить сообщение у всех может только его автор. FCB может установить общий срок хранения.",
-        "Пока используется локальное хранилище, настоящей конфиденциальности и синхронизации между устройствами нет."
+        "Переписка синхронизируется через сервер. Доступ через приложение есть только у участников; сквозного шифрования нет."
     ],
     "notifications": [
         "Как работают уведомления?",
@@ -953,8 +991,8 @@ exports.helpTopics = {
     ],
     "admin": [
         "Что может администратор FCB?",
-        "Создавать и закрывать счета, управлять балансами, паролями, флагами и заморозкой, модерировать Market.",
-        "Также здесь настраиваются сроки хранения и выплаты дивидендов. Все изменения баланса фиксируются в реестре."
+        "Создавать и закрывать счета, управлять балансами, паролями, флагами и заморозкой.",
+        "Все изменения баланса фиксируются в реестре."
     ],
     "accounts": [
         "Управление счетами",
@@ -970,7 +1008,7 @@ exports.helpTopics = {
         "Что удаляется автоматически?",
         "Реестр переносится в бессрочный архив. Просроченные активные публикации закрываются, завершённые удаляются по выбранному сроку; согласованные сделки сохраняются.",
         "Личные сообщения могут храниться бессрочно или удаляться у обоих участников по сроку. Аккаунты и балансы очистка не затрагивает.",
-        "В локальной версии проверка выполняется при открытии сайта и во время его работы, а не на закрытом сайте."
+        "Очистка выполняется на сервере каждый час, даже когда сайт закрыт. Изменение настроек не запускает очистку немедленно."
     ],
     "moderation": [
         "Как работает модерация?",
@@ -982,569 +1020,289 @@ exports.helpTopics = {
 },"./bank.js":function(require,module,exports){
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.notificationCategories = exports.visibleLedger = exports.weeklyIncome = exports.SECTORS = exports.INVEST_RATE = exports.WEEK = exports.DEFAULT_RETENTION = exports.RETENTION_DAYS = exports.categories = exports.country = exports.identity = exports.required = exports.money = exports.uid = exports.key = exports.when = exports.fmt = exports.MAX = exports.SESSION_KEY = exports.DB_KEY = void 0;
-exports.account = account;
-exports.transfer = transfer;
-exports.createAccount = createAccount;
-exports.adjust = adjust;
-exports.freeze = freeze;
-exports.resetPassword = resetPassword;
-exports.deletionBlocked = deletionBlocked;
-exports.deleteCountry = deleteCountry;
+exports.clearReadNotifications = exports.markAllNotificationsRead = exports.markNotificationRead = exports.unreadNotifications = exports.notificationsFor = exports.deleteMessage = exports.deleteChat = exports.archiveChat = exports.markMessagesRead = exports.sendMessage = exports.messagesWith = exports.isChatArchived = exports.unreadMessages = exports.messageThreads = exports.chatIdentity = exports.chatPeers = exports.setFavorite = exports.deleteComment = exports.addComment = exports.closePost = exports.payPost = exports.buyPost = exports.rejectOffer = exports.acceptOffer = exports.counterOffer = exports.sendOffer = exports.categories = exports.forceDividends = exports.invest = exports.weeklyIncome = exports.SECTORS = exports.resetPassword = exports.createAccount = exports.deleteCountry = exports.freeze = exports.setFlag = exports.updateProfile = exports.adjust = exports.transfer = exports.countryDirectory = exports.countryProfile = exports.countryRanking = exports.archivedLedger = exports.visibleLedger = exports.country = exports.identity = exports.key = exports.when = exports.fmt = exports.MAX = void 0;
+exports.RETENTION_DAYS = void 0;
 exports.validateFlag = validateFlag;
-exports.setFlag = setFlag;
-exports.upgradeFlags = upgradeFlags;
-exports.upgradeProfiles = upgradeProfiles;
-exports.updateProfile = updateProfile;
-exports.countryProfile = countryProfile;
-exports.countryDirectory = countryDirectory;
-exports.countryRanking = countryRanking;
-exports.makeCredential = makeCredential;
-exports.authenticate = authenticate;
-exports.seed = seed;
-exports.upgradeMarket = upgradeMarket;
 exports.createPost = createPost;
-exports.addComment = addComment;
-exports.deleteComment = deleteComment;
-exports.toggleFavorite = toggleFavorite;
-exports.sendOffer = sendOffer;
-exports.counterOffer = counterOffer;
-exports.rejectOffer = rejectOffer;
-exports.acceptOffer = acceptOffer;
-exports.buyPost = buyPost;
-exports.payPost = payPost;
-exports.closePost = closePost;
-exports.upgradeRetention = upgradeRetention;
 exports.setRetention = setRetention;
-exports.archivedLedger = archivedLedger;
-exports.cleanupRetention = cleanupRetention;
-exports.invest = invest;
-exports.investmentDetails = investmentDetails;
-exports.investmentStats = investmentStats;
-exports.payDividends = payDividends;
-exports.forceDividends = forceDividends;
-exports.upgradeMessages = upgradeMessages;
-exports.sendMessage = sendMessage;
-exports.messagesWith = messagesWith;
-exports.unreadMessages = unreadMessages;
-exports.messageThreads = messageThreads;
-exports.markMessagesRead = markMessagesRead;
-exports.isChatArchived = isChatArchived;
-exports.archiveChat = archiveChat;
-exports.deleteMessage = deleteMessage;
-exports.deleteChat = deleteChat;
-exports.upgradeNotifications = upgradeNotifications;
-exports.notificationsFor = notificationsFor;
-exports.unreadNotifications = unreadNotifications;
-exports.markNotificationRead = markNotificationRead;
-exports.markAllNotificationsRead = markAllNotificationsRead;
-exports.clearReadNotifications = clearReadNotifications;
+// Display-only helpers and server command descriptors; no local financial mutations.
 const i18n_js_1 = require("./i18n.js");
-// Domain layer: pure mutations on a private draft. A repository commits only on success.
-exports.DB_KEY = 'fcb.flatworld.v1';
-exports.SESSION_KEY = 'fcb.session.v1';
 exports.MAX = 1000000000000;
 const fmt = n => new Intl.NumberFormat((0, i18n_js_1.locale)(), { maximumFractionDigits: 0 }).format(n) + ' f$';
 exports.fmt = fmt;
-const when = t => new Intl.DateTimeFormat((0, i18n_js_1.locale)(), { dateStyle: 'short', timeStyle: 'short' }).format(new Date(t));
+const when = v => new Intl.DateTimeFormat((0, i18n_js_1.locale)(), { dateStyle: 'short', timeStyle: 'short' }).format(new Date(v));
 exports.when = when;
 const key = s => String(s ?? '').trim().toLowerCase();
 exports.key = key;
-const fail = m => { throw new Error(m); };
-const uid = () => globalThis.crypto?.randomUUID?.() ?? Date.now().toString(36) + Math.random().toString(36).slice(2);
-exports.uid = uid;
-const money = (v, zero = false) => { if (String(v).trim() === '' || !Number.isSafeInteger(Number(v)) || Number(v) < (zero ? 0 : 1) || Number(v) > exports.MAX)
-    fail('Введите целую сумму в допустимом диапазоне.'); return Number(v); };
-exports.money = money;
-const required = (v, label, max = 160) => { const s = String(v ?? '').trim(); if (!s || s.length > max)
-    fail(`${label}: от 1 до ${max} символов.`); return s; };
-exports.required = required;
-function account(db, id) { const a = db.accounts.find(a => a.id === id); if (!a)
-    fail('Счёт не найден.'); return a; }
-function admin(db, id) { const a = account(db, id); if (a.role !== 'admin')
-    fail('Недостаточно прав.'); return a; }
-function leader(db, id) { const a = account(db, id); if (a.role !== 'leader')
-    fail('Операция доступна только лидеру.'); return a; }
-function active(a) { if (a.frozen)
-    fail(`Счёт «${a.country}» заморожен.`); }
-const identity = (db, id) => db.accounts.find(a => a.id === id) || (db.deletedCountries ?? []).find(a => a.id === id);
+const identity = (db, id) => db.accounts.find(a => a.id === id) || db.deletedCountries.find(a => a.id === id);
 exports.identity = identity;
 const country = (db, id) => id ? (0, exports.identity)(db, id)?.country ?? (0, i18n_js_1.t)('Неизвестный счёт') : (0, i18n_js_1.t)('FCB · Эмиссия');
 exports.country = country;
-function record(db, from, to, amount, purpose, kind, now = Date.now()) { const tx = { id: (0, exports.uid)(), from, to, amount, purpose, kind, time: new Date(now).toISOString() }; db.transactions.unshift(tx); if (kind === 'transfer')
-    pushNotification(db, to, 'transfer', { peer: from, amount }, now);
-else if (kind === 'dividend')
-    pushNotification(db, to, 'dividend', { amount }, now);
-else if (kind === 'issue' && purpose !== 'Начальный капитал')
-    pushNotification(db, to, 'credit', { amount }, now);
-else if (kind === 'debit')
-    pushNotification(db, from, 'debit', { amount }, now); }
-function move(db, from, to, amount, purpose, kind = 'transfer') {
-    const a = account(db, from), b = account(db, to);
-    active(a);
-    active(b);
-    if (from === to)
-        fail('Нельзя переводить самому себе.');
-    if (a.balance < amount)
-        fail('Недостаточно доступных средств.');
-    if (b.balance + amount > exports.MAX)
-        fail('Превышен лимит баланса получателя.');
-    a.balance -= amount;
-    b.balance += amount;
-    record(db, from, to, amount, purpose, kind);
-}
-function transfer(db, actor, { to, amount, purpose }) { leader(db, actor); leader(db, to); move(db, actor, to, (0, exports.money)(amount), (0, exports.required)(purpose, 'Назначение платежа', 240)); }
-function createAccount(db, actor, { login, country: countryName, credential, balance, flag = '' }) {
-    admin(db, actor);
-    login = (0, exports.required)(login, 'Логин', 40);
-    countryName = (0, exports.required)(countryName, 'Название страны', 80);
-    const aliases = [(0, exports.key)(login), (0, exports.key)(countryName)];
-    if (db.accounts.some(a => aliases.includes((0, exports.key)(a.login)) || aliases.includes((0, exports.key)(a.country))))
-        fail('Логин или название страны уже используется.');
-    if (!credential?.hash || !credential?.salt)
-        fail('Пароль не задан.');
-    const amount = (0, exports.money)(balance, true);
-    const a = { id: (0, exports.uid)(), login, country: countryName, credential, balance: amount, role: 'leader', frozen: false, flag: validateFlag(flag), createdAt: new Date().toISOString(), profile: { leaderName: '', description: '' } };
-    db.accounts.push(a);
-    if (amount)
-        record(db, null, a.id, amount, 'Начальный капитал', 'issue');
-    return a;
-}
-function adjust(db, actor, { id, amount, direction, purpose }) { admin(db, actor); const a = account(db, id); const sum = (0, exports.money)(amount); const note = (0, exports.required)(purpose, 'Причина операции', 240); if (direction !== 'plus' && direction !== 'minus')
-    fail('Некорректное направление.'); if (direction === 'minus' && a.balance < sum)
-    fail('Недостаточно средств для списания.'); if (direction === 'plus' && a.balance + sum > exports.MAX)
-    fail('Превышен лимит баланса.'); a.balance += direction === 'plus' ? sum : -sum; record(db, direction === 'plus' ? null : id, direction === 'plus' ? id : null, sum, note, direction === 'plus' ? 'issue' : 'debit'); }
-function freeze(db, actor, id, now = Date.now()) { admin(db, actor); const a = leader(db, id); if (a.frozen) {
-    for (const slot of Object.values(a.investmentSlots ?? {})) {
-        if (Number.isFinite(slot.pausedAt)) {
-            slot.nextDue += Math.max(0, now - slot.pausedAt);
-            delete slot.pausedAt;
-        }
-    }
-}
-else {
-    for (const slot of Object.values(a.investmentSlots ?? {}))
-        slot.pausedAt = now;
-} a.frozen = !a.frozen; pushNotification(db, id, a.frozen ? 'frozen' : 'unfrozen', {}, now); }
-function resetPassword(db, actor, id, credential) { admin(db, actor); if (!credential?.hash || !credential?.salt)
-    fail('Пароль не задан.'); account(db, id).credential = credential; pushNotification(db, id, 'password', {}); }
-// Account closure preserves historical identity, but never credentials or spendable balance.
-function deletionBlocked(db, id) { return db.market.posts.some(p => p.status === 'agreed' && (p.owner === id || p.deal?.payer === id || p.deal?.payee === id || p.deal?.other === id)); }
-function deleteCountry(db, actor, { id, disposition, confirmation, expectedBalance }) {
-    const bank = admin(db, actor), a = account(db, id);
-    if (a.role !== 'leader')
-        fail('Нельзя удалить счёт главы FCB.');
-    if (!['bank', 'destroy'].includes(disposition))
-        fail('Выберите способ распоряжения остатком.');
-    if (String(confirmation ?? '').trim() !== a.country)
-        fail('Введите точное название государства.');
-    if (a.balance !== expectedBalance)
-        fail('Баланс изменился. Откройте окно удаления заново.');
-    if (deletionBlocked(db, id))
-        fail('Сначала завершите или отмените согласованные сделки государства.');
-    if (disposition === 'bank' && bank.balance + a.balance > exports.MAX)
-        fail('Превышен лимит баланса FCB.');
-    const balance = a.balance, now = new Date().toISOString();
-    if (balance) {
-        if (disposition === 'bank') {
-            bank.balance += balance;
-            record(db, id, bank.id, balance, 'Закрытие счёта: перевод остатка в FCB', 'closure');
-        }
-        else
-            record(db, id, null, balance, 'Закрытие счёта: изъятие средств', 'closure_debit');
-    }
-    for (const p of db.market.posts) {
-        if (p.owner === id && p.status === 'open') {
-            p.status = 'cancelled';
-            p.closed = now;
-            for (const o of p.offers)
-                if (o.status === 'pending')
-                    o.status = 'rejected';
-        }
-        else if (p.status === 'open') {
-            for (const o of p.offers)
-                if (o.other === id && o.status === 'pending')
-                    o.status = 'rejected';
-        }
-    }
-    delete db.market.favorites[id];
-    (db.deletedCountries ?? (db.deletedCountries = [])).push({ id: a.id, country: a.country, flag: a.flag ?? '', deletedAt: now });
-    db.accounts = db.accounts.filter(x => x.id !== id);
-    if (db.notifications)
-        db.notifications = db.notifications.filter(n => n.to !== id);
-}
-// Flags are optional, small raster data URLs; administrator controls country identity.
-function validateFlag(value = '') { if (typeof value !== 'string' || value.length > 120000 || (value && !/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(value)))
-    fail('Недопустимый файл флага.'); return value; }
-function setFlag(db, actor, id, flag) { admin(db, actor); leader(db, id).flag = validateFlag(flag); }
-function upgradeFlags(db) { let changed = false; for (const a of db.accounts) {
-    if (typeof a.flag !== 'string') {
-        a.flag = '';
-        changed = true;
-    }
-} return changed; }
-// Country profiles: never expose credentials, login names or balances in public views.
-function upgradeProfiles(db) {
-    let changed = false;
-    const history = [...db.transactions, ...(db.archivedTransactions ?? [])];
-    for (const a of db.accounts) {
-        if (a.role !== 'leader')
-            continue;
-        if (!a.profile || typeof a.profile.leaderName !== 'string' || typeof a.profile.description !== 'string') {
-            a.profile = { leaderName: typeof a.profile?.leaderName === 'string' ? a.profile.leaderName : '', description: typeof a.profile?.description === 'string' ? a.profile.description : '' };
-            changed = true;
-        }
-        if (!Object.hasOwn(a, 'createdAt')) {
-            const dates = history.filter(x => x.to === a.id && x.kind === 'issue' && x.purpose === 'Начальный капитал' && Number.isFinite(Date.parse(x.time))).map(x => x.time).sort();
-            a.createdAt = dates[0] ?? null;
-            changed = true;
-        }
-    }
-    return changed;
-}
-function updateProfile(db, actor, id, { leaderName, description }) {
-    const editor = account(db, actor), a = leader(db, id);
-    if (editor.role !== 'admin' && editor.id !== id)
-        fail('Недостаточно прав.');
-    const name = String(leaderName ?? '').trim(), bio = String(description ?? '').trim();
-    if (name.length > 60 || bio.length > 1200)
-        fail('Никнейм: до 60 символов; описание: до 1200 символов.');
-    a.profile = { leaderName: name, description: bio };
-}
-function countryProfile(db, id) { const a = leader(db, id); return { id: a.id, country: a.country, flag: a.flag ?? '', frozen: a.frozen, createdAt: a.createdAt ?? null, leaderName: a.profile?.leaderName ?? '', description: a.profile?.description ?? '' }; }
-function countryDirectory(db, query = '') { const q = (0, exports.key)(query); return db.accounts.filter(a => a.role === 'leader').map(a => countryProfile(db, a.id)).filter(a => [a.country, a.leaderName, a.description].some(v => (0, exports.key)(v).includes(q))).sort((a, b) => a.country.localeCompare(b.country, (0, i18n_js_1.locale)())); }
-// Live ranking: current account balance only, equal balances share a place.
-function countryRanking(db) {
-    const sorted = db.accounts.filter(a => a.role === 'leader').map(a => ({ id: a.id, country: a.country, flag: a.flag ?? '', frozen: !!a.frozen, balance: a.balance, leaderName: a.profile?.leaderName ?? '' })).sort((a, b) => b.balance - a.balance || a.country.localeCompare(b.country, 'en') || a.id.localeCompare(b.id, 'en'));
-    let place = 0;
-    return sorted.map((a, i) => { if (i === 0 || a.balance !== sorted[i - 1].balance)
-        place = i + 1; return { ...a, rank: place }; });
-}
-async function makeCredential(password, salt) { password = (0, exports.required)(password, 'Пароль', 128); if (password.length < 4)
-    fail('Пароль должен содержать минимум 4 символа.'); if (!globalThis.crypto?.subtle)
-    fail('Для входа нужен HTTPS или localhost.'); salt = salt ?? Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2, '0')).join(''); const enc = new TextEncoder(); const k = await crypto.subtle.importKey('raw', enc.encode(password), 'PBKDF2', false, ['deriveBits']); const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: enc.encode(salt), iterations: 100000, hash: 'SHA-256' }, k, 256); return { salt, hash: Array.from(new Uint8Array(bits), b => b.toString(16).padStart(2, '0')).join('') }; }
-async function authenticate(db, login, password) { const a = db.accounts.find(a => [(0, exports.key)(a.login), (0, exports.key)(a.country)].includes((0, exports.key)(login))); if (!a || !password)
-    fail('Неверный логин или пароль.'); const c = await makeCredential(password, a.credential.salt).catch(() => null); if (c?.hash !== a.credential.hash)
-    fail('Неверный логин или пароль.'); return a; }
-async function seed() { const specs = [['admin', 'admin', 'Глава FCB', 1000000, 'admin', 'admin123'], ['alpha', 'CountryA', 'Государство Альфа', 25000, 'leader', '1234'], ['beta', 'CountryB', 'Республика Бета', 10000, 'leader', '1234']]; const accounts = await Promise.all(specs.map(async ([id, login, country, balance, role, p]) => ({ id, login, country, balance, role, frozen: false, flag: '', createdAt: new Date().toISOString(), profile: { leaderName: '', description: '' }, credential: await makeCredential(p) }))); const db = { version: 1, accounts, transactions: [], lots: [], messages: [], market: { posts: [], favorites: {} } }; for (const a of accounts)
-    record(db, null, a.id, a.balance, 'Начальный капитал', 'issue'); return db; }
-// Market v2: publication feed, private bilateral negotiations and explicit payer settlement.
-exports.categories = { sale: 'Продажа', buy: 'Покупка', services: 'Услуги', construction: 'Строительство' };
-function upgradeMarket(db) { let changed = false; if (!db.market) {
-    db.market = { posts: [], favorites: {} };
-    changed = true;
-} for (const l of (db.lots ?? [])) {
-    if (['open', 'assigned'].includes(l.status)) {
-        l.status = 'cancelled';
-        l.closed = new Date().toISOString();
-        l.migrationNote = 'Архив v1: старый лот закрыт при переходе на Market';
-        changed = true;
-    }
-} return changed; }
-function marketPost(db, id) { const p = db.market.posts.find(x => x.id === id); if (!p)
-    fail('Публикация не найдена.'); return p; }
-function postOpen(p) { if (p.status !== 'open')
-    fail('Публикация уже закрыта или находится в сделке.'); }
-function participant(db, actor, p) { active(leader(db, actor)); active(leader(db, p.owner)); }
-function parties(p, other) { return p.direction === 'pay' ? { payer: p.owner, payee: other } : { payer: other, payee: p.owner }; }
-function offerFor(p, id) { const o = p.offers.find(x => x.id === id); if (!o)
-    fail('Предложение не найдено.'); return o; }
-function offerAccess(p, o, actor) { if (actor !== p.owner && actor !== o.other)
-    fail('Предложение недоступно.'); }
-function createPost(db, actor, f) { active(leader(db, actor)); if (!Object.hasOwn(exports.categories, f.category) || !['pay', 'receive'].includes(f.direction) || !['fixed', 'negotiable'].includes(f.priceType))
-    fail('Проверьте параметры публикации.'); const image = String(f.image ?? ''); if (image && (image.length > 350000 || !/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(image)))
-    fail('Недопустимое изображение.'); db.market.posts.unshift({ id: (0, exports.uid)(), owner: actor, category: f.category, direction: f.direction, priceType: f.priceType, price: f.priceType === 'fixed' ? (0, exports.money)(f.price) : null, title: (0, exports.required)(f.title, 'Заголовок', 100), description: (0, exports.required)(f.description, 'Описание', 1500), image, status: 'open', created: new Date().toISOString(), comments: [], offers: [], deal: null }); }
-function addComment(db, actor, id, text) { const a = leader(db, actor), p = marketPost(db, id); active(a); if (p.status === 'cancelled')
-    fail('Публикация закрыта.'); p.comments.push({ id: (0, exports.uid)(), author: actor, text: (0, exports.required)(text, 'Комментарий', 500), time: new Date().toISOString() }); if (p.owner !== actor)
-    postNotice(db, p, p.owner, 'comment', actor); }
-function deleteComment(db, actor, id, commentId) { admin(db, actor); const p = marketPost(db, id); p.comments = p.comments.filter(c => c.id !== commentId); }
-function toggleFavorite(db, actor, id) { leader(db, actor); marketPost(db, id); const f = db.market.favorites[actor] ?? []; db.market.favorites[actor] = f.includes(id) ? f.filter(x => x !== id) : [...f, id]; }
-function sendOffer(db, actor, id, amount, message = '') { const p = marketPost(db, id); participant(db, actor, p); postOpen(p); if (actor === p.owner)
-    fail('Нельзя откликнуться на свою публикацию.'); if (p.offers.some(o => o.other === actor && o.status === 'pending'))
-    fail('У вас уже есть открытое предложение.'); const n = p.priceType === 'fixed' ? p.price : (0, exports.money)(amount); const { payer } = parties(p, actor); if (payer === actor && account(db, payer).balance < n)
-    fail('Недостаточно доступных средств.'); p.offers.push({ id: (0, exports.uid)(), other: actor, amount: n, lastBy: actor, status: 'pending', message: String(message ?? '').trim().slice(0, 500), updated: new Date().toISOString() }); postNotice(db, p, p.owner, 'offer', actor, n); }
-function counterOffer(db, actor, id, offerId, amount, message = '') { const p = marketPost(db, id), o = offerFor(p, offerId); participant(db, actor, p); postOpen(p); offerAccess(p, o, actor); active(leader(db, o.other)); if (p.priceType !== 'negotiable' || o.status !== 'pending' || o.lastBy === actor)
-    fail('Встречная цена сейчас недоступна.'); const n = (0, exports.money)(amount); if (parties(p, o.other).payer === actor && account(db, actor).balance < n)
-    fail('Недостаточно доступных средств.'); o.amount = n; o.lastBy = actor; o.message = String(message ?? '').trim().slice(0, 500); o.updated = new Date().toISOString(); postNotice(db, p, actor === p.owner ? o.other : p.owner, 'counter', actor, n); }
-function rejectOffer(db, actor, id, offerId) { const p = marketPost(db, id), o = offerFor(p, offerId); active(leader(db, actor)); postOpen(p); offerAccess(p, o, actor); if (o.status !== 'pending')
-    fail('Предложение уже обработано.'); o.status = 'rejected'; postNotice(db, p, actor === p.owner ? o.other : p.owner, 'rejected', actor, o.amount); }
-function acceptOffer(db, actor, id, offerId) { const p = marketPost(db, id), o = offerFor(p, offerId); participant(db, actor, p); postOpen(p); offerAccess(p, o, actor); active(leader(db, o.other)); if (o.status !== 'pending' || o.lastBy === actor)
-    fail('Принять может только другая сторона.'); const { payer, payee } = parties(p, o.other); if (account(db, payer).balance < o.amount)
-    fail('У плательщика недостаточно доступных средств.'); p.deal = { payer, payee, amount: o.amount, other: o.other, offerId: o.id }; p.status = 'agreed'; o.status = 'accepted'; postNotice(db, p, actor === p.owner ? o.other : p.owner, 'accepted', actor, o.amount); if (payer !== actor)
-    postNotice(db, p, payer, 'paymentDue', actor, o.amount); for (const x of p.offers)
-    if (x.status === 'pending') {
-        x.status = 'rejected';
-        postNotice(db, p, x.other, 'rejected', actor, x.amount);
-    } }
-function buyPost(db, actor, id) { const p = marketPost(db, id); participant(db, actor, p); postOpen(p); if (actor === p.owner || p.priceType !== 'fixed' || p.direction !== 'receive')
-    fail('Прямая покупка недоступна.'); move(db, actor, p.owner, p.price, 'Market: ' + p.title, 'market'); p.deal = { payer: actor, payee: p.owner, amount: p.price, other: actor }; p.status = 'paid'; p.closed = new Date().toISOString(); postNotice(db, p, p.owner, 'marketPaid', actor, p.price); for (const x of p.offers)
-    if (x.status === 'pending') {
-        x.status = 'rejected';
-        postNotice(db, p, x.other, 'rejected', actor, x.amount);
-    } }
-function payPost(db, actor, id) { const p = marketPost(db, id); participant(db, actor, p); if (p.status !== 'agreed' || p.deal?.payer !== actor)
-    fail('Оплатить может только плательщик согласованной сделки.'); const { payer, payee, amount } = p.deal; move(db, payer, payee, amount, 'Market: ' + p.title, 'market'); p.status = 'paid'; p.closed = new Date().toISOString(); postNotice(db, p, payee, 'marketPaid', actor, amount); }
-function closePost(db, actor, id) { const p = marketPost(db, id), a = account(db, actor); if (!['open', 'agreed'].includes(p.status))
-    fail('Публикация уже закрыта.'); if (a.role !== 'admin') {
-    active(a);
-    if (p.owner !== actor || p.status !== 'open')
-        fail('Согласованную сделку может отменить только FCB.');
-} p.status = 'cancelled'; p.closed = new Date().toISOString(); if (actor !== p.owner)
-    postNotice(db, p, p.owner, 'postClosed', actor); for (const o of p.offers)
-    if (o.status === 'pending' || o.status === 'accepted') {
-        o.status = 'rejected';
-        if (o.other !== actor)
-            postNotice(db, p, o.other, 'postClosed', actor);
-    } }
-// Retention v4. Archive is append-only; cleanup never mutates balances or agreed deals.
-exports.RETENTION_DAYS = [7, 14, 30, 60, 90, null];
-exports.DEFAULT_RETENTION = Object.freeze({ enabled: true, ledgerDays: 30, activeDays: 30, closedDays: 7, messageDays: null });
-function upgradeRetention(db) { let changed = false; if (!db.retention) {
-    db.retention = { ...exports.DEFAULT_RETENTION };
-    changed = true;
-} if (!Object.hasOwn(db.retention, "messageDays")) {
-    db.retention.messageDays = null;
-    changed = true;
-} if (!Array.isArray(db.archivedTransactions)) {
-    db.archivedTransactions = [];
-    changed = true;
-} return changed; }
-function setRetention(db, actor, settings) { admin(db, actor); const { enabled, ledgerDays, activeDays, closedDays, messageDays = db.retention?.messageDays ?? null } = settings; if (typeof enabled !== 'boolean' || ![ledgerDays, activeDays, closedDays, messageDays].every(d => exports.RETENTION_DAYS.includes(d)))
-    fail('Некорректные сроки хранения.'); upgradeRetention(db); db.retention = { enabled, ledgerDays, activeDays, closedDays, messageDays }; }
-function archivedLedger(db, actor) { admin(db, actor); return db.archivedTransactions ?? []; }
-function cleanupRetention(db, now = Date.now()) {
-    let changed = upgradeRetention(db);
-    if (pruneNotifications(db))
-        changed = true;
-    const settings = db.retention;
-    if (!settings.enabled)
-        return changed;
-    const expired = (stamp, days) => exports.RETENTION_DAYS.includes(days) && days !== null && Number.isFinite(Date.parse(stamp)) && now - Date.parse(stamp) >= days * 86400000;
-    if (Array.isArray(db.messages)) {
-        const remaining = db.messages.filter(m => !expired(m.time, settings.messageDays));
-        if (remaining.length !== db.messages.length) {
-            db.messages = remaining;
-            changed = true;
-        }
-        if (pruneChatArchives(db))
-            changed = true;
-    }
-    const moved = db.transactions.filter(t => expired(t.time, settings.ledgerDays));
-    if (moved.length) {
-        const ids = new Set(moved.map(t => t.id));
-        const existing = new Set(db.archivedTransactions.map(t => t.id));
-        db.archivedTransactions.push(...moved.filter(t => !existing.has(t.id)));
-        db.archivedTransactions.sort((a, b) => Date.parse(b.time) - Date.parse(a.time));
-        db.transactions = db.transactions.filter(t => !ids.has(t.id));
-        changed = true;
-    }
-    for (const p of db.market.posts) {
-        if (p.status === 'open' && expired(p.created, settings.activeDays)) {
-            p.status = 'cancelled';
-            p.closed = new Date(now).toISOString();
-            p.expired = true;
-            postNotice(db, p, p.owner, 'postExpired', null, undefined, now);
-            for (const o of p.offers)
-                if (o.status === 'pending') {
-                    o.status = 'rejected';
-                    postNotice(db, p, o.other, 'postExpired', null, undefined, now);
-                }
-            changed = true;
-        }
-    }
-    const removed = new Set(db.market.posts.filter(p => ['paid', 'cancelled'].includes(p.status) && expired(p.closed, settings.closedDays)).map(p => p.id));
-    if (removed.size) {
-        db.market.posts = db.market.posts.filter(p => !removed.has(p.id));
-        for (const id of Object.keys(db.market.favorites))
-            db.market.favorites[id] = db.market.favorites[id].filter(p => !removed.has(p));
-        changed = true;
-    }
-    if (pruneNotifications(db))
-        changed = true;
-    return changed;
-}
-// Investments v5.2. Fixed game-currency deposits, never returned or compounded.
-exports.WEEK = 7 * 86400000;
-exports.INVEST_RATE = 0.02;
-exports.SECTORS = Object.freeze({ industry: { name: 'Промышленность', min: 1000 }, infrastructure: { name: 'Инфраструктура', min: 10000 }, urban: { name: 'Градостроительство', min: 25000 } });
-const weeklyIncome = amount => Math.round(amount * exports.INVEST_RATE);
-exports.weeklyIncome = weeklyIncome;
-function invest(db, actor, { sector, amount }, now = Date.now()) {
-    const a = leader(db, actor);
-    active(a);
-    if (!Object.hasOwn(exports.SECTORS, sector))
-        fail('Неизвестная отрасль.');
-    const n = (0, exports.money)(amount);
-    if (n < exports.SECTORS[sector].min)
-        fail('Сумма ниже минимума отрасли.');
-    if (a.investmentSlots?.[sector])
-        fail('Инвестиционный слот уже занят.');
-    const bank = db.accounts.find(x => x.role === 'admin');
-    if (!bank)
-        fail('Счёт FCB не найден.');
-    if (a.balance < n)
-        fail('Недостаточно доступных средств.');
-    if (bank.balance + n > exports.MAX)
-        fail('Превышен лимит баланса FCB.');
-    a.balance -= n;
-    bank.balance += n;
-    (a.investmentSlots ?? (a.investmentSlots = {}))[sector] = { amount: n, weekly: (0, exports.weeklyIncome)(n), createdAt: now, nextDue: now + exports.WEEK, lastPaid: null, paidTotal: 0 };
-    record(db, a.id, bank.id, n, 'Государственная инвестиция', 'investment', now);
-}
-// Deposits are private in the UI; dividend transfers are intentionally public.
-const visibleLedger = (db, actor, rows = db.transactions) => { const a = account(db, actor); return rows.filter(x => x.kind !== 'investment' || a.role === 'admin' || x.from === actor); };
+const visibleLedger = (db, actor, rows = db.transactions) => rows;
 exports.visibleLedger = visibleLedger;
-function investmentDetails(db, actor, id = actor) { const a = account(db, actor); if (actor !== id && a.role !== 'admin')
-    fail('Недостаточно прав.'); return Object.entries(leader(db, id).investmentSlots ?? {}).map(([sector, s]) => ({ sector, ...s })); }
-function investmentStats(db, actor) { admin(db, actor); const rows = db.accounts.filter(a => a.role === 'leader').flatMap(a => investmentDetails(db, actor, a.id).map(s => ({ ...s, id: a.id, country: a.country, frozen: a.frozen }))); return { rows, total: rows.reduce((n, s) => n + s.amount, 0), weekly: rows.filter(s => !s.frozen).reduce((n, s) => n + s.weekly, 0) }; }
-// A run pays all outstanding installments for a country together, oldest due first.
-// Manual testing can advance the first installment only; it resets the next date to 7 days later.
-function payDividends(db, now = Date.now(), manual = false) {
-    const result = { paid: 0, countries: 0, deferred: 0, changed: false };
-    const bank = db.accounts.find(a => a.role === 'admin');
-    if (!bank)
-        return result;
-    const due = db.accounts.filter(a => a.role === 'leader' && !a.frozen).map(a => ({ a, slots: Object.values(a.investmentSlots ?? {}).map(s => ({ s, count: now >= s.nextDue ? Math.floor((now - s.nextDue) / exports.WEEK) + 1 : manual && s.lastPaid === null ? 1 : 0, early: now < s.nextDue })).filter(x => x.count > 0) })).filter(x => x.slots.length).sort((x, y) => Math.min(...x.slots.map(z => z.s.nextDue)) - Math.min(...y.slots.map(z => z.s.nextDue)) || x.a.id.localeCompare(y.a.id));
-    for (const { a, slots } of due) {
-        const amount = slots.reduce((sum, x) => sum + x.s.weekly * x.count, 0);
-        if (!Number.isSafeInteger(amount) || bank.balance < amount || a.balance + amount > exports.MAX) {
-            result.deferred++;
-            const dueKey = a.id + ':' + Math.min(...slots.map(x => x.s.nextDue));
-            if (bank.balance < amount && a.dividendNoticeKey !== dueKey) {
-                pushNotification(db, bank.id, 'dividendDeferred', { peer: a.id, amount }, now);
-                a.dividendNoticeKey = dueKey;
-                result.changed = true;
-            }
-            continue;
-        }
-        bank.balance -= amount;
-        a.balance += amount;
-        delete a.dividendNoticeKey;
-        for (const { s, count, early } of slots) {
-            s.nextDue = early ? now + exports.WEEK : s.nextDue + count * exports.WEEK;
-            s.lastPaid = now;
-            s.paidTotal += s.weekly * count;
-        }
-        if (amount)
-            record(db, bank.id, a.id, amount, 'Еженедельные дивиденды по инвестициям', 'dividend', now);
-        result.paid += amount;
-        result.countries++;
-        result.changed = true;
-    }
-    return result;
+const archivedLedger = db => db.archivedTransactions;
+exports.archivedLedger = archivedLedger;
+const countryRanking = db => db.ranking;
+exports.countryRanking = countryRanking;
+const countryProfile = (db, id) => { const a = (0, exports.identity)(db, id); return { ...a, ...a.profile }; };
+exports.countryProfile = countryProfile;
+const countryDirectory = (db, query = '') => db.accounts.filter(a => a.role === 'leader').map(a => (0, exports.countryProfile)(db, a.id)).filter(a => [a.country, a.leaderName, a.description].some(v => (0, exports.key)(v).includes((0, exports.key)(query)))).sort((a, b) => a.country.localeCompare(b.country, (0, i18n_js_1.locale)()));
+exports.countryDirectory = countryDirectory;
+function validateFlag(v) { if (typeof v !== 'string' || v.length > 120000 || (v && !/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(v)))
+    throw Error('FCB_INVALID_INPUT'); return v; }
+const rpc = (name, args) => ({ name, args });
+const edge = args => ({ name: 'admin', args });
+const amount = v => { const n = Number(v); if (String(v).trim() === '' || !Number.isSafeInteger(n) || n < 0 || n > exports.MAX)
+    throw Error('FCB_INVALID_INPUT'); return n; };
+const transfer = (d, id, f) => rpc('fcb_transfer', { p_to: f.to, p_amount: amount(f.amount), p_purpose: f.purpose });
+exports.transfer = transfer;
+const adjust = (d, id, f) => rpc('fcb_admin_adjust', { p_account_id: f.id, p_amount: amount(f.amount), p_direction: f.direction, p_purpose: f.purpose });
+exports.adjust = adjust;
+const updateProfile = (d, id, target, f) => rpc('fcb_update_profile', { p_account_id: target, p_leader_name: f.leaderName, p_description: f.description });
+exports.updateProfile = updateProfile;
+const setFlag = (d, id, target, flag) => rpc('fcb_admin_set_flag', { p_account_id: target, p_flag: validateFlag(flag) });
+exports.setFlag = setFlag;
+const freeze = (d, id, target, frozen) => rpc('fcb_admin_set_frozen', { p_account_id: target, p_frozen: frozen });
+exports.freeze = freeze;
+const deleteCountry = (d, id, f) => rpc('fcb_admin_close_country', { p_account_id: f.id, p_disposition: f.disposition, p_confirmation: f.confirmation, p_expected_balance: f.expectedBalance });
+exports.deleteCountry = deleteCountry;
+const createAccount = (d, id, f) => edge({ action: 'create_country', login: f.login, country: f.country, balance: amount(f.balance), flag: validateFlag(f.flag), password: f.password });
+exports.createAccount = createAccount;
+const resetPassword = (d, id, target, password) => edge({ action: 'reset_password', accountId: target, password });
+exports.resetPassword = resetPassword;
+// Investment previews are display-only. All deposits and payouts are executed by PostgreSQL.
+exports.SECTORS = Object.freeze({ industry: { name: 'Промышленность', min: 1000 }, infrastructure: { name: 'Инфраструктура', min: 10000 }, urban: { name: 'Градостроительство', min: 25000 } });
+const weeklyIncome = n => Math.floor((n + 25) / 50);
+exports.weeklyIncome = weeklyIncome;
+const invest = (d, id, f) => { const n = amount(f.amount); if (!Object.hasOwn(exports.SECTORS, f.sector) || n < exports.SECTORS[f.sector].min)
+    throw Error('FCB_INVALID_INPUT'); return rpc('fcb_invest', { p_sector: f.sector, p_amount: n }); };
+exports.invest = invest;
+const forceDividends = () => rpc('fcb_admin_force_dividends', {});
+exports.forceDividends = forceDividends;
+// Market: command descriptors only. Never change local balances, posts or offers.
+exports.categories = Object.freeze({ sale: 'Продажа', buy: 'Покупка', services: 'Услуги', construction: 'Строительство' });
+const positive = v => { const n = amount(v); if (n < 1)
+    throw Error('FCB_INVALID_INPUT'); return n; };
+const postFor = (d, id) => { const p = d.market.posts.find(p => p.id === id); if (!p)
+    throw Error('FCB_POST_NOT_FOUND'); return p; };
+const text = (v, max, min = 0) => { const s = String(v ?? '').trim(); if (s.length < min || s.length > max)
+    throw Error('FCB_INVALID_INPUT'); return s; };
+function createPost(d, id, f) { const image = f.image ?? ''; if (!Object.hasOwn(exports.categories, f.category) || !['pay', 'receive'].includes(f.direction) || !['fixed', 'negotiable'].includes(f.priceType) || typeof image !== 'string' || image.length > 350000 || (image && !/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(image)))
+    throw Error('FCB_INVALID_INPUT'); return rpc('fcb_market_create', { p_category: f.category, p_direction: f.direction, p_price_type: f.priceType, p_price: f.priceType === 'fixed' ? positive(f.price) : null, p_title: text(f.title, 100, 1), p_description: text(f.description, 1500, 1), p_image: image }); }
+const sendOffer = (d, id, post, v, message) => rpc('fcb_market_offer', { p_post_id: post, p_action: 'send', p_amount: postFor(d, post).priceType === 'fixed' ? positive(postFor(d, post).price) : positive(v), p_message: text(message, 500) });
+exports.sendOffer = sendOffer;
+const offerSnapshot = (d, post, offer, expected) => { const o = postFor(d, post).offers.find(o => o.id === offer); if (!o || !expected || o.amount !== expected.amount || o.updated !== expected.updated || o.status !== 'pending')
+    throw Error('FCB_OFFER_CHANGED'); return { p_expected_amount: positive(expected.amount), p_expected_updated: expected.updated }; };
+const counterOffer = (d, id, post, offer, v, message, expected) => rpc('fcb_market_offer', { p_post_id: post, p_action: 'counter', p_offer_id: offer, p_amount: positive(v), p_message: text(message, 500), ...offerSnapshot(d, post, offer, expected) });
+exports.counterOffer = counterOffer;
+const acceptOffer = (d, id, post, offer, expected) => rpc('fcb_market_offer', { p_post_id: post, p_action: 'accept', p_offer_id: offer, ...offerSnapshot(d, post, offer, expected) });
+exports.acceptOffer = acceptOffer;
+const rejectOffer = (d, id, post, offer) => rpc('fcb_market_offer', { p_post_id: post, p_action: 'reject', p_offer_id: offer });
+exports.rejectOffer = rejectOffer;
+const buyPost = (d, id, post, expected) => rpc('fcb_market_pay', { p_post_id: post, p_mode: 'buy', p_expected_amount: positive(expected) });
+exports.buyPost = buyPost;
+const payPost = (d, id, post, expected) => rpc('fcb_market_pay', { p_post_id: post, p_mode: 'pay', p_expected_amount: positive(expected) });
+exports.payPost = payPost;
+const closePost = (d, id, post) => rpc('fcb_market_manage', { p_post_id: post, p_action: 'close' });
+exports.closePost = closePost;
+const addComment = (d, id, post, message) => rpc('fcb_market_manage', { p_post_id: post, p_action: 'comment', p_body: text(message, 500, 1) });
+exports.addComment = addComment;
+const deleteComment = (d, id, post, comment) => rpc('fcb_market_manage', { p_post_id: post, p_action: 'delete_comment', p_comment_id: comment });
+exports.deleteComment = deleteComment;
+const setFavorite = (d, id, post, saved) => { if (typeof saved !== 'boolean')
+    throw Error('FCB_INVALID_INPUT'); return rpc('fcb_market_manage', { p_post_id: post, p_action: 'favorite', p_saved: saved }); };
+exports.setFavorite = setFavorite;
+// Conversation metadata and messages are server-owned; only the selected chat is loaded.
+const chatPeers = db => { const peers = db.accounts.filter(a => a.id !== db.me.id); if (db.me.id !== 'admin' && !peers.some(a => a.id === 'admin'))
+    peers.unshift({ id: 'admin', role: 'admin', country: db.threads.find(t => t.id === 'admin')?.country || (0, i18n_js_1.t)('Глава FCB'), flag: '' }); return peers; };
+exports.chatPeers = chatPeers;
+const chatIdentity = (db, id) => (0, exports.chatPeers)(db).find(a => a.id === id) || (0, exports.identity)(db, id);
+exports.chatIdentity = chatIdentity;
+const messageThreads = (db, id) => db.me.id === id ? db.threads : [];
+exports.messageThreads = messageThreads;
+const unreadMessages = (db, id) => (0, exports.messageThreads)(db, id).reduce((n, t) => n + t.unread, 0);
+exports.unreadMessages = unreadMessages;
+const isChatArchived = (db, id, peer) => (0, exports.messageThreads)(db, id).some(t => t.id === peer && t.archived);
+exports.isChatArchived = isChatArchived;
+const messagesWith = (db, id, peer) => db.me.id === id && db.chat.peer === peer ? db.chat.items : [];
+exports.messagesWith = messagesWith;
+const sendMessage = (d, id, f) => rpc('fcb_send_message', { p_peer_id: f.to, p_body: text(f.text, 2000, 1) });
+exports.sendMessage = sendMessage;
+const manageMessage = (action, target) => rpc('fcb_message_manage', { p_action: action, p_target: target });
+const markMessagesRead = (d, id, peer) => manageMessage('read', peer);
+exports.markMessagesRead = markMessagesRead;
+const archiveChat = (d, id, peer, archive) => manageMessage(archive ? 'archive' : 'unarchive', peer);
+exports.archiveChat = archiveChat;
+const deleteChat = (d, id, peer) => manageMessage('delete_chat', peer);
+exports.deleteChat = deleteChat;
+const deleteMessage = (d, id, message, scope) => { if (!['self', 'everyone'].includes(scope))
+    throw Error('FCB_INVALID_INPUT'); return manageMessage(scope === 'self' ? 'delete_self' : 'delete_everyone', message); };
+exports.deleteMessage = deleteMessage;
+const notificationsFor = (db, id) => db.me.id === id ? db.notifications : [];
+exports.notificationsFor = notificationsFor;
+const unreadNotifications = (db, id) => (0, exports.notificationsFor)(db, id).filter(n => !n.readAt).length;
+exports.unreadNotifications = unreadNotifications;
+const markNotificationRead = (d, id, notice) => rpc('fcb_notification_manage', { p_action: 'read', p_id: notice });
+exports.markNotificationRead = markNotificationRead;
+const markAllNotificationsRead = () => rpc('fcb_notification_manage', { p_action: 'read_all', p_id: null });
+exports.markAllNotificationsRead = markAllNotificationsRead;
+const clearReadNotifications = () => rpc('fcb_notification_manage', { p_action: 'clear_read', p_id: null });
+exports.clearReadNotifications = clearReadNotifications;
+exports.RETENTION_DAYS = Object.freeze([null, 7, 14, 30, 60, 90]);
+function setRetention(db, id, r) {
+    if (db?.me?.id !== id || db.me.role !== 'admin')
+        throw Error('FCB_ADMIN_REQUIRED');
+    if (!r || typeof r.enabled !== 'boolean' || !['ledgerDays', 'activeDays', 'closedDays', 'messageDays'].every(k => exports.RETENTION_DAYS.includes(r[k])))
+        throw Error('FCB_INVALID_RETENTION');
+    return { name: 'fcb_admin_set_retention', args: { p_enabled: r.enabled, p_ledger_days: r.ledgerDays, p_active_days: r.activeDays, p_closed_days: r.closedDays, p_message_days: r.messageDays } };
 }
-function forceDividends(db, actor, now = Date.now()) { admin(db, actor); return payDividends(db, now, true); }
-// Direct messages v6.0: participant-scoped reads and receipt updates.
-function upgradeMessages(db) { if (Array.isArray(db.messages))
-    return false; db.messages = []; return true; }
-function sendMessage(db, actor, { to, text }, now = Date.now()) {
-    account(db, actor);
-    account(db, to);
-    if (actor === to)
-        fail('Нельзя отправить сообщение самому себе.');
-    const body = String(text ?? '').trim();
-    if (!body || body.length > 2000)
-        fail('Сообщение должно содержать от 1 до 2000 символов.');
-    const message = { id: (0, exports.uid)(), from: actor, to, text: body, time: new Date(now).toISOString(), readAt: null };
-    (db.messages ?? (db.messages = [])).push(message);
-    setArchived(db, actor, to, false);
-    setArchived(db, to, actor, false);
-    pushNotification(db, to, 'message', { peer: actor, messageId: message.id }, now);
-    return message;
-}
-function messagesWith(db, actor, peer) { account(db, actor); if (actor === peer || !(0, exports.identity)(db, peer))
-    fail('Диалог не найден.'); return (db.messages ?? []).filter(m => isPair(m, actor, peer) && visibleMessage(m, actor)).sort((a, b) => Date.parse(a.time) - Date.parse(b.time)); }
-function unreadMessages(db, actor) { account(db, actor); return (db.messages ?? []).filter(m => m.to === actor && !m.readAt && visibleMessage(m, actor)).length; }
-function messageThreads(db, actor) { account(db, actor); const peers = new Map(); for (const m of db.messages ?? []) {
-    if (!visibleMessage(m, actor))
-        continue;
-    const id = m.from === actor ? m.to : m.from;
-    const thread = peers.get(id) ?? { id, last: null, unread: 0 };
-    if (!thread.last || Date.parse(m.time) >= Date.parse(thread.last.time))
-        thread.last = m;
-    if (m.to === actor && !m.readAt)
-        thread.unread++;
-    peers.set(id, thread);
-} return [...peers.values()].sort((a, b) => Date.parse(b.last.time) - Date.parse(a.last.time)); }
-function markMessagesRead(db, actor, peer, now = Date.now()) { account(db, actor); let changed = false; for (const m of db.messages ?? [])
-    if (m.from === peer && m.to === actor && !m.readAt && visibleMessage(m, actor)) {
-        m.readAt = new Date(now).toISOString();
-        for (const n of db.notifications ?? [])
-            if (n.to === actor && n.messageId === m.id && !n.readAt)
-                n.readAt = m.readAt;
-        changed = true;
-    } return changed; }
-// v6.0.1: per-participant visibility; deleting for everyone is sender-only.
-const isPair = (m, a, b) => (m.from === a && m.to === b) || (m.from === b && m.to === a);
-const visibleMessage = (m, id) => (m.from === id || m.to === id) && !m.hiddenFor?.includes(id);
-function isChatArchived(db, actor, peer) { return (db.chatArchives ?? []).some(x => x.actor === actor && x.peer === peer); }
-function setArchived(db, actor, peer, archived) { const old = db.chatArchives ?? []; if (archived === isChatArchived(db, actor, peer))
-    return false; db.chatArchives = archived ? [...old, { actor, peer }] : old.filter(x => x.actor !== actor || x.peer !== peer); return true; }
-function pruneChatArchives(db) { const old = db.chatArchives ?? []; const next = old.filter(x => (db.messages ?? []).some(m => isPair(m, x.actor, x.peer) && visibleMessage(m, x.actor))); if (next.length === old.length)
-    return false; db.chatArchives = next; return true; }
-function archiveChat(db, actor, peer, archived = true) { if (!messagesWith(db, actor, peer).length)
-    fail('Диалог пуст.'); setArchived(db, actor, peer, archived); }
-function pruneHidden(db) { db.messages = (db.messages ?? []).filter(m => !(m.hiddenFor?.includes(m.from) && m.hiddenFor?.includes(m.to))); pruneChatArchives(db); pruneNotifications(db); }
-function deleteMessage(db, actor, messageId, scope = 'self') { account(db, actor); const m = (db.messages ?? []).find(x => x.id === messageId && visibleMessage(x, actor)); if (!m)
-    fail('Сообщение не найдено.'); if (scope === 'everyone') {
-    if (m.from !== actor)
-        fail('Удалить у всех может только автор сообщения.');
-    db.messages = db.messages.filter(x => x.id !== messageId);
-}
-else if (scope === 'self') {
-    (m.hiddenFor ?? (m.hiddenFor = [])).push(actor);
-}
-else
-    fail('Недопустимый способ удаления.'); pruneHidden(db); }
-function deleteChat(db, actor, peer) { for (const m of messagesWith(db, actor, peer))
-    (m.hiddenFor ?? (m.hiddenFor = [])).push(actor); setArchived(db, actor, peer, false); pruneHidden(db); }
-// FCB 6.1. Recipient-scoped event inbox. No private message bodies or credentials are copied.
-exports.notificationCategories = Object.freeze({ transfer: 'bank', credit: 'bank', debit: 'bank', dividend: 'investments', dividendDeferred: 'investments', message: 'messages', offer: 'market', counter: 'market', accepted: 'market', rejected: 'market', paymentDue: 'market', marketPaid: 'market', comment: 'market', postClosed: 'market', postExpired: 'market', frozen: 'system', unfrozen: 'system', password: 'system' });
-function upgradeNotifications(db) { if (Array.isArray(db.notifications))
-    return false; db.notifications = []; return true; }
-function pushNotification(db, to, kind, data = {}, now = Date.now()) {
-    if (!db.accounts.some(a => a.id === to))
-        return;
-    (db.notifications ?? (db.notifications = [])).unshift({ id: (0, exports.uid)(), to, kind, category: exports.notificationCategories[kind], ...data, time: new Date(now).toISOString(), readAt: null });
-    // Bounded local inbox, keeping the 200 most recent events per recipient.
-    let count = 0;
-    db.notifications = db.notifications.filter(n => n.to !== to || ++count <= 200);
-}
-function postNotice(db, p, to, kind, peer, amount, now = Date.now()) { pushNotification(db, to, kind, { postId: p.id, title: p.title, peer, ...(amount === undefined ? {} : { amount }) }, now); }
-function validNotice(db, n) { return db.accounts.some(a => a.id === n.to) && (n.kind !== 'message' || (db.messages ?? []).some(m => m.id === n.messageId && m.to === n.to && visibleMessage(m, n.to))); }
-function pruneNotifications(db) { if (!Array.isArray(db.notifications))
-    return false; const next = db.notifications.filter(n => validNotice(db, n)); if (next.length === db.notifications.length)
-    return false; db.notifications = next; return true; }
-function notificationsFor(db, actor) { account(db, actor); return (db.notifications ?? []).filter(n => n.to === actor && validNotice(db, n)); }
-function unreadNotifications(db, actor) { return notificationsFor(db, actor).filter(n => !n.readAt).length; }
-function markNotificationRead(db, actor, id, now = Date.now()) { const n = notificationsFor(db, actor).find(x => x.id === id); if (!n)
-    fail('Уведомление не найдено.'); if (!n.readAt)
-    n.readAt = new Date(now).toISOString(); }
-function markAllNotificationsRead(db, actor, now = Date.now()) { for (const n of notificationsFor(db, actor))
-    if (!n.readAt)
-        n.readAt = new Date(now).toISOString(); }
-function clearReadNotifications(db, actor) { account(db, actor); db.notifications = (db.notifications ?? []).filter(n => n.to !== actor || !n.readAt); }
 
 },"./repository.js":function(require,module,exports){
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.LocalRepository = void 0;
-const bank_js_1 = require("./bank.js");
-// Replace this adapter with authenticated server endpoints for a shared deployment.
-class LocalRepository {
-    constructor(storage = localStorage) { this.storage = storage; }
-    read() { const raw = this.storage.getItem(bank_js_1.DB_KEY); if (!raw)
-        return null; const db = JSON.parse(raw); if (db.version !== 1 || !Array.isArray(db.accounts) || !Array.isArray(db.transactions) || !Array.isArray(db.lots))
-        throw new Error('Неподдерживаемая база данных FCB.'); return db; }
-    refresh() { const db = this.read(); if (!db)
-        return null; const upgraded = (0, bank_js_1.upgradeMarket)(db); const flags = (0, bank_js_1.upgradeFlags)(db); const profiles = (0, bank_js_1.upgradeProfiles)(db); const messages = (0, bank_js_1.upgradeMessages)(db); const notices = (0, bank_js_1.upgradeNotifications)(db); const paid = (0, bank_js_1.payDividends)(db).changed; const cleaned = (0, bank_js_1.cleanupRetention)(db); return upgraded || flags || profiles || messages || notices || paid || cleaned ? this.write(db) : db; }
-    async init() { const current = this.refresh(); if (current)
-        return current; const initial = await (0, bank_js_1.seed)(); return this.refresh() ?? ((0, bank_js_1.upgradeNotifications)(initial), (0, bank_js_1.cleanupRetention)(initial), this.write(initial)); }
-    write(db) { this.storage.setItem(bank_js_1.DB_KEY, JSON.stringify(db)); return db; }
-    transact(fn) { const draft = this.refresh(); if (!draft)
-        throw new Error('База данных не инициализирована.'); fn(draft); (0, bank_js_1.cleanupRetention)(draft); return this.write(draft); }
+exports.CloudRepository = exports.RETENTION_DAYS = exports.PROJECT = void 0;
+exports.publicKey = publicKey;
+exports.validRetention = validRetention;
+// FCB 7.0.3 beta 1: only authenticated server operations. No local bank database.
+exports.PROJECT = 'https://sfdebpnjgmuhtiilggpm.supabase.co';
+const KEY = 'fcb.cloud.public.v1', SESSION = 'fcb.cloud.session.v1';
+function publicKey(k) { if (/^sb_publishable_[A-Za-z0-9_-]+$/.test(k))
+    return true; try {
+    const s = k.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
+    return k.split('.').length === 3 && JSON.parse(atob(s.padEnd(Math.ceil(s.length / 4) * 4, '='))).role === 'anon';
 }
-exports.LocalRepository = LocalRepository;
+catch {
+    return false;
+} }
+const storage = (type, method, ...args) => { try {
+    return globalThis[type][method](...args);
+}
+catch {
+    return null;
+} };
+exports.RETENTION_DAYS = Object.freeze([null, 7, 14, 30, 60, 90]);
+function validRetention(r) { return !!r && typeof r.enabled === 'boolean' && ['ledgerDays', 'activeDays', 'closedDays', 'messageDays'].every(k => exports.RETENTION_DAYS.includes(r[k])); }
+class CloudRepository {
+    constructor(fetcher = globalThis.fetch.bind(globalThis)) { this.fetcher = fetcher; this.key = storage('localStorage', 'getItem', KEY) || ''; this.session = null; this.epoch = 0; this.refreshing = null; }
+    setKey(k) { k = k.trim(); if (!publicKey(k))
+        throw Error('FCB_PUBLIC_KEY_REQUIRED'); this.key = k; storage('localStorage', 'setItem', KEY, k); }
+    save(s) { if (!s || typeof s.access_token !== 'string' || typeof s.refresh_token !== 'string' || !Number.isFinite(s.expires_at ?? (Date.now() / 1000 + s.expires_in)))
+        throw Error('FCB_INVALID_SESSION'); this.session = { access_token: s.access_token, refresh_token: s.refresh_token, expires_at: s.expires_at ?? Math.floor(Date.now() / 1000 + s.expires_in) }; storage('sessionStorage', 'setItem', SESSION, JSON.stringify(this.session)); }
+    clear() { this.epoch++; this.session = null; this.refreshing = null; storage('sessionStorage', 'removeItem', SESSION); }
+    async request(path, body, token = null) { const headers = { apikey: this.key, 'Content-Type': 'application/json' }; if (token)
+        headers.Authorization = 'Bearer ' + token; let response; try {
+        response = await this.fetcher(exports.PROJECT + path, { method: 'POST', headers, body: JSON.stringify(body), cache: 'no-store', credentials: 'omit', redirect: 'error', signal: AbortSignal.timeout(20000) });
+    }
+    catch {
+        throw Error('FCB_NETWORK_ERROR');
+    } let data = null; try {
+        data = await response.json();
+    }
+    catch { } if (!response.ok || data?.ok === false) {
+        const value = data?.error ?? data?.message;
+        const e = Error(typeof value === 'string' && /^FCB_[A-Z_]+$/.test(value) ? value : 'FCB_HTTP_' + response.status);
+        e.status = response.status;
+        throw e;
+    } return data; }
+    async login(login, password) { this.clear(); const generation = this.epoch; const r = await this.request('/functions/v1/fcb-login', { login: login.trim(), password }); if (this.epoch !== generation)
+        throw Error('FCB_AUTH_REQUIRED'); this.save(r.session); return r.account; }
+    async restore() { const raw = storage('sessionStorage', 'getItem', SESSION); if (!raw || !publicKey(this.key))
+        return false; try {
+        this.save(JSON.parse(raw));
+        await this.token();
+        return true;
+    }
+    catch {
+        this.clear();
+        return false;
+    } }
+    async token() { if (!this.session)
+        throw Error('FCB_AUTH_REQUIRED'); if (this.session.expires_at > Date.now() / 1000 + 60)
+        return this.session.access_token; if (!this.refreshing) {
+        const generation = this.epoch, refresh = this.session.refresh_token;
+        const job = (async () => { try {
+            const r = await this.request('/auth/v1/token?grant_type=refresh_token', { refresh_token: refresh });
+            if (this.epoch !== generation)
+                throw Error('FCB_AUTH_REQUIRED');
+            this.save(r);
+            return this.session.access_token;
+        }
+        catch (e) {
+            if (this.epoch === generation && [400, 401, 403].includes(e.status))
+                this.clear();
+            throw e;
+        } })();
+        this.refreshing = job;
+        job.finally(() => { if (this.refreshing === job)
+            this.refreshing = null; }).catch(() => { });
+    } return this.refreshing; }
+    async rpc(name, args = {}) { const generation = this.epoch, token = await this.token(); if (generation !== this.epoch)
+        throw Error('FCB_AUTH_REQUIRED'); const result = await this.request('/rest/v1/rpc/' + name, args, token); if (generation !== this.epoch)
+        throw Error('FCB_AUTH_REQUIRED'); return result; }
+    async admin(args) { const generation = this.epoch, token = await this.token(); if (generation !== this.epoch)
+        throw Error('FCB_AUTH_REQUIRED'); return this.request('/functions/v1/fcb-admin-auth', args, token); }
+    async logout() { const token = this.session?.access_token; this.clear(); if (token)
+        try {
+            await this.request('/auth/v1/logout?scope=local', {}, token);
+        }
+        catch {
+            throw Error('FCB_LOGOUT_UNCONFIRMED');
+        } }
+    async pages(name, args = {}, limit = 100) { let rows = []; for (let offset = 0; offset < 10000; offset += limit) {
+        const p = await this.rpc(name, { ...args, p_limit: limit, p_offset: offset });
+        if (!Array.isArray(p))
+            throw Error('FCB_INVALID_RESPONSE');
+        rows.push(...p);
+        if (p.length < limit)
+            return rows;
+    } throw Error('FCB_TOO_MANY_ROWS'); }
+    async marketFeed(actor) { const posts = new Map(); let favorites = []; for (let offset = 0; offset < 10000; offset += 20) {
+        const page = await this.rpc('fcb_market_feed', { p_limit: 20, p_offset: offset });
+        if (!page || !Array.isArray(page.posts) || !Array.isArray(page.favorites) || !Number.isSafeInteger(page.total) || page.total < 0 || page.posts.length > 20)
+            throw Error('FCB_INVALID_RESPONSE');
+        if (offset === 0)
+            favorites = page.favorites;
+        for (const post of page.posts) {
+            if (!post?.id || !Array.isArray(post.comments) || !Array.isArray(post.offers) || !['open', 'agreed', 'paid', 'cancelled'].includes(post.status))
+                throw Error('FCB_INVALID_RESPONSE');
+            posts.set(post.id, post);
+        }
+        if (page.posts.length < 20 || offset + page.posts.length >= page.total)
+            return { posts: [...posts.values()], favorites: { [actor]: favorites } };
+    } throw Error('FCB_TOO_MANY_ROWS'); }
+    async chatPage(actor, peer, count = 100) { if (!peer)
+        return { peer: null, items: [], hasMore: false }; if (peer === actor || !Number.isInteger(count) || count < 100 || count > 10000)
+        throw Error('FCB_INVALID_INPUT'); const items = new Map(); let hasMore = false; for (let offset = 0; offset < count; offset += 100) {
+        const rows = await this.rpc('fcb_messages_with', { p_peer_id: peer, p_limit: 100, p_offset: offset });
+        if (!Array.isArray(rows) || rows.length > 100 || rows.some(m => !m?.id || typeof m.text !== 'string' || !((m.from === actor && m.to === peer) || (m.to === actor && m.from === peer))))
+            throw Error('FCB_INVALID_RESPONSE');
+        for (const m of rows)
+            items.set(m.id, m);
+        hasMore = rows.length === 100;
+        if (!hasMore)
+            break;
+    } return { peer, items: [...items.values()].sort((a, b) => new Date(a.time) - new Date(b.time) || a.time.localeCompare(b.time) || a.id.localeCompare(b.id)), hasMore }; }
+    async read(peer = null, count = 100) { const me = await this.rpc('fcb_me'); if (!me?.id || !Number.isSafeInteger(me.balance) || !['admin', 'leader'].includes(me.role))
+        throw Error('FCB_INVALID_RESPONSE'); const admin = me.role === 'admin'; const [directory, ranking, transactions, archivedTransactions, adminAccounts, investmentData, market, threads, notifications, chat, retention] = await Promise.all([this.rpc('fcb_directory'), this.rpc('fcb_ranking'), this.pages('fcb_ledger', { p_archived: false }), admin ? this.pages('fcb_ledger', { p_archived: true }) : [], admin ? this.rpc('fcb_admin_accounts') : [], admin ? this.rpc('fcb_admin_investment_stats') : this.rpc('fcb_investment_details', {}), this.marketFeed(me.id), this.rpc('fcb_message_threads'), this.rpc('fcb_notifications'), this.chatPage(me.id, peer, count), admin ? this.rpc('fcb_admin_retention') : null]); if (admin && !validRetention(retention))
+        throw Error('FCB_INVALID_RESPONSE'); if (admin ? (!investmentData || !Array.isArray(investmentData.rows) || !Number.isFinite(investmentData.total) || !Number.isFinite(investmentData.weekly)) : !Array.isArray(investmentData))
+        throw Error('FCB_INVALID_RESPONSE'); if (!Array.isArray(threads) || !Array.isArray(notifications) || threads.some(t => !t?.id || t.id === me.id || !t.last || !Number.isSafeInteger(t.unread) || t.unread < 0 || typeof t.archived !== 'boolean') || notifications.some(n => !n?.id || n.to !== me.id))
+        throw Error('FCB_INVALID_RESPONSE'); const map = new Map(); for (const row of [...directory, ...ranking, ...adminAccounts, me])
+        map.set(row.id, { ...map.get(row.id), ...row }); const accounts = [...map.values()].map(a => ({ ...a, role: a.role || 'leader', profile: { leaderName: a.leaderName || '', description: a.description || '' } })); const historical = new Map(); for (const t of [...transactions, ...archivedTransactions])
+        for (const side of ['from', 'to'])
+            if (t[side] && !map.has(t[side]))
+                historical.set(t[side], { id: t[side], country: t[side + 'Country'] || '—', flag: t[side + 'Flag'] || '' }); for (const p of market.posts) {
+        if (!map.has(p.owner))
+            historical.set(p.owner, { id: p.owner, country: p.ownerCountry, flag: p.ownerFlag });
+        for (const c of p.comments)
+            if (!map.has(c.author))
+                historical.set(c.author, { id: c.author, country: c.authorCountry, flag: c.authorFlag });
+    } for (const t of threads)
+        if (!map.has(t.id))
+            historical.set(t.id, { id: t.id, country: t.country, flag: t.flag, closed: t.closed, role: t.id === 'admin' ? 'admin' : 'leader' }); for (const n of notifications)
+        if (n.peer && !map.has(n.peer) && !historical.has(n.peer))
+            historical.set(n.peer, { id: n.peer, country: n.peerCountry || '—' }); return { me, accounts, market, retention, threads, notifications, chat, transactions, archivedTransactions, deletedCountries: [...historical.values()], ranking, investments: admin ? [] : investmentData, investmentStats: admin ? investmentData : null }; }
+}
+exports.CloudRepository = CloudRepository;
 
 },"./App.jsx":function(require,module,exports){
 "use strict";
@@ -1590,8 +1348,8 @@ const i18n_js_1 = require("./i18n.js");
 const lucide_react_1 = require("lucide-react");
 const B = __importStar(require("./bank.js"));
 const repository_js_1 = require("./repository.js");
-const repo = new repository_js_1.LocalRepository();
-const nav = [['dashboard', 'Обзор счёта', lucide_react_1.LayoutDashboard], ['ledger', 'Реестр операций', lucide_react_1.ArrowLeftRight], ['ranking', 'Рейтинг государств', Trophy], ['investments', 'Инвестиции', lucide_react_1.Activity], ['market', 'FCB Market', lucide_react_1.Store], ['countries', 'Государства', lucide_react_1.Globe], ['messages', 'Личные сообщения', ChatIcon], ['notifications', 'Уведомления', BellIcon], ['myProfile', 'Мой профиль', lucide_react_1.Eye], ['admin', 'Управление FCB', lucide_react_1.ShieldCheck]];
+const repo = new repository_js_1.CloudRepository();
+const nav = [['dashboard', 'Обзор счёта', lucide_react_1.LayoutDashboard], ['ledger', 'Реестр операций', lucide_react_1.ArrowLeftRight], ['ranking', 'Рейтинг государств', Trophy], ['market', 'FCB Market', lucide_react_1.Store], ['investments', 'Инвестиции', lucide_react_1.Activity], ['countries', 'Государства', lucide_react_1.Globe], ['messages', 'Личные сообщения', ChatIcon], ['notifications', 'Уведомления', BellIcon], ['myProfile', 'Мой профиль', lucide_react_1.Eye], ['admin', 'Управление FCB', lucide_react_1.ShieldCheck]];
 const sub = { notifications: 'Все события вашего государства в одном месте.', messages: 'Общайтесь с другими государствами и FCB.', investments: 'Развивайте экономику государства и получайте еженедельные дивиденды.', dashboard: 'Управляйте капиталом своего государства.', ledger: 'Единый прозрачный реестр финансовых операций FlatWorld.', market: 'Объявления, предложения и сделки между государствами.', ranking: 'Сравнивайте текущие балансы государств FlatWorld.', countries: 'Каталог государств и их лидеров.', myProfile: 'Управляйте публичным профилем своего государства.', admin: 'Контроль счетов, эмиссии и биржи FlatWorld.' };
 const newFields = { to: '', amount: '', purpose: '', login: '', password: '', country: '', balance: '0', type: 'tender', category: 'sale', direction: 'receive', priceType: 'fixed', image: '', flag: '', disposition: 'bank', confirmation: '', title: '', description: '', price: '', message: '' };
 const titleFor = { notifications: 'Уведомления', messages: 'Личные сообщения', investments: 'Инвестиции', dashboard: 'Обзор счёта', ledger: 'Реестр операций', market: 'FCB Market', ranking: 'Рейтинг государств', countries: 'Государства', myProfile: 'Мой профиль', admin: 'Управление FCB' };
@@ -1636,6 +1394,7 @@ function Field({ label, children, hint }) { return react_1.default.createElement
 function Status({ frozen }) { return react_1.default.createElement("span", { className: 'tag ' + (frozen ? 'bad' : 'good') },
     react_1.default.createElement("i", null),
     frozen ? (0, i18n_js_1.t)("Заморожен") : (0, i18n_js_1.t)("Активен")); }
+const errorText = { FCB_INVALID_RETENTION: "Некорректные сроки хранения.", FCB_ADMIN_REQUIRED: "Требуются права администратора.", FCB_OFFER_CHANGED: "Цена или статус изменились. Откройте объявление заново.", FCB_POST_NOT_OPEN: "Публикация уже закрыта или находится в сделке.", FCB_POST_NOT_FOUND: "Публикация не найдена.", FCB_OFFER_ALREADY_PENDING: "У вас уже есть открытое предложение.", FCB_ALREADY_PAID: "Сделка уже оплачена.", FCB_OFFER_UNAVAILABLE: "Предложение недоступно.", FCB_INVESTMENT_SLOT_USED: 'Инвестиционный слот уже занят.', FCB_INVALID_CREDENTIALS: 'Неверный логин или пароль.', FCB_NETWORK_ERROR: 'Не удалось связаться с сервером.', FCB_PUBLIC_KEY_REQUIRED: 'Нужен публичный ключ Supabase, не секретный.', FCB_PENDING_REQUEST: 'Предыдущая операция не подтверждена. Повтори её с теми же данными.', FCB_ACCOUNT_FROZEN: 'Счёт заморожен.', FCB_INSUFFICIENT_FUNDS: 'Недостаточно доступных средств.', FCB_INVALID_INPUT: 'Проверь введённые данные.', FCB_PASSWORD_POLICY: 'Пароль: минимум 12 символов и не более 72 байт.', FCB_ACCOUNT_ALREADY_EXISTS: 'Логин или название страны уже используется.', FCB_PENDING_DEAL: 'Сначала завершите или отмените согласованные сделки государства.', FCB_OPERATION_UNCERTAIN: 'Результат операции не подтверждён. Проверь данные перед повтором.', FCB_LOGOUT_UNCONFIRMED: 'Локальный выход выполнен, но сервер не подтвердил завершение сессии.', FCB_RATE_LIMITED: 'Слишком много попыток входа. Попробуй позже.' };
 function Empty({ title, description }) { return react_1.default.createElement("div", { className: "empty" },
     react_1.default.createElement("div", { className: "empty-icon" },
         react_1.default.createElement(lucide_react_1.Inbox, { size: 24 })),
@@ -1679,133 +1438,194 @@ class HelpHeading extends react_1.default.Component {
 class App extends react_1.default.Component {
     constructor() {
         super(...arguments);
-        this.state = { language: (0, i18n_js_1.getLanguage)(), db: null, userId: null, tab: 'dashboard', fields: { ...newFields }, login: '', password: '', showPassword: false, busy: false, bootError: '', toast: null, modal: null, search: '', filter: 'all', marketStatus: 'all', mobile: false, archiveView: false, profileId: null, investmentAmounts: {}, chatPeer: null, chatDraft: '', chatSearch: '', chatArchived: false, noticeCategory: 'all', noticeUnread: false };
-        this.refreshRetention = () => { if (!this.state.db)
-            return; try {
-            const db = repo.refresh();
-            if (db)
-                this.setState({ db }, this.readChat);
+        this.state = { publicKey: repo.key, cloudError: "", ready: false, language: (0, i18n_js_1.getLanguage)(), db: null, userId: null, tab: 'dashboard', fields: { ...newFields }, login: '', password: '', showPassword: false, busy: false, bootError: '', toast: null, modal: null, search: '', filter: 'all', marketStatus: 'all', mobile: false, archiveView: false, profileId: null, investmentAmounts: {}, chatPeer: null, chatDraft: '', chatSearch: '', chatArchived: false, chatLimit: 100, noticeCategory: 'all', noticeUnread: false };
+        this.boot = async () => { try {
+            if (await repo.restore()) {
+                const db = await repo.read();
+                this.setState({ db, userId: db.me.id, tab: db.me.role === 'admin' ? 'admin' : 'dashboard' });
+            }
+        }
+        catch (e) {
+            repo.clear();
+            this.notify(e.message, true);
+        }
+        finally {
+            this.setState({ ready: true });
+        } };
+        this.snapshot = async () => { const peer = this.state.tab === 'messages' ? this.state.chatPeer : null, limit = this.state.chatLimit || 100, generation = repo.epoch; let db = await repo.read(peer, limit); if (peer && generation === repo.epoch && this.state.tab === 'messages' && this.state.chatPeer === peer && document.visibilityState !== 'hidden' && db.threads.some(t => t.id === peer && t.unread > 0)) {
+            await repo.rpc('fcb_message_manage', { p_action: 'read', p_target: peer });
+            db = await repo.read(peer, limit);
+        } return db; };
+        this.refreshCloud = async () => { if (!this.me || this.pending || this.loading || document.visibilityState === 'hidden')
+            return; const generation = repo.epoch; this.loading = true; try {
+            const db = await this.snapshot();
+            if (generation === repo.epoch && !this.pending)
+                this.setState({ db, cloudError: '' }, () => { if (this.state.tab === 'messages' && this.state.chatPeer && this.db.chat.peer !== this.state.chatPeer)
+                    this.refreshCloud(); });
+        }
+        catch (e) {
+            if (generation === repo.epoch) {
+                if (!repo.session || ['FCB_ACCOUNT_NOT_LINKED', 'FCB_AUTH_REQUIRED'].includes(e.message) || e.status === 401) {
+                    repo.clear();
+                    this.setState({ db: null, userId: null, modal: null });
+                    this.notify(e.message, true);
+                }
+                else
+                    this.setState({ cloudError: e.message });
+            }
+        }
+        finally {
+            this.loading = false;
+        } };
+        this.login = async (e) => { e.preventDefault(); if (this.pending || !this.state.ready)
+            return; this.pending = true; this.setState({ busy: true }); try {
+            repo.setKey(this.state.publicKey);
+            await repo.login(this.state.login, this.state.password);
+            const db = await repo.read();
+            this.setState({ db, userId: db.me.id, tab: db.me.role === 'admin' ? 'admin' : 'dashboard', login: '', password: '', showPassword: false, chatPeer: null, chatDraft: '', chatSearch: '', chatArchived: false, chatLimit: 100, cloudError: '' });
+            this.notify((0, i18n_js_1.t)('Вход выполнен.'));
+        }
+        catch (e) {
+            repo.clear();
+            this.notify(e.message, true);
+        }
+        finally {
+            this.pending = false;
+            this.setState({ busy: false, password: '' });
+        } };
+        this.logout = async () => { if (this.pending)
+            return; this.pending = true; this.setState({ db: null, userId: null, modal: null, tab: 'dashboard', fields: { ...newFields }, investmentAmounts: {}, chatPeer: null, chatDraft: '', chatSearch: '', chatArchived: false, chatLimit: 100, mobile: false, cloudError: '' }); try {
+            await repo.logout();
+            this.notify((0, i18n_js_1.t)('Вы вышли из системы.'));
         }
         catch (e) {
             this.notify(e.message, true);
+        }
+        finally {
+            this.pending = false;
+        } };
+        this.act = async (fn, message, close = true) => { if (this.pending || this.state.cloudError)
+            return false; if (this.loading) {
+            this.notify((0, i18n_js_1.t)("Идёт обновление. Повтори действие."), true);
+            return false;
+        } this.pending = true; this.setState({ busy: true }); try {
+            const command = fn(this.db, this.me.id);
+            const { name, args } = command;
+            const financial = ['fcb_transfer', 'fcb_admin_adjust'].includes(name);
+            if (financial) {
+                const signature = JSON.stringify([this.me.id, name, args]);
+                let pending;
+                try {
+                    pending = JSON.parse(sessionStorage.getItem('fcb.cloud.pending.' + this.me.id) || 'null');
+                }
+                catch { }
+                ;
+                if (pending && pending.signature !== signature)
+                    throw Error('FCB_PENDING_REQUEST');
+                this.retry = pending || { signature, id: crypto.randomUUID() };
+                sessionStorage.setItem('fcb.cloud.pending.' + this.me.id, JSON.stringify(this.retry));
+                args.p_request_id = this.retry.id;
+            }
+            let result;
+            try {
+                result = name === 'admin' ? await repo.admin(args) : await repo.rpc(name, args);
+            }
+            catch (e) {
+                if (financial && e.status && e.status < 500 && !['FCB_AUTH_REQUIRED', 'FCB_ACCOUNT_NOT_LINKED'].includes(e.message)) {
+                    sessionStorage.removeItem('fcb.cloud.pending.' + this.me.id);
+                    this.retry = null;
+                }
+                if (!financial && (!e.status || e.status >= 500)) {
+                    this.setState({ cloudError: 'FCB_OPERATION_UNCERTAIN', modal: null, fields: { ...newFields } });
+                }
+                throw e;
+            }
+            if (financial) {
+                sessionStorage.removeItem('fcb.cloud.pending.' + this.me.id);
+                this.retry = null;
+            }
+            this.setState(close ? { modal: null, fields: { ...newFields } } : {});
+            try {
+                const db = await this.snapshot();
+                this.setState({ db, cloudError: '' });
+            }
+            catch (e) {
+                this.setState({ cloudError: e.message });
+            }
+            if (name === 'fcb_invest')
+                this.setState({ investmentAmounts: {} });
+            this.notify(name === 'fcb_admin_force_dividends' ? (0, i18n_js_1.t)("Начислено") + ': ' + B.fmt(result.paid) + ' · ' + (0, i18n_js_1.t)("Отложено стран") + ': ' + result.deferred : result?.notificationCreated === false ? (0, i18n_js_1.t)('Пароль изменён.') + ' · FCB_NOTIFICATION_FAILED' : message);
+            return true;
+        }
+        catch (e) {
+            this.notify(e.message, true);
+            return false;
+        }
+        finally {
+            this.pending = false;
+            this.setState({ busy: false });
         } };
         this.changeLanguage = language => { (0, i18n_js_1.setLanguage)(language); this.setState({ language, toast: null }); };
         this.languageSwitch = () => react_1.default.createElement(LanguageSwitch, { language: this.state.language, onChange: this.changeLanguage });
-        this.sync = e => { if (e.key === B.DB_KEY) {
-            try {
-                const db = repo.read();
-                if (db) {
-                    if (this.state.userId && !db.accounts.some(a => a.id === this.state.userId)) {
-                        sessionStorage.removeItem(B.SESSION_KEY);
-                        this.setState({ db, userId: null, modal: null, tab: 'dashboard', fields: { ...newFields } });
-                    }
-                    else
-                        this.setState({ db });
-                }
-            }
-            catch (err) {
-                this.notify(err.message, true);
-            }
-        } };
-        this.escape = e => { if (e.key === 'Escape')
+        this.escape = e => { if (e.key === 'Escape' && !this.pending)
             this.setState({ modal: null, mobile: false }); };
         this.notify = (message, error = false) => { clearTimeout(this.toastTimer); this.setState({ toast: { message, error } }); this.toastTimer = setTimeout(() => this.setState({ toast: null }), 4500); };
         this.field = (name, value) => this.setState(s => ({ fields: { ...s.fields, [name]: value } }));
         this.input = (name, props = {}) => react_1.default.createElement("input", { ...props, value: this.state.fields[name] ?? '', onChange: e => this.field(name, e.target.value) });
         this.area = (name, props = {}) => react_1.default.createElement("textarea", { ...props, value: this.state.fields[name] ?? '', onChange: e => this.field(name, e.target.value) });
         this.select = (name, options, props = {}) => react_1.default.createElement("select", { ...props, value: this.state.fields[name] ?? '', onChange: e => this.field(name, e.target.value) }, options);
-        this.go = tab => this.setState({ noticeCategory: 'all', noticeUnread: false, chatPeer: null, chatDraft: '', chatSearch: '', chatArchived: false, tab, profileId: null, archiveView: false, search: '', filter: 'all', marketStatus: 'all', mobile: false, modal: null, fields: { ...newFields } });
-        this.open = (kind, data = {}) => this.setState({ flagLoading: false, modal: { kind, ...data }, fields: { ...newFields, ...(data.fields || {}) } });
-        this.close = () => this.setState({ flagLoading: false, modal: null, fields: { ...newFields } });
-        this.act = (fn, message, close = true) => { try {
-            const db = repo.transact(d => fn(d, this.state.userId));
-            this.setState({ db, ...(close ? { modal: null, fields: { ...newFields } } : {}) });
-            this.notify(message);
-            return true;
-        }
-        catch (e) {
-            this.notify(e.message, true);
-            return false;
-        } };
-        this.login = async (e) => { e.preventDefault(); if (this.state.busy)
-            return; this.setState({ busy: true }); try {
-            const db = repo.refresh(), a = await B.authenticate(db, this.state.login, this.state.password);
-            sessionStorage.setItem(B.SESSION_KEY, a.id);
-            this.setState({ db, userId: a.id, password: '', login: '', tab: a.role === 'admin' ? 'admin' : 'dashboard', showPassword: false, investmentAmounts: {}, chatPeer: null, chatDraft: '', chatSearch: '', chatArchived: false });
-            this.notify((0, i18n_js_1.t)("Вход выполнен."));
-        }
-        catch (e) {
-            this.notify(e.message, true);
-        }
-        finally {
-            this.setState({ busy: false });
-        } };
-        this.logout = () => { sessionStorage.removeItem(B.SESSION_KEY); this.setState({ chatPeer: null, chatDraft: '', chatSearch: '', investmentAmounts: {}, userId: null, tab: 'dashboard', profileId: null, modal: null, search: '', fields: { ...newFields }, mobile: false }); this.notify((0, i18n_js_1.t)("Вы вышли из системы.")); };
+        this.go = tab => { if (this.pending)
+            return; this.setState({ noticeCategory: 'all', noticeUnread: false, chatPeer: null, chatDraft: '', chatSearch: '', chatArchived: false, chatLimit: 100, tab, profileId: null, archiveView: false, search: '', filter: 'all', marketStatus: 'all', mobile: false, modal: null, fields: { ...newFields } }); };
+        this.open = (kind, data = {}) => { if (this.pending || this.state.cloudError)
+            return; const p = this.db?.market.posts.find(x => x.id === data.id), o = p?.offers.find(x => x.id === data.offerId); this.setState({ flagLoading: false, modal: { kind, ...data, expectedOffer: o ? { amount: o.amount, updated: o.updated } : null, expectedAmount: kind === 'buyPost' ? p?.price : kind === 'payPost' ? p?.deal?.amount : null }, fields: { ...newFields, ...(data.fields || {}) } }); };
+        this.close = () => { if (!this.pending)
+            this.setState({ flagLoading: false, modal: null, fields: { ...newFields } }); };
         this.viewCountry = id => { if (!this.countries.some(a => a.id === id))
             return; this.setState({ tab: id === this.me.id ? 'myProfile' : 'countries', profileId: id, search: '', filter: 'all', mobile: false, modal: null, fields: { ...newFields } }, () => window.scrollTo(0, 0)); };
-        this.noticeAction = (n, open = false) => { try {
-            const db = repo.transact(d => B.markNotificationRead(d, this.me.id, n.id));
-            this.setState({ db }, () => { if (!open)
-                return; if (n.kind === 'message' && B.identity(db, n.peer)) {
-                this.openChat(n.peer);
+        this.noticeAction = async (n, open = false) => { if (this.pending)
+            return; if (!n.readAt && !await this.act((d, id) => B.markNotificationRead(d, id, n.id), (0, i18n_js_1.t)("Уведомление прочитано."), false))
+            return; if (!open)
+            return; if (n.kind === 'message' && B.chatIdentity(this.db, n.peer)) {
+            this.openChat(n.peer);
+            return;
+        } if (n.postId) {
+            const post = this.db.market.posts.find(p => p.id === n.postId);
+            if (post) {
+                this.go('market');
+                this.setState({ search: post.title }, () => document.getElementById('market-post-' + post.id)?.scrollIntoView({ block: 'start' }));
                 return;
-            } if (n.postId) {
-                const post = db.market.posts.find(p => p.id === n.postId);
-                if (post) {
-                    this.go('market');
-                    this.setState({ search: post.title }, () => { const el = document.getElementById('market-post-' + post.id); if (el)
-                        el.scrollIntoView({ block: 'start' }); });
-                    return;
-                }
-            } if (n.category === 'bank') {
-                this.go('ledger');
-                this.setState({ filter: 'mine' });
             }
-            else if (n.category === 'investments') {
-                this.go(this.isAdmin ? 'admin' : 'investments');
-            }
-            else if (n.category === 'system') {
-                this.go('dashboard');
-            } });
+        } if (n.category === 'bank') {
+            this.go('ledger');
+            this.setState({ filter: 'mine' });
         }
-        catch (e) {
-            this.notify(e.message, true);
-        } };
-        this.openChat = (peer, draft = '') => { if (peer === this.me?.id || !B.identity(this.db, peer))
-            return; this.setState({ tab: 'messages', chatPeer: peer, chatDraft: draft, chatSearch: '', mobile: false, modal: null, profileId: null, fields: { ...newFields } }, () => { this.readChat(); this.scrollChat(); }); };
-        this.readChat = () => { const { chatPeer, tab } = this.state; if (tab !== 'messages' || !chatPeer || !this.me || document.visibilityState === 'hidden')
-            return; const id = this.me.id; if (!B.messagesWith(this.db, id, chatPeer).some(m => m.to === id && !m.readAt))
-            return; try {
-            const db = repo.transact(d => B.markMessagesRead(d, id, chatPeer));
-            this.setState({ db });
-        }
-        catch (e) {
-            this.notify(e.message, true);
-        } };
+        else if (n.category === 'investments')
+            this.go(this.isAdmin ? 'admin' : 'investments');
+        else if (n.category === 'system')
+            this.go('dashboard'); };
+        this.openChat = (peer, draft = '') => { if (this.pending || !this.me || peer === this.me?.id || !B.chatIdentity(this.db, peer))
+            return; if (this.loading) {
+            this.notify((0, i18n_js_1.t)('Идёт обновление. Повтори действие.'), true);
+            return;
+        } this.setState({ tab: 'messages', chatPeer: peer, chatLimit: 100, chatDraft: draft, chatSearch: '', chatArchived: B.isChatArchived(this.db, this.me.id, peer), mobile: false, modal: null, profileId: null, fields: { ...newFields } }, () => { this.refreshCloud(); }); };
+        this.moreChat = () => { if (this.pending || this.loading)
+            return; const el = this.chatHistory, previous = el?.scrollHeight || 0; this.setState(s => ({ chatLimit: Math.min(s.chatLimit + 100, 10000) }), async () => { await this.refreshCloud(); if (el)
+            requestAnimationFrame(() => { el.scrollTop += el.scrollHeight - previous; }); }); };
         this.scrollChat = () => { const el = this.chatHistory; if (el)
             el.scrollTop = el.scrollHeight; };
-        this.sendChat = e => { e.preventDefault(); const { chatPeer, chatDraft } = this.state; try {
-            const db = repo.transact(d => B.sendMessage(d, this.me.id, { to: chatPeer, text: chatDraft }));
-            this.setState({ db, chatDraft: '', chatArchived: false }, this.scrollChat);
-        }
-        catch (err) {
-            this.notify(err.message, true);
-        } };
+        this.sendChat = async (e) => { e.preventDefault(); const { chatPeer, chatDraft } = this.state; if (!chatPeer || this.db.chat.peer !== chatPeer)
+            return; if (await this.act((d, id) => B.sendMessage(d, id, { to: chatPeer, text: chatDraft }), (0, i18n_js_1.t)("Сообщение отправлено."), false))
+            this.setState({ chatDraft: '', chatArchived: false }, this.scrollChat); };
     }
-    componentDidMount() { (0, i18n_js_1.setLanguage)(this.state.language); repo.init().then(db => { const id = sessionStorage.getItem(B.SESSION_KEY); this.setState({ db, userId: db.accounts.some(a => a.id === id) ? id : null }); }).catch(e => this.setState({ bootError: e.message })); window.addEventListener('storage', this.sync); window.addEventListener('keydown', this.escape); document.addEventListener('visibilitychange', this.refreshRetention); this.retentionTimer = setInterval(this.refreshRetention, 60000); }
-    componentDidUpdate(prevProps, prev) { if (this.state.tab === 'messages' && this.state.chatPeer && this.me && (prev.db !== this.state.db || prev.chatPeer !== this.state.chatPeer || prev.tab !== this.state.tab)) {
-        this.readChat();
-        if (prev.chatPeer !== this.state.chatPeer || prev.tab !== this.state.tab)
-            this.scrollChat();
-    } }
-    componentWillUnmount() { window.removeEventListener('storage', this.sync); window.removeEventListener('keydown', this.escape); clearTimeout(this.toastTimer); clearInterval(this.retentionTimer); document.removeEventListener('visibilitychange', this.refreshRetention); }
+    componentDidMount() { (0, i18n_js_1.setLanguage)(this.state.language); window.addEventListener('keydown', this.escape); document.addEventListener('visibilitychange', this.refreshCloud); this.timer = setInterval(this.refreshCloud, 15000); this.boot(); }
+    componentWillUnmount() { window.removeEventListener('keydown', this.escape); document.removeEventListener('visibilitychange', this.refreshCloud); clearInterval(this.timer); clearTimeout(this.toastTimer); }
     get me() { return this.state.db?.accounts.find(a => a.id === this.state.userId); }
     get db() { return this.state.db; }
     get isAdmin() { return this.me?.role === 'admin'; }
     get countries() { return this.db.accounts.filter(a => a.role === 'leader'); }
     toast() { const t = this.state.toast; return t && react_1.default.createElement("div", { className: 'toast ' + (t.error ? 'error' : ''), role: "status" },
         t.error ? react_1.default.createElement(lucide_react_1.AlertCircle, { size: 21 }) : react_1.default.createElement(lucide_react_1.CircleCheck, { size: 21 }),
-        react_1.default.createElement("span", null, (0, i18n_js_1.t)(t.message)),
+        react_1.default.createElement("span", null, errorText[t.message] ? (0, i18n_js_1.t)(errorText[t.message]) + " · " + t.message : (0, i18n_js_1.t)(t.message)),
         react_1.default.createElement("button", { "aria-label": (0, i18n_js_1.t)("Закрыть уведомление"), onClick: () => this.setState({ toast: null }) },
             react_1.default.createElement(lucide_react_1.X, { size: 17 }))); }
     loginScreen() { const s = this.state; return react_1.default.createElement("div", { className: "login-shell" },
@@ -1843,14 +1663,16 @@ class App extends react_1.default.Component {
                 react_1.default.createElement("h2", null, (0, i18n_js_1.t)("Вход в FCB")),
                 react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Войдите в личный кабинет своего государства.")),
                 s.bootError ? react_1.default.createElement("div", { className: "notice danger" }, (0, i18n_js_1.t)(s.bootError)) : react_1.default.createElement("form", { onSubmit: this.login },
+                    react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Публичный ключ Supabase"), hint: (0, i18n_js_1.t)("Только sb_publishable_… или legacy anon key. Сохраняется в браузере.") },
+                        react_1.default.createElement("input", { required: true, spellCheck: false, autoComplete: "off", value: s.publicKey, onChange: e => this.setState({ publicKey: e.target.value }) })),
                     react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Никнейм / Страна") },
                         react_1.default.createElement("input", { required: true, autoComplete: "username", placeholder: (0, i18n_js_1.t)("Введите логин"), value: s.login, onChange: e => this.setState({ login: e.target.value }) })),
                     react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Пароль") },
                         react_1.default.createElement("div", { className: "password-wrap" },
                             react_1.default.createElement("input", { required: true, autoComplete: "current-password", type: s.showPassword ? 'text' : 'password', placeholder: (0, i18n_js_1.t)("Введите пароль"), value: s.password, onChange: e => this.setState({ password: e.target.value }) }),
                             react_1.default.createElement("button", { type: "button", "aria-label": (0, i18n_js_1.t)("Показать или скрыть пароль"), onClick: () => this.setState({ showPassword: !s.showPassword }) }, s.showPassword ? react_1.default.createElement(lucide_react_1.EyeOff, { size: 18 }) : react_1.default.createElement(lucide_react_1.Eye, { size: 18 })))),
-                    react_1.default.createElement(Button, { className: "full login-submit", disabled: s.busy || !s.db },
-                        s.busy ? (0, i18n_js_1.t)("Проверка…") : s.db ? (0, i18n_js_1.t)("Войти в систему") : (0, i18n_js_1.t)("Загрузка…"),
+                    react_1.default.createElement(Button, { className: "full login-submit", disabled: s.busy || !s.ready },
+                        s.busy ? (0, i18n_js_1.t)("Проверка…") : s.ready ? (0, i18n_js_1.t)("Войти в систему") : (0, i18n_js_1.t)("Загрузка…"),
                         react_1.default.createElement(lucide_react_1.ArrowRight, { size: 17 }))),
                 react_1.default.createElement("div", { className: "login-note" },
                     react_1.default.createElement(lucide_react_1.ShieldCheck, { size: 19 }),
@@ -1894,7 +1716,7 @@ class App extends react_1.default.Component {
                     this.input('amount', { required: true, type: 'number', min: 1, max: me.balance, step: 1, placeholder: '0' }),
                     react_1.default.createElement("span", null, "f$"))),
             react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Назначение платежа") }, this.input('purpose', { required: true, maxLength: 240, placeholder: (0, i18n_js_1.t)("Например, оплата контракта") })),
-            react_1.default.createElement(Button, { className: "full", disabled: me.frozen || me.balance <= 0 },
+            react_1.default.createElement(Button, { className: "full", disabled: me.frozen || me.balance <= 0 || !!this.state.cloudError || this.state.busy },
                 (0, i18n_js_1.t)("Подтвердить перевод "),
                 react_1.default.createElement(lucide_react_1.ArrowUpRight, { size: 17 }))),
         me.frozen && react_1.default.createElement("p", { className: "muted small" }, (0, i18n_js_1.t)("Счёт заморожен. Переводы недоступны."))); }
@@ -1926,13 +1748,13 @@ class App extends react_1.default.Component {
                     react_1.default.createElement("div", null,
                         react_1.default.createElement("h3", null, (0, i18n_js_1.t)("Полномочия FCB")),
                         react_1.default.createElement("p", null, (0, i18n_js_1.t)("Центральное управление")))),
-                react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Создавайте счета государств, управляйте капиталом и модерируйте биржу.")),
+                react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Создавайте счета государств и управляйте капиталом.")),
                 react_1.default.createElement(Button, { className: "full", onClick: () => this.go('admin') },
                     (0, i18n_js_1.t)("Открыть управление "),
                     react_1.default.createElement(lucide_react_1.ArrowRight, { size: 17 }))) : this.transferForm()),
         react_1.default.createElement("div", { className: "stats-grid" },
-            react_1.default.createElement(Stat, { label: (0, i18n_js_1.t)("Входящие переводы"), value: B.fmt(incoming), icon: lucide_react_1.ArrowDownLeft, detail: (0, i18n_js_1.t)("За всё время · без эмиссии") }),
-            react_1.default.createElement(Stat, { label: (0, i18n_js_1.t)("Исходящие операции"), value: B.fmt(outgoing), icon: lucide_react_1.ArrowUpRight, detail: (0, i18n_js_1.t)("За всё время") }),
+            react_1.default.createElement(Stat, { label: (0, i18n_js_1.t)("Входящие переводы"), value: B.fmt(incoming), icon: lucide_react_1.ArrowDownLeft, detail: (0, i18n_js_1.t)("Доступный реестр · без эмиссии") }),
+            react_1.default.createElement(Stat, { label: (0, i18n_js_1.t)("Исходящие операции"), value: B.fmt(outgoing), icon: lucide_react_1.ArrowUpRight, detail: (0, i18n_js_1.t)("Доступный реестр") }),
             react_1.default.createElement(Stat, { label: (0, i18n_js_1.t)("Государства в системе"), value: this.countries.length, icon: lucide_react_1.Globe, detail: (0, i18n_js_1.t)("Зарегистрированные счета") })),
         react_1.default.createElement("section", { className: "panel ledger-panel" },
             react_1.default.createElement("div", { className: "section-heading" },
@@ -1950,7 +1772,7 @@ class App extends react_1.default.Component {
         react_1.default.createElement("div", { className: "stats-grid" },
             react_1.default.createElement(Stat, { label: (0, i18n_js_1.t)("Операций в реестре"), value: source.length, icon: lucide_react_1.Activity, detail: (0, i18n_js_1.t)("Все типы операций") }),
             react_1.default.createElement(Stat, { label: (0, i18n_js_1.t)("Объём переводов"), value: B.fmt(source.filter(t => t.from && t.to).reduce((n, t) => n + t.amount, 0)), icon: lucide_react_1.ArrowLeftRight, detail: (0, i18n_js_1.t)("Между счетами") }),
-            react_1.default.createElement(Stat, { label: (0, i18n_js_1.t)("Капитал в системе"), value: B.fmt(db.accounts.reduce((n, a) => n + a.balance, 0)), icon: lucide_react_1.Wallet, detail: (0, i18n_js_1.t)("Все счета FCB") })),
+            react_1.default.createElement(Stat, { label: (0, i18n_js_1.t)("Капитал в системе"), value: this.isAdmin ? B.fmt(db.accounts.reduce((n, a) => n + a.balance, 0)) : B.fmt(db.ranking.reduce((n, a) => n + a.balance, 0)), icon: lucide_react_1.Wallet, detail: (0, i18n_js_1.t)(this.isAdmin ? "Все счета FCB" : "Только средства на счетах государств") })),
         react_1.default.createElement("section", { className: "panel ledger-panel" },
             react_1.default.createElement("div", { className: "section-heading" },
                 react_1.default.createElement("div", null,
@@ -1976,7 +1798,7 @@ class App extends react_1.default.Component {
                     react_1.default.createElement("option", { value: "transfers" }, (0, i18n_js_1.t)("Переводы и сделки")),
                     react_1.default.createElement("option", { value: "bank" }, (0, i18n_js_1.t)("Эмиссия и списания")))),
             this.ledgerTable(rows))); }
-    market() { const { filter, search, marketStatus } = this.state, db = this.db, me = this.me; const posts = db.market?.posts ?? [], fav = db.market?.favorites[me.id] ?? [], mine = p => p.owner === me.id, needs = p => p.status === 'open' && p.offers.some(o => o.status === 'pending' && o.lastBy !== me.id && (mine(p) || o.other === me.id)) || p.status === 'agreed' && p.deal.payer === me.id; const alerts = posts.filter(needs).length; const rows = posts.filter(p => (filter === 'all' || filter === 'mine' && mine(p) || filter === 'saved' && fav.includes(p.id) || filter === 'alerts' && needs(p) || filter === p.category) && (marketStatus === 'all' || marketStatus === 'active' && ['open', 'agreed'].includes(p.status) || marketStatus === 'closed' && ['paid', 'cancelled'].includes(p.status)) && [p.title, p.description, B.country(db, p.owner)].some(s => B.key(s).includes(B.key(search)))); return react_1.default.createElement(react_1.default.Fragment, null,
+    market() { const { filter, search, marketStatus } = this.state, db = this.db, me = this.me; const posts = db.market?.posts ?? [], fav = db.market?.favorites[me.id] ?? [], mine = p => p.owner === me.id, needs = p => p.status === 'open' && p.offers.some(o => o.status === 'pending' && o.lastBy !== me.id && (mine(p) || o.other === me.id)) || p.status === 'agreed' && p.deal?.payer === me.id; const alerts = posts.filter(needs).length; const rows = posts.filter(p => (filter === 'all' || filter === 'mine' && mine(p) || filter === 'saved' && fav.includes(p.id) || filter === 'alerts' && needs(p) || filter === p.category) && (marketStatus === 'all' || marketStatus === 'active' && ['open', 'agreed'].includes(p.status) || marketStatus === 'closed' && ['paid', 'cancelled'].includes(p.status)) && [p.title, p.description, B.country(db, p.owner)].some(s => B.key(s).includes(B.key(search)))); return react_1.default.createElement(react_1.default.Fragment, null,
         react_1.default.createElement("div", { className: "market-banner panel" },
             react_1.default.createElement("div", null,
                 react_1.default.createElement("div", { className: "eyebrow" },
@@ -1999,7 +1821,7 @@ class App extends react_1.default.Component {
                     react_1.default.createElement("option", { value: "closed" }, (0, i18n_js_1.t)("Завершённые"))))),
         react_1.default.createElement("div", { className: "social-feed" }, rows.length ? rows.map(p => this.postCard(p)) : react_1.default.createElement("section", { className: "panel" },
             react_1.default.createElement(Empty, { title: (0, i18n_js_1.t)("Пока нет публикаций"), description: (0, i18n_js_1.t)("Создайте объявление или измените фильтры поиска.") })))); }
-    postCard(p) { const db = this.db, me = this.me, owner = p.owner === me.id, can = !this.isAdmin && !me.frozen, open = p.status === 'open', saved = (db.market.favorites[me.id] ?? []).includes(p.id), offers = p.offers.filter(o => owner || o.other === me.id), pending = offers.filter(o => o.status === 'pending').length, deal = p.deal && (owner || p.deal.other === me.id), state = { open: (0, i18n_js_1.t)("Активна"), agreed: (0, i18n_js_1.t)("Сделка согласована"), paid: (0, i18n_js_1.t)("Оплачена"), cancelled: (0, i18n_js_1.t)(p.expired ? "Срок истёк" : "Закрыта") }; return react_1.default.createElement("article", { className: "panel social-post", key: p.id, id: "market-post-" + p.id },
+    postCard(p) { const db = this.db, me = this.me, owner = p.owner === me.id, can = !this.isAdmin && !me.frozen && !B.identity(db, p.owner)?.frozen, open = p.status === 'open', saved = (db.market.favorites[me.id] ?? []).includes(p.id), offers = p.offers.filter(o => owner || o.other === me.id), pending = offers.filter(o => o.status === 'pending').length, deal = p.deal && (owner || p.deal.other === me.id), state = { open: (0, i18n_js_1.t)("Активна"), agreed: (0, i18n_js_1.t)("Сделка согласована"), paid: (0, i18n_js_1.t)("Оплачена"), cancelled: (0, i18n_js_1.t)(p.expired ? "Срок истёк" : "Закрыта") }; return react_1.default.createElement("article", { className: "panel social-post", key: p.id, id: "market-post-" + p.id },
         react_1.default.createElement("header", { className: "social-head" },
             react_1.default.createElement(Avatar, { account: B.identity(db, p.owner), className: "social-avatar" }),
             react_1.default.createElement("div", { className: "social-author" },
@@ -2023,7 +1845,7 @@ class App extends react_1.default.Component {
                 can && open && !owner && !pending && (p.priceType === 'fixed' && p.direction === 'receive' ? react_1.default.createElement(Button, { onClick: () => this.open('buyPost', { id: p.id }) },
                     (0, i18n_js_1.t)("Купить "),
                     react_1.default.createElement(lucide_react_1.ArrowRight, { size: 16 })) : react_1.default.createElement(Button, { onClick: () => this.open('offerPost', { id: p.id }) }, p.priceType === 'fixed' ? (0, i18n_js_1.t)("Откликнуться") : (0, i18n_js_1.t)("Предложить цену"))),
-                can && p.status === 'agreed' && p.deal.payer === me.id && react_1.default.createElement(Button, { onClick: () => this.open('payPost', { id: p.id }) }, (0, i18n_js_1.t)("Оплатить сделку")),
+                can && p.status === 'agreed' && p.deal?.payer === me.id && react_1.default.createElement(Button, { onClick: () => this.open('payPost', { id: p.id }) }, (0, i18n_js_1.t)("Оплатить сделку")),
                 deal && react_1.default.createElement("span", { className: "gold" }, B.fmt(p.deal.amount)),
                 open && pending > 0 && react_1.default.createElement(Button, { kind: "secondary", onClick: () => this.open('postOffers', { id: p.id }) },
                     (0, i18n_js_1.t)("Предложения · "),
@@ -2042,7 +1864,10 @@ class App extends react_1.default.Component {
                     react_1.default.createElement(lucide_react_1.ArrowLeftRight, { size: 16 }),
                     (0, i18n_js_1.t)(" Мои предложения"),
                     owner ? ' · ' + offers.length : ''),
-                react_1.default.createElement("button", { className: saved ? 'gold' : '', onClick: () => this.act((d, id) => B.toggleFavorite(d, id, p.id), saved ? (0, i18n_js_1.t)("Удалено из избранного.") : (0, i18n_js_1.t)("Добавлено в избранное."), false) }, saved ? (0, i18n_js_1.t)("★ В избранном") : (0, i18n_js_1.t)("☆ Сохранить"))))); }
+                react_1.default.createElement("button", { className: saved ? 'gold' : '', onClick: () => this.act((d, id) => B.setFavorite(d, id, p.id, !saved), saved ? (0, i18n_js_1.t)("Удалено из избранного.") : (0, i18n_js_1.t)("Добавлено в избранное."), false) }, saved ? (0, i18n_js_1.t)("★ В избранном") : (0, i18n_js_1.t)("☆ Сохранить"))))); }
+    componentDidUpdate(prevProps, prev) { if (this.state.tab === 'messages' && this.state.chatPeer && this.db?.chat?.peer === this.state.chatPeer && (prev.db?.chat?.peer !== this.state.chatPeer || prev.chatPeer !== this.state.chatPeer || prev.tab !== this.state.tab)) {
+        this.scrollChat();
+    } }
     notificationsPage() { const db = this.db, me = this.me, all = B.notificationsFor(db, me.id), unread = B.unreadNotifications(db, me.id), { noticeCategory, noticeUnread } = this.state, rows = all.filter(n => (noticeCategory === 'all' || n.category === noticeCategory) && (!noticeUnread || !n.readAt)); return react_1.default.createElement(react_1.default.Fragment, null,
         react_1.default.createElement("section", { className: "panel notice-summary" },
             react_1.default.createElement("div", null,
@@ -2059,10 +1884,10 @@ class App extends react_1.default.Component {
                     ": ",
                     all.length)),
             react_1.default.createElement("div", { className: "notice-actions" },
-                react_1.default.createElement(Button, { kind: "secondary", disabled: !unread, onClick: () => this.act((d, id) => B.markAllNotificationsRead(d, id), (0, i18n_js_1.t)("Все уведомления прочитаны."), false) },
+                react_1.default.createElement(Button, { kind: "secondary", disabled: this.state.busy || !!this.state.cloudError || !unread, onClick: () => this.act((d, id) => B.markAllNotificationsRead(d, id), (0, i18n_js_1.t)("Все уведомления прочитаны."), false) },
                     react_1.default.createElement(lucide_react_1.Check, { size: 17 }),
                     (0, i18n_js_1.t)("Прочитать все")),
-                react_1.default.createElement(Button, { kind: "secondary", disabled: !all.some(n => n.readAt), onClick: () => this.act((d, id) => B.clearReadNotifications(d, id), (0, i18n_js_1.t)("Прочитанные уведомления удалены."), false) }, (0, i18n_js_1.t)("Очистить прочитанные")))),
+                react_1.default.createElement(Button, { kind: "secondary", disabled: this.state.busy || !!this.state.cloudError || !all.some(n => n.readAt), onClick: () => this.act((d, id) => B.clearReadNotifications(d, id), (0, i18n_js_1.t)("Прочитанные уведомления удалены."), false) }, (0, i18n_js_1.t)("Очистить прочитанные")))),
         react_1.default.createElement("section", { className: "panel notice-panel" },
             react_1.default.createElement("div", { className: "notice-toolbar" },
                 react_1.default.createElement("div", { className: "tabs notice-tabs" }, [['all', 'Все'], ...Object.entries(noticeGroups)].map(([k, label]) => react_1.default.createElement("button", { key: k, className: noticeCategory === k ? 'selected' : '', onClick: () => this.setState({ noticeCategory: k }) }, (0, i18n_js_1.t)(label)))),
@@ -2079,7 +1904,7 @@ class App extends react_1.default.Component {
                     react_1.default.createElement("h3", null,
                         (0, i18n_js_1.t)(noticeTitles[n.kind] || 'Уведомления'),
                         !n.readAt && react_1.default.createElement("span", { className: "notice-dot", "aria-label": (0, i18n_js_1.t)("Непрочитанное") })),
-                    react_1.default.createElement("p", null, [n.peer ? B.country(db, n.peer) : '', n.title || '', n.amount !== undefined ? B.fmt(n.amount) : ''].filter(Boolean).join(' · ')),
+                    react_1.default.createElement("p", null, [n.peer ? (n.peerCountry || B.country(db, n.peer)) : '', n.title || '', n.amount !== undefined ? B.fmt(n.amount) : ''].filter(Boolean).join(' · ')),
                     n.postId && !canOpen && react_1.default.createElement("small", { className: "muted" }, (0, i18n_js_1.t)("Публикация больше недоступна."))),
                 react_1.default.createElement("div", { className: "notice-row-actions" },
                     !n.readAt && react_1.default.createElement(Button, { kind: "secondary", onClick: () => this.noticeAction(n), "aria-label": (0, i18n_js_1.t)("Отметить прочитанным"), title: (0, i18n_js_1.t)("Отметить прочитанным") },
@@ -2088,6 +1913,69 @@ class App extends react_1.default.Component {
                         (0, i18n_js_1.t)("Открыть"),
                         react_1.default.createElement(lucide_react_1.ChevronRight, { size: 16 })))); }) : react_1.default.createElement(Empty, { title: (0, i18n_js_1.t)("Нет уведомлений"), description: (0, i18n_js_1.t)("Новые события будут появляться здесь.") })),
             react_1.default.createElement("p", { className: "notice-foot muted" }, (0, i18n_js_1.t)("Хранятся последние 200 уведомлений вашего аккаунта. Очистка не удаляет операции или переписки.")))); }
+    messagesPage() { const db = this.db, me = this.me, { chatPeer, chatDraft, chatSearch, chatArchived } = this.state, threads = B.messageThreads(db, me.id), peers = B.chatPeers(db), peer = chatPeer ? B.chatIdentity(db, chatPeer) : null, live = peer && peers.some(a => a.id === peer.id), items = chatPeer && peer ? B.messagesWith(db, me.id, chatPeer) : [], q = B.key(chatSearch); const loadingChat = !!peer && db.chat.peer !== peer.id; const list = threads.filter(x => B.isChatArchived(db, me.id, x.id) === chatArchived && B.key(x.country).includes(q)); return react_1.default.createElement(react_1.default.Fragment, null,
+        react_1.default.createElement("section", { className: "panel chat-layout" },
+            react_1.default.createElement("aside", { className: 'chat-list ' + (peer ? 'chat-list-hidden' : '') },
+                react_1.default.createElement("div", { className: "chat-list-header" },
+                    react_1.default.createElement("h3", null, (0, i18n_js_1.t)("Диалоги")),
+                    react_1.default.createElement("span", { className: "muted" },
+                        B.unreadMessages(db, me.id),
+                        " ",
+                        (0, i18n_js_1.t)("непрочитанных"))),
+                react_1.default.createElement("div", { className: "chat-new" },
+                    react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Новый диалог") },
+                        react_1.default.createElement("select", { "aria-label": (0, i18n_js_1.t)("Новый диалог"), value: "", onChange: e => { if (e.target.value)
+                                this.openChat(e.target.value); } },
+                            react_1.default.createElement("option", { value: "" }, (0, i18n_js_1.t)("Выберите государство")),
+                            peers.map(a => react_1.default.createElement("option", { key: a.id, value: a.id }, a.country)))),
+                    react_1.default.createElement("div", { className: "search" },
+                        react_1.default.createElement(lucide_react_1.Search, { size: 16 }),
+                        react_1.default.createElement("input", { "aria-label": (0, i18n_js_1.t)("Поиск диалогов"), placeholder: (0, i18n_js_1.t)("Поиск диалогов"), value: chatSearch, onChange: e => this.setState({ chatSearch: e.target.value }) }))),
+                react_1.default.createElement("div", { className: "chat-tabs", role: "group" },
+                    react_1.default.createElement("button", { className: !chatArchived ? "active" : "", onClick: () => this.setState({ chatArchived: false, chatPeer: null, chatDraft: "", chatLimit: 100 }) }, (0, i18n_js_1.t)("Все чаты")),
+                    react_1.default.createElement("button", { className: chatArchived ? "active" : "", onClick: () => this.setState({ chatArchived: true, chatPeer: null, chatDraft: "", chatLimit: 100 }) },
+                        (0, i18n_js_1.t)("Архив чатов"),
+                        " (",
+                        threads.filter(x => B.isChatArchived(db, me.id, x.id)).length,
+                        ")")),
+                react_1.default.createElement("div", { className: "chat-threads" },
+                    list.map(x => react_1.default.createElement("button", { key: x.id, className: 'chat-thread ' + (x.id === chatPeer ? 'selected' : ''), onClick: () => this.openChat(x.id) },
+                        react_1.default.createElement(Avatar, { account: B.chatIdentity(db, x.id) }),
+                        react_1.default.createElement("span", { className: "chat-thread-copy" },
+                            react_1.default.createElement("strong", null, x.country),
+                            react_1.default.createElement("small", null,
+                                x.last.from === me.id ? (0, i18n_js_1.t)("Вы") + ': ' : '',
+                                x.last.text)),
+                        x.unread > 0 && react_1.default.createElement("span", { className: "chat-count" }, x.unread > 99 ? '99+' : x.unread))),
+                    !list.length && react_1.default.createElement("p", { className: "chat-empty-text muted" }, (0, i18n_js_1.t)(chatArchived ? "Архив чатов пуст." : "Диалогов пока нет. Выберите государство, чтобы начать переписку.")))),
+            react_1.default.createElement("div", { className: 'chat-room ' + (!peer ? 'chat-room-hidden' : '') }, peer ? react_1.default.createElement(react_1.default.Fragment, null,
+                react_1.default.createElement("header", { className: "chat-room-header" },
+                    react_1.default.createElement(Button, { kind: "secondary", className: "chat-back", onClick: () => this.setState({ chatPeer: null, chatDraft: '', chatLimit: 100 }) }, (0, i18n_js_1.t)("Диалоги")),
+                    react_1.default.createElement(Avatar, { account: peer }),
+                    react_1.default.createElement("div", { className: "chat-peer" },
+                        react_1.default.createElement("strong", null, peer.country),
+                        react_1.default.createElement("small", { className: "muted" }, live ? (0, i18n_js_1.t)("Личные сообщения") : (0, i18n_js_1.t)("Аккаунт удалён"))),
+                    live && peer.role === 'leader' && react_1.default.createElement(Button, { kind: "secondary", onClick: () => this.viewCountry(peer.id) }, (0, i18n_js_1.t)("Профиль")),
+                    items.length > 0 && react_1.default.createElement(Button, { kind: "secondary", className: "chat-options", "aria-label": (0, i18n_js_1.t)("Управление чатом"), title: (0, i18n_js_1.t)("Управление чатом"), onClick: () => this.open("chatOptions", { peerId: peer.id }) }, "\u22EF")),
+                react_1.default.createElement("div", { className: "chat-history", ref: el => this.chatHistory = el, role: "log", "aria-label": (0, i18n_js_1.t)("История сообщений"), "aria-live": "polite" }, loadingChat ? react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Загрузка сообщений…")) : react_1.default.createElement(react_1.default.Fragment, null,
+                    db.chat.hasMore && this.state.chatLimit < 10000 && react_1.default.createElement(Button, { kind: "secondary", disabled: this.state.busy || !!this.state.cloudError, onClick: this.moreChat }, (0, i18n_js_1.t)("Загрузить более ранние сообщения")),
+                    items.length ? items.map((m, i) => react_1.default.createElement(react_1.default.Fragment, { key: m.id },
+                        (i === 0 || new Date(items[i - 1].time).toDateString() !== new Date(m.time).toDateString()) && react_1.default.createElement("div", { className: "chat-day" }, new Intl.DateTimeFormat((0, i18n_js_1.locale)(), { dateStyle: 'medium' }).format(new Date(m.time))),
+                        react_1.default.createElement("div", { className: 'chat-bubble ' + (m.from === me.id ? 'own' : 'incoming') },
+                            react_1.default.createElement("div", { className: "chat-text" }, m.text),
+                            react_1.default.createElement("div", { className: "chat-meta" },
+                                react_1.default.createElement("button", { type: "button", className: "chat-message-options", title: (0, i18n_js_1.t)("Удалить сообщение"), "aria-label": (0, i18n_js_1.t)("Удалить сообщение"), onClick: () => this.open("deleteMessage", { messageId: m.id, peerId: peer.id }) }, "\u22EF"),
+                                react_1.default.createElement("span", null, new Intl.DateTimeFormat((0, i18n_js_1.locale)(), { hour: '2-digit', minute: '2-digit' }).format(new Date(m.time))),
+                                m.from === me.id && react_1.default.createElement("span", { title: (0, i18n_js_1.t)(m.readAt ? "Прочитано" : "Отправлено"), "aria-label": (0, i18n_js_1.t)(m.readAt ? "Прочитано" : "Отправлено"), className: m.readAt ? 'green' : '' }, m.readAt ? '✓✓' : '✓'))))) : react_1.default.createElement(Empty, { title: (0, i18n_js_1.t)("Начните разговор"), description: (0, i18n_js_1.t)("Отправьте первое сообщение.") }))),
+                live ? react_1.default.createElement("form", { className: "chat-compose", onSubmit: this.sendChat },
+                    react_1.default.createElement("textarea", { "aria-label": (0, i18n_js_1.t)("Ваше сообщение"), placeholder: (0, i18n_js_1.t)("Напишите сообщение…"), rows: 2, maxLength: 2000, value: chatDraft, onChange: e => this.setState({ chatDraft: e.target.value }) }),
+                    react_1.default.createElement(Button, { disabled: !chatDraft.trim() || loadingChat || this.state.busy || !!this.state.cloudError, type: "submit" },
+                        react_1.default.createElement(lucide_react_1.ArrowRight, { size: 17 }),
+                        (0, i18n_js_1.t)("Отправить"))) : react_1.default.createElement("div", { className: "chat-closed muted" }, (0, i18n_js_1.t)("Этот диалог доступен только для чтения."))) : react_1.default.createElement("div", { className: "chat-welcome" },
+                react_1.default.createElement(Empty, { title: (0, i18n_js_1.t)("Выберите диалог"), description: (0, i18n_js_1.t)("Сообщения между государствами отображаются здесь.") })))),
+        react_1.default.createElement("p", { className: "chat-local-note muted" },
+            react_1.default.createElement(lucide_react_1.LockKeyhole, { size: 14 }),
+            (0, i18n_js_1.t)("Сообщения хранятся на сервере и доступны участникам диалога. Не отправляйте пароли и личные данные."))); }
     ranking() { const all = B.countryRanking(this.db), own = all.find(a => a.id === this.me.id), q = B.key(this.state.search), rows = all.filter(a => [a.country, a.leaderName].some(v => B.key(v).includes(q))), total = all.reduce((n, a) => n + a.balance, 0); return react_1.default.createElement(react_1.default.Fragment, null,
         react_1.default.createElement("div", { className: "ranking-summary" },
             react_1.default.createElement(Stat, { label: (0, i18n_js_1.t)("Государства в рейтинге"), value: all.length, icon: lucide_react_1.Globe, detail: (0, i18n_js_1.t)("Без счёта Центрального банка") }),
@@ -2129,69 +2017,8 @@ class App extends react_1.default.Component {
                 react_1.default.createElement("span", { className: "ranking-amount" }, B.fmt(a.balance)),
                 react_1.default.createElement(lucide_react_1.ChevronRight, { className: "ranking-arrow", size: 17 })))),
             !rows.length && react_1.default.createElement(Empty, { title: (0, i18n_js_1.t)("Государства не найдены"), description: (0, i18n_js_1.t)("Попробуйте изменить запрос.") }))); }
-    messagesPage() { const db = this.db, me = this.me, { chatPeer, chatDraft, chatSearch, chatArchived } = this.state, threads = B.messageThreads(db, me.id), peers = db.accounts.filter(a => a.id !== me.id), peer = chatPeer ? B.identity(db, chatPeer) : null, live = peer && peers.some(a => a.id === peer.id), items = chatPeer && peer ? B.messagesWith(db, me.id, chatPeer) : [], q = B.key(chatSearch); const list = threads.filter(x => B.isChatArchived(db, me.id, x.id) === chatArchived && B.key(B.country(db, x.id)).includes(q)); return react_1.default.createElement(react_1.default.Fragment, null,
-        react_1.default.createElement("section", { className: "panel chat-layout" },
-            react_1.default.createElement("aside", { className: 'chat-list ' + (peer ? 'chat-list-hidden' : '') },
-                react_1.default.createElement("div", { className: "chat-list-header" },
-                    react_1.default.createElement("h3", null, (0, i18n_js_1.t)("Диалоги")),
-                    react_1.default.createElement("span", { className: "muted" },
-                        B.unreadMessages(db, me.id),
-                        " ",
-                        (0, i18n_js_1.t)("непрочитанных"))),
-                react_1.default.createElement("div", { className: "chat-new" },
-                    react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Новый диалог") },
-                        react_1.default.createElement("select", { "aria-label": (0, i18n_js_1.t)("Новый диалог"), value: "", onChange: e => { if (e.target.value)
-                                this.openChat(e.target.value); } },
-                            react_1.default.createElement("option", { value: "" }, (0, i18n_js_1.t)("Выберите государство")),
-                            peers.map(a => react_1.default.createElement("option", { key: a.id, value: a.id }, a.country)))),
-                    react_1.default.createElement("div", { className: "search" },
-                        react_1.default.createElement(lucide_react_1.Search, { size: 16 }),
-                        react_1.default.createElement("input", { "aria-label": (0, i18n_js_1.t)("Поиск диалогов"), placeholder: (0, i18n_js_1.t)("Поиск диалогов"), value: chatSearch, onChange: e => this.setState({ chatSearch: e.target.value }) }))),
-                react_1.default.createElement("div", { className: "chat-tabs", role: "group" },
-                    react_1.default.createElement("button", { className: !chatArchived ? "active" : "", onClick: () => this.setState({ chatArchived: false, chatPeer: null, chatDraft: "" }) }, (0, i18n_js_1.t)("Все чаты")),
-                    react_1.default.createElement("button", { className: chatArchived ? "active" : "", onClick: () => this.setState({ chatArchived: true, chatPeer: null, chatDraft: "" }) },
-                        (0, i18n_js_1.t)("Архив чатов"),
-                        " (",
-                        threads.filter(x => B.isChatArchived(db, me.id, x.id)).length,
-                        ")")),
-                react_1.default.createElement("div", { className: "chat-threads" },
-                    list.map(x => react_1.default.createElement("button", { key: x.id, className: 'chat-thread ' + (x.id === chatPeer ? 'selected' : ''), onClick: () => this.openChat(x.id) },
-                        react_1.default.createElement(Avatar, { account: B.identity(db, x.id) }),
-                        react_1.default.createElement("span", { className: "chat-thread-copy" },
-                            react_1.default.createElement("strong", null, B.country(db, x.id)),
-                            react_1.default.createElement("small", null,
-                                x.last.from === me.id ? (0, i18n_js_1.t)("Вы") + ': ' : '',
-                                x.last.text)),
-                        x.unread > 0 && react_1.default.createElement("span", { className: "chat-count" }, x.unread > 99 ? '99+' : x.unread))),
-                    !list.length && react_1.default.createElement("p", { className: "chat-empty-text muted" }, (0, i18n_js_1.t)(chatArchived ? "Архив чатов пуст." : "Диалогов пока нет. Выберите государство, чтобы начать переписку.")))),
-            react_1.default.createElement("div", { className: 'chat-room ' + (!peer ? 'chat-room-hidden' : '') }, peer ? react_1.default.createElement(react_1.default.Fragment, null,
-                react_1.default.createElement("header", { className: "chat-room-header" },
-                    react_1.default.createElement(Button, { kind: "secondary", className: "chat-back", onClick: () => this.setState({ chatPeer: null, chatDraft: '' }) }, (0, i18n_js_1.t)("Диалоги")),
-                    react_1.default.createElement(Avatar, { account: peer }),
-                    react_1.default.createElement("div", { className: "chat-peer" },
-                        react_1.default.createElement("strong", null, peer.country),
-                        react_1.default.createElement("small", { className: "muted" }, live ? (0, i18n_js_1.t)("Личные сообщения") : (0, i18n_js_1.t)("Аккаунт удалён"))),
-                    live && peer.role === 'leader' && react_1.default.createElement(Button, { kind: "secondary", onClick: () => this.viewCountry(peer.id) }, (0, i18n_js_1.t)("Профиль")),
-                    items.length > 0 && react_1.default.createElement(Button, { kind: "secondary", className: "chat-options", "aria-label": (0, i18n_js_1.t)("Управление чатом"), title: (0, i18n_js_1.t)("Управление чатом"), onClick: () => this.open("chatOptions", { peerId: peer.id }) }, "\u22EF")),
-                react_1.default.createElement("div", { className: "chat-history", ref: el => this.chatHistory = el, role: "log", "aria-label": (0, i18n_js_1.t)("История сообщений"), "aria-live": "polite" }, items.length ? items.map((m, i) => react_1.default.createElement(react_1.default.Fragment, { key: m.id },
-                    (i === 0 || new Date(items[i - 1].time).toDateString() !== new Date(m.time).toDateString()) && react_1.default.createElement("div", { className: "chat-day" }, new Intl.DateTimeFormat((0, i18n_js_1.locale)(), { dateStyle: 'medium' }).format(new Date(m.time))),
-                    react_1.default.createElement("div", { className: 'chat-bubble ' + (m.from === me.id ? 'own' : 'incoming') },
-                        react_1.default.createElement("div", { className: "chat-text" }, m.text),
-                        react_1.default.createElement("div", { className: "chat-meta" },
-                            react_1.default.createElement("button", { type: "button", className: "chat-message-options", title: (0, i18n_js_1.t)("Удалить сообщение"), "aria-label": (0, i18n_js_1.t)("Удалить сообщение"), onClick: () => this.open("deleteMessage", { messageId: m.id, peerId: peer.id }) }, "\u22EF"),
-                            react_1.default.createElement("span", null, new Intl.DateTimeFormat((0, i18n_js_1.locale)(), { hour: '2-digit', minute: '2-digit' }).format(new Date(m.time))),
-                            m.from === me.id && react_1.default.createElement("span", { title: (0, i18n_js_1.t)(m.readAt ? "Прочитано" : "Отправлено"), "aria-label": (0, i18n_js_1.t)(m.readAt ? "Прочитано" : "Отправлено"), className: m.readAt ? 'green' : '' }, m.readAt ? '✓✓' : '✓'))))) : react_1.default.createElement(Empty, { title: (0, i18n_js_1.t)("Начните разговор"), description: (0, i18n_js_1.t)("Отправьте первое сообщение.") })),
-                live ? react_1.default.createElement("form", { className: "chat-compose", onSubmit: this.sendChat },
-                    react_1.default.createElement("textarea", { "aria-label": (0, i18n_js_1.t)("Ваше сообщение"), placeholder: (0, i18n_js_1.t)("Напишите сообщение…"), rows: 2, maxLength: 2000, value: chatDraft, onChange: e => this.setState({ chatDraft: e.target.value }) }),
-                    react_1.default.createElement(Button, { disabled: !chatDraft.trim(), type: "submit" },
-                        react_1.default.createElement(lucide_react_1.ArrowRight, { size: 17 }),
-                        (0, i18n_js_1.t)("Отправить"))) : react_1.default.createElement("div", { className: "chat-closed muted" }, (0, i18n_js_1.t)("Этот диалог доступен только для чтения."))) : react_1.default.createElement("div", { className: "chat-welcome" },
-                react_1.default.createElement(Empty, { title: (0, i18n_js_1.t)("Выберите диалог"), description: (0, i18n_js_1.t)("Сообщения между государствами отображаются здесь.") })))),
-        react_1.default.createElement("p", { className: "chat-local-note muted" },
-            react_1.default.createElement(lucide_react_1.LockKeyhole, { size: 14 }),
-            (0, i18n_js_1.t)("Сообщения видны участникам в интерфейсе. В локальной версии данные хранятся в браузере; синхронизация между устройствами пока недоступна."))); }
     countryPage(tab) { const db = this.db, me = this.me, id = tab === 'myProfile' ? me.id : this.state.profileId, a = this.countries.find(x => x.id === id); if (a) {
-        const p = B.countryProfile(db, a.id), posts = db.market.posts.filter(x => x.owner === a.id), editable = this.isAdmin || a.id === me.id;
+        const p = B.countryProfile(db, a.id), editable = this.isAdmin || a.id === me.id;
         return react_1.default.createElement(react_1.default.Fragment, null,
             react_1.default.createElement("div", { className: "profile-back" },
                 react_1.default.createElement(Button, { kind: "secondary", onClick: () => this.go('countries') }, (0, i18n_js_1.t)("Все государства"))),
@@ -2208,7 +2035,7 @@ class App extends react_1.default.Component {
                         editable && react_1.default.createElement(Button, { kind: "secondary", onClick: () => this.open('editProfile', { id: p.id, fields: { leaderName: p.leaderName, description: p.description } }) }, (0, i18n_js_1.t)("Редактировать профиль")),
                         p.id !== me.id && react_1.default.createElement(Button, { kind: "secondary", onClick: () => this.openChat(p.id) },
                             react_1.default.createElement(ChatIcon, { size: 17 }),
-                            (0, i18n_js_1.t)("Написать")),
+                            (0, i18n_js_1.t)("Написать сообщение")),
                         !this.isAdmin && p.id !== me.id && react_1.default.createElement(Button, { disabled: me.frozen || p.frozen || me.balance <= 0, onClick: () => { this.go('dashboard'); this.field('to', p.id); window.scrollTo(0, 0); } },
                             react_1.default.createElement(lucide_react_1.ArrowUpRight, { size: 17 }),
                             (0, i18n_js_1.t)("Отправить средства")))),
@@ -2218,19 +2045,10 @@ class App extends react_1.default.Component {
                         react_1.default.createElement("strong", null, p.leaderName || (0, i18n_js_1.t)("Не указан"))),
                     react_1.default.createElement("div", null,
                         react_1.default.createElement("small", null, (0, i18n_js_1.t)("Дата открытия счёта")),
-                        react_1.default.createElement("strong", null, p.createdAt ? new Intl.DateTimeFormat((0, i18n_js_1.locale)(), { dateStyle: 'long' }).format(new Date(p.createdAt)) : (0, i18n_js_1.t)("Неизвестна"))),
-                    react_1.default.createElement("div", null,
-                        react_1.default.createElement("small", null, (0, i18n_js_1.t)("Публикации")),
-                        react_1.default.createElement("strong", null, posts.length))),
+                        react_1.default.createElement("strong", null, p.createdAt ? new Intl.DateTimeFormat((0, i18n_js_1.locale)(), { dateStyle: 'long' }).format(new Date(p.createdAt)) : (0, i18n_js_1.t)("Неизвестна")))),
                 react_1.default.createElement("div", { className: "country-bio" },
                     react_1.default.createElement("h3", null, (0, i18n_js_1.t)("О государстве")),
-                    react_1.default.createElement("p", null, p.description || (0, i18n_js_1.t)("Описание пока не добавлено.")))),
-            react_1.default.createElement("div", { className: "section-heading country-post-heading" },
-                react_1.default.createElement("div", null,
-                    react_1.default.createElement("h3", null, (0, i18n_js_1.t)("Публикации государства")),
-                    react_1.default.createElement("p", null, (0, i18n_js_1.t)("Объявления и сделки в FCB Market.")))),
-            react_1.default.createElement("div", { className: "social-feed" }, posts.length ? posts.map(x => this.postCard(x)) : react_1.default.createElement("section", { className: "panel" },
-                react_1.default.createElement(Empty, { title: (0, i18n_js_1.t)("Пока нет публикаций"), description: (0, i18n_js_1.t)("Публикации государства появятся здесь.") }))));
+                    react_1.default.createElement("p", null, p.description || (0, i18n_js_1.t)("Описание пока не добавлено.")))));
     } const rows = B.countryDirectory(db, this.state.search); return react_1.default.createElement(react_1.default.Fragment, null,
         react_1.default.createElement("div", { className: "panel country-directory-bar" },
             react_1.default.createElement("div", null,
@@ -2300,15 +2118,14 @@ class App extends react_1.default.Component {
         if (this.state.modal === modal && this.flagToken === token)
             this.setState({ flagLoading: false });
     } }
-    async postImage(file) { if (!file)
-        return; try {
+    async postImage(file) { if (!file || this.pending)
+        return; const modal = this.state.modal; this.setState({ flagLoading: true }); try {
         if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type) || file.size > 10000000)
             throw Error((0, i18n_js_1.t)("Выберите JPG, PNG или WebP до 10 МБ."));
         const url = URL.createObjectURL(file);
         try {
             const image = new Image();
-            image.src = url;
-            await new Promise((resolve, reject) => { image.onload = resolve; image.onerror = () => reject(Error((0, i18n_js_1.t)("Не удалось открыть изображение."))); });
+            await new Promise((resolve, reject) => { image.onload = resolve; image.onerror = () => reject(Error((0, i18n_js_1.t)("Не удалось открыть изображение."))); image.src = url; });
             const canvas = document.createElement('canvas'), scale = Math.min(1, 1100 / Math.max(image.width, image.height));
             canvas.width = Math.max(1, Math.round(image.width * scale));
             canvas.height = Math.max(1, Math.round(image.height * scale));
@@ -2321,7 +2138,7 @@ class App extends react_1.default.Component {
                 data = canvas.toDataURL('image/jpeg', .45);
             if (data.length > 350000)
                 throw Error((0, i18n_js_1.t)("Фото слишком большое."));
-            if (this.state.modal?.kind === 'createPost')
+            if (this.state.modal === modal && !this.pending)
                 this.field('image', data);
         }
         finally {
@@ -2329,7 +2146,12 @@ class App extends react_1.default.Component {
         }
     }
     catch (e) {
-        this.notify(e.message, true);
+        if (this.state.modal === modal)
+            this.notify(e.message, true);
+    }
+    finally {
+        if (this.state.modal === modal)
+            this.setState({ flagLoading: false });
     } }
     admin() { const db = this.db, search = B.key(this.state.search), accounts = db.accounts.filter(a => [a.country, a.login].some(v => B.key(v).includes(search))); return react_1.default.createElement(react_1.default.Fragment, null,
         react_1.default.createElement("div", { className: "stats-grid" },
@@ -2378,7 +2200,7 @@ class App extends react_1.default.Component {
                                     react_1.default.createElement(lucide_react_1.Plus, { size: 17 })),
                                 react_1.default.createElement("button", { title: (0, i18n_js_1.t)("Списать"), "aria-label": (0, i18n_js_1.t)("Списать ") + a.country, onClick: () => this.open('adjust', { id: a.id, fields: { direction: 'minus' } }) },
                                     react_1.default.createElement(lucide_react_1.Minus, { size: 17 })),
-                                react_1.default.createElement("button", { title: (0, i18n_js_1.t)("Сменить пароль"), "aria-label": (0, i18n_js_1.t)("Сменить пароль ") + a.country, onClick: () => this.open('password', { id: a.id }) },
+                                a.role === 'leader' && react_1.default.createElement("button", { title: (0, i18n_js_1.t)("Сменить пароль"), "aria-label": (0, i18n_js_1.t)("Сменить пароль ") + a.country, onClick: () => this.open('password', { id: a.id }) },
                                     react_1.default.createElement(lucide_react_1.KeyRound, { size: 17 })),
                                 a.role === 'leader' && react_1.default.createElement("button", { title: (0, i18n_js_1.t)("Изменить флаг"), "aria-label": (0, i18n_js_1.t)("Изменить флаг") + ' ' + a.country, onClick: () => this.open('flag', { id: a.id, fields: { flag: a.flag ?? '' } }) },
                                     react_1.default.createElement(lucide_react_1.Globe, { size: 17 })),
@@ -2406,7 +2228,7 @@ class App extends react_1.default.Component {
                 react_1.default.createElement("span", { className: "gold" }, p.priceType === 'fixed' ? B.fmt(p.price) : (0, i18n_js_1.t)("Договорная")),
                 react_1.default.createElement(Button, { kind: "secondary", onClick: () => { this.go('market'); this.setState({ search: p.title }); } }, (0, i18n_js_1.t)("Открыть")),
                 react_1.default.createElement(Button, { kind: "danger", onClick: () => this.open('closePost', { id: p.id }) }, (0, i18n_js_1.t)("Закрыть")))) : react_1.default.createElement(Empty, { title: (0, i18n_js_1.t)("Нет активных публикаций"), description: (0, i18n_js_1.t)("Новые объявления появятся здесь автоматически.") })))); }
-    investments() { const me = this.me, slots = B.investmentDetails(this.db, me.id), total = slots.reduce((n, s) => n + s.amount, 0), weekly = slots.reduce((n, s) => n + s.weekly, 0); return react_1.default.createElement(react_1.default.Fragment, null,
+    investments() { const me = this.me, slots = this.db.investments, total = slots.reduce((n, s) => n + s.amount, 0), weekly = slots.reduce((n, s) => n + s.weekly, 0); return react_1.default.createElement(react_1.default.Fragment, null,
         react_1.default.createElement("div", { className: "stats-grid" },
             react_1.default.createElement(Stat, { label: (0, i18n_js_1.t)("Инвестировано"), value: B.fmt(total), icon: lucide_react_1.Wallet, detail: (0, i18n_js_1.t)("Необратимые вклады") }),
             react_1.default.createElement(Stat, { label: (0, i18n_js_1.t)("Доход в неделю"), value: B.fmt(me.frozen ? 0 : weekly), icon: lucide_react_1.Activity, detail: (0, i18n_js_1.t)(me.frozen ? "Выплаты приостановлены" : "Ставка 2% в неделю") }),
@@ -2417,7 +2239,7 @@ class App extends react_1.default.Component {
                 react_1.default.createElement("strong", null, (0, i18n_js_1.t)("Инвестиции необратимы")),
                 react_1.default.createElement("p", null, (0, i18n_js_1.t)("Вклады видны только вам и администратору. Дивиденды отображаются в общем реестре. Выплаты каждые 7 дней из средств FCB.")),
                 me.frozen && react_1.default.createElement("p", { className: "gold" }, (0, i18n_js_1.t)("Выплаты приостановлены")))),
-        react_1.default.createElement("div", { className: "investment-grid" }, Object.entries(B.SECTORS).map(([sector, config], i) => { const slot = slots.find(x => x.sector === sector), raw = this.state.investmentAmounts[sector] ?? '', n = Number(raw), valid = Number.isSafeInteger(n) && n >= config.min && n <= me.balance && !me.frozen, preview = Number.isSafeInteger(n) && n > 0 && n <= B.MAX ? B.weeklyIncome(n) : 0, Icon = [lucide_react_1.Layers, lucide_react_1.Activity, lucide_react_1.Hammer][i]; return react_1.default.createElement("section", { key: sector, className: "panel investment-card" },
+        react_1.default.createElement("div", { className: "investment-grid" }, Object.entries(B.SECTORS).map(([sector, config], i) => { const slot = slots.find(x => x.sector === sector), raw = this.state.investmentAmounts[sector] ?? '', n = Number(raw), valid = Number.isSafeInteger(n) && n >= config.min && n <= Math.min(me.balance, B.MAX) && !me.frozen && !this.state.busy && !this.state.cloudError, preview = Number.isSafeInteger(n) && n > 0 && n <= B.MAX ? B.weeklyIncome(n) : 0, Icon = [lucide_react_1.Layers, lucide_react_1.Activity, lucide_react_1.Hammer][i]; return react_1.default.createElement("section", { key: sector, className: "panel investment-card" },
             react_1.default.createElement("div", { className: "panel-heading" },
                 react_1.default.createElement("div", { className: "heading-icon" },
                     react_1.default.createElement(Icon, { size: 21 })),
@@ -2456,7 +2278,7 @@ class App extends react_1.default.Component {
                     react_1.default.createElement("span", null, (0, i18n_js_1.t)("Доход за 4 недели")),
                     react_1.default.createElement("strong", { className: "green" }, B.fmt(preview * 4))),
                 react_1.default.createElement(Button, { disabled: !valid, onClick: () => this.open('invest', { sector, fields: { amount: raw } }) }, (0, i18n_js_1.t)("Инвестировать")))); }))); }
-    investmentAdmin() { const stats = B.investmentStats(this.db, this.me.id), balance = this.me.balance; return react_1.default.createElement("section", { className: "panel moderation investment-admin" },
+    investmentAdmin() { const stats = this.db.investmentStats, balance = this.me.balance; return react_1.default.createElement("section", { className: "panel moderation investment-admin" },
         react_1.default.createElement("div", { className: "section-heading" },
             react_1.default.createElement("div", null,
                 react_1.default.createElement("div", { className: "eyebrow" },
@@ -2464,7 +2286,7 @@ class App extends react_1.default.Component {
                     " FCB INVESTMENTS"),
                 react_1.default.createElement(HelpHeading, { topic: "investmentAdmin" }, (0, i18n_js_1.t)("Государственные инвестиции")),
                 react_1.default.createElement("p", null, (0, i18n_js_1.t)("Обязательства банка и управление выплатами"))),
-            react_1.default.createElement(Button, { kind: "secondary", onClick: () => this.open('forceDividends') }, (0, i18n_js_1.t)("Принудительно начислить недельные дивиденды сейчас"))),
+            react_1.default.createElement(Button, { kind: "secondary", disabled: this.state.busy || !!this.state.cloudError, onClick: () => this.open('forceDividends') }, (0, i18n_js_1.t)("Принудительно начислить недельные дивиденды сейчас"))),
         react_1.default.createElement("div", { className: "retention-grid invest-admin-grid" },
             react_1.default.createElement("div", null,
                 react_1.default.createElement("small", null, (0, i18n_js_1.t)("Всего инвестировано")),
@@ -2491,7 +2313,8 @@ class App extends react_1.default.Component {
                     react_1.default.createElement("td", null, s.frozen ? (0, i18n_js_1.t)("Выплаты приостановлены") : B.when(s.nextDue)),
                     react_1.default.createElement("td", null, B.fmt(s.paidTotal))))))) : react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Пока нет инвестиций.")),
         react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("При недостатке средств выплата откладывается до пополнения FCB. Замороженные счета не получают дивиденды."))); }
-    retentionPanel() { const r = this.db.retention; const days = d => d === null ? (0, i18n_js_1.t)("Бессрочно") : d + " " + (0, i18n_js_1.t)("дн."); return react_1.default.createElement("section", { className: "panel moderation retention-panel" },
+    retentionPanel() { const r = this.db.retention; if (!this.isAdmin || !r)
+        return null; const days = d => d === null ? (0, i18n_js_1.t)("Бессрочно") : d + " " + (0, i18n_js_1.t)("дн."); return react_1.default.createElement("section", { className: "panel moderation retention-panel" },
         react_1.default.createElement("div", { className: "section-heading" },
             react_1.default.createElement("div", null,
                 react_1.default.createElement("div", { className: "eyebrow" },
@@ -2499,7 +2322,7 @@ class App extends react_1.default.Component {
                     " DATA RETENTION"),
                 react_1.default.createElement(HelpHeading, { topic: "retention" }, (0, i18n_js_1.t)("Настройки хранения")),
                 react_1.default.createElement("p", null, (0, i18n_js_1.t)("Автоматическое закрытие публикаций и архивирование операций"))),
-            react_1.default.createElement(Button, { kind: "secondary", onClick: () => this.open('retention', { fields: { retentionEnabled: r.enabled, ledgerDays: String(r.ledgerDays), activeDays: String(r.activeDays), closedDays: String(r.closedDays), messageDays: String(r.messageDays ?? null) } }) }, (0, i18n_js_1.t)("Настроить"))),
+            react_1.default.createElement(Button, { kind: "secondary", disabled: this.state.busy || !!this.state.cloudError, onClick: () => this.open('retention', { fields: { retentionEnabled: r.enabled, ledgerDays: String(r.ledgerDays), activeDays: String(r.activeDays), closedDays: String(r.closedDays), messageDays: String(r.messageDays ?? null) } }) }, (0, i18n_js_1.t)("Настроить"))),
         react_1.default.createElement("div", { className: "retention-grid" },
             react_1.default.createElement("div", null,
                 react_1.default.createElement("small", null, (0, i18n_js_1.t)("Автоматическая очистка")),
@@ -2530,20 +2353,42 @@ class App extends react_1.default.Component {
             body,
             react_1.default.createElement("div", { className: "modal-actions" },
                 react_1.default.createElement(Button, { type: "button", kind: "secondary", onClick: this.close }, (0, i18n_js_1.t)("Отмена")),
-                react_1.default.createElement(Button, { disabled: this.state.flagLoading && m.kind === 'flag' }, button)));
+                react_1.default.createElement(Button, { disabled: this.state.busy || !!this.state.cloudError || this.state.flagLoading }, button)));
         const info = (label, value) => react_1.default.createElement("div", { className: "info-line" },
             react_1.default.createElement("span", null, label),
             react_1.default.createElement("strong", null, value));
         const confirm = (body, fn, msg, button = (0, i18n_js_1.t)("Подтвердить")) => form(react_1.default.createElement("div", { className: "confirm-body" }, body), fn, msg, button);
-        const post = m.id && db.market?.posts.find(x => x.id === m.id), a = m.id && db.accounts.find(x => x.id === m.id);
-        if (m.id && !post && !a)
+        const post = m.id && db.market.posts.find(x => x.id === m.id), a = m.id && db.accounts.find(x => x.id === m.id);
+        const marketKinds = ['offerPost', 'counterPost', 'postOffers', 'acceptPost', 'buyPost', 'payPost', 'closePost', 'postComments'];
+        if (marketKinds.includes(m.kind) && !post)
+            return [(0, i18n_js_1.t)('Недоступно'), react_1.default.createElement("p", null, (0, i18n_js_1.t)('Запись не найдена.'))];
+        if (m.id && !a && !post)
             return [(0, i18n_js_1.t)("Недоступно"), react_1.default.createElement("p", null, (0, i18n_js_1.t)("Запись не найдена."))];
+        const currentOffer = post?.offers.find(o => o.id === m.offerId);
+        if (['counterPost', 'acceptPost'].includes(m.kind) && (!currentOffer || currentOffer.status !== 'pending' || currentOffer.lastBy === me.id || currentOffer.amount !== m.expectedOffer?.amount || currentOffer.updated !== m.expectedOffer?.updated || post.status !== 'open') || m.kind === 'buyPost' && (post.status !== 'open' || post.price !== m.expectedAmount) || m.kind === 'payPost' && (post.status !== 'agreed' || post.deal?.payer !== me.id || post.deal?.amount !== m.expectedAmount))
+            return [(0, i18n_js_1.t)('Недоступно'), react_1.default.createElement("p", null, (0, i18n_js_1.t)('Цена или статус изменились. Откройте объявление заново.'))];
         switch (m.kind) {
+            case 'retention': {
+                if (!this.isAdmin)
+                    return null;
+                const options = B.RETENTION_DAYS.map(d => react_1.default.createElement("option", { key: String(d), value: String(d) }, d === null ? (0, i18n_js_1.t)("Бессрочно") : d + " " + (0, i18n_js_1.t)("дн.")));
+                const number = v => v === 'null' ? null : ['7', '14', '30', '60', '90'].includes(v) ? Number(v) : NaN;
+                return [(0, i18n_js_1.t)("Настройки хранения"), form(react_1.default.createElement(react_1.default.Fragment, null,
+                        react_1.default.createElement("label", { className: "retention-toggle" },
+                            react_1.default.createElement("input", { type: "checkbox", checked: f.retentionEnabled, onChange: e => this.field('retentionEnabled', e.target.checked) }),
+                            (0, i18n_js_1.t)("Автоматическая очистка")),
+                        [['ledgerDays', 'Публичный реестр'], ['activeDays', 'Активные публикации'], ['closedDays', 'Завершённые публикации'], ['messageDays', 'Личные сообщения']].map(([key, label]) => react_1.default.createElement(Field, { key: key, label: (0, i18n_js_1.t)(label) }, this.select(key, options, { disabled: !f.retentionEnabled, 'aria-label': (0, i18n_js_1.t)(label) }))),
+                        react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Сохранение меняет настройки. При следующем запуске Cron просроченные закрытые публикации и сообщения могут быть удалены без восстановления.")),
+                        react_1.default.createElement("label", { className: "retention-toggle" },
+                            react_1.default.createElement("input", { type: "checkbox", required: true, checked: !!f.retentionConfirmed, onChange: e => this.field('retentionConfirmed', e.target.checked) }),
+                            (0, i18n_js_1.t)("Я понимаю последствия изменения сроков хранения")),
+                        react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Архив сохраняется бессрочно. Согласованные сделки и балансы не удаляются."))), (d, id) => B.setRetention(d, id, { enabled: f.retentionEnabled, ledgerDays: number(f.ledgerDays), activeDays: number(f.activeDays), closedDays: number(f.closedDays), messageDays: number(f.messageDays) }), (0, i18n_js_1.t)("Настройки сохранены."), (0, i18n_js_1.t)("Сохранить"))];
+            }
             case 'chatOptions': {
                 const peer = m.peerId, archived = B.isChatArchived(db, me.id, peer);
                 return [(0, i18n_js_1.t)("Управление чатом"), react_1.default.createElement("div", { className: "chat-modal-actions" },
-                        react_1.default.createElement("p", null, B.country(db, peer)),
-                        react_1.default.createElement(Button, { kind: "secondary", onClick: () => { if (this.act((d, id) => B.archiveChat(d, id, peer, !archived), (0, i18n_js_1.t)(archived ? "Чат восстановлен из архива." : "Чат архивирован.")))
+                        react_1.default.createElement("p", null, B.chatIdentity(db, peer)?.country || B.country(db, peer)),
+                        react_1.default.createElement(Button, { kind: "secondary", onClick: async () => { if (await this.act((d, id) => B.archiveChat(d, id, peer, !archived), (0, i18n_js_1.t)(archived ? "Чат восстановлен из архива." : "Чат архивирован.")))
                                 this.setState({ chatPeer: null, chatDraft: '', chatArchived: !archived }); } }, (0, i18n_js_1.t)(archived ? "Вернуть из архива" : "Архивировать чат")),
                         react_1.default.createElement(Button, { kind: "danger", onClick: () => this.open('deleteChat', { peerId: peer }) }, (0, i18n_js_1.t)("Удалить чат у себя")))];
             }
@@ -2551,7 +2396,7 @@ class App extends react_1.default.Component {
                     react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Вся история этого диалога исчезнет только у вас. У собеседника сообщения останутся. Новые сообщения снова появятся в списке чатов.")),
                     react_1.default.createElement("div", { className: "modal-actions" },
                         react_1.default.createElement(Button, { kind: "secondary", onClick: this.close }, (0, i18n_js_1.t)("Отмена")),
-                        react_1.default.createElement(Button, { kind: "danger", onClick: () => { if (this.act((d, id) => B.deleteChat(d, id, m.peerId), (0, i18n_js_1.t)("Чат удалён у вас.")))
+                        react_1.default.createElement(Button, { kind: "danger", onClick: async () => { if (await this.act((d, id) => B.deleteChat(d, id, m.peerId), (0, i18n_js_1.t)("Чат удалён у вас.")))
                                 this.setState({ chatPeer: null, chatDraft: '' }); } }, (0, i18n_js_1.t)("Удалить чат у себя"))))];
             case 'deleteMessage': {
                 const item = B.messagesWith(db, me.id, m.peerId).find(x => x.id === m.messageId);
@@ -2576,12 +2421,7 @@ class App extends react_1.default.Component {
             case 'forceDividends': {
                 if (!this.isAdmin)
                     return null;
-                return [(0, i18n_js_1.t)("Ручное начисление дивидендов"), react_1.default.createElement("div", null,
-                        react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Выплачиваются просроченные дивиденды и первая выплата новых вкладов досрочно. Повторное начисление той же недели невозможно. Деньги списываются со счёта FCB.")),
-                        react_1.default.createElement("div", { className: "modal-actions" },
-                            react_1.default.createElement(Button, { kind: "secondary", onClick: this.close }, (0, i18n_js_1.t)("Отмена")),
-                            react_1.default.createElement(Button, { onClick: () => { let r; if (this.act((d, id) => { r = B.forceDividends(d, id); }, (0, i18n_js_1.t)("Начисление выполнено.")))
-                                    this.notify((0, i18n_js_1.t)("Начислено") + ': ' + B.fmt(r.paid) + ' · ' + (0, i18n_js_1.t)("Отложено стран") + ': ' + r.deferred); } }, (0, i18n_js_1.t)("Начислить сейчас"))))];
+                return [(0, i18n_js_1.t)("Ручное начисление дивидендов"), confirm(react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Выплачиваются просроченные дивиденды и первая выплата новых вкладов досрочно. Повторное начисление той же недели невозможно. Деньги списываются со счёта FCB.")), () => B.forceDividends(), (0, i18n_js_1.t)("Начисление выполнено."), (0, i18n_js_1.t)("Начислить сейчас"))];
             }
             case 'editProfile': {
                 if (!a || a.role !== 'leader' || (!this.isAdmin && a.id !== me.id))
@@ -2591,19 +2431,6 @@ class App extends react_1.default.Component {
                         react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Никнейм лидера") }, this.input('leaderName', { maxLength: 60, placeholder: (0, i18n_js_1.t)("Игровой никнейм") })),
                         react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("О государстве") }, this.area('description', { maxLength: 1200, rows: 5, placeholder: (0, i18n_js_1.t)("Расскажите о своём государстве") }))), (d, id) => B.updateProfile(d, id, a.id, f), (0, i18n_js_1.t)("Профиль сохранён."), (0, i18n_js_1.t)("Сохранить"))];
             }
-            case 'retention': {
-                if (!this.isAdmin)
-                    return null;
-                const options = B.RETENTION_DAYS.map(d => react_1.default.createElement("option", { key: String(d), value: String(d) }, d === null ? (0, i18n_js_1.t)("Бессрочно") : d + " " + (0, i18n_js_1.t)("дн.")));
-                const number = v => v === 'null' ? null : Number(v);
-                return [(0, i18n_js_1.t)("Настройки хранения"), form(react_1.default.createElement(react_1.default.Fragment, null,
-                        react_1.default.createElement("label", { className: "retention-toggle" },
-                            react_1.default.createElement("input", { type: "checkbox", checked: f.retentionEnabled, onChange: e => this.field('retentionEnabled', e.target.checked) }),
-                            (0, i18n_js_1.t)("Автоматическая очистка")),
-                        [['ledgerDays', 'Публичный реестр'], ['activeDays', 'Активные публикации'], ['closedDays', 'Завершённые публикации'], ['messageDays', 'Личные сообщения']].map(([key, label]) => react_1.default.createElement(Field, { key: key, label: (0, i18n_js_1.t)(label) }, this.select(key, options, { disabled: !f.retentionEnabled }))),
-                        react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Сохранение применит сроки сразу: просроченные закрытые посты и сообщения удаляются без восстановления.")),
-                        react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Архив сохраняется бессрочно. Согласованные сделки и балансы не удаляются."))), (d, id) => B.setRetention(d, id, { enabled: f.retentionEnabled, ledgerDays: number(f.ledgerDays), activeDays: number(f.activeDays), closedDays: number(f.closedDays), messageDays: number(f.messageDays) }), (0, i18n_js_1.t)("Настройки сохранены."), (0, i18n_js_1.t)("Сохранить"))];
-            }
             case 'transfer': return [(0, i18n_js_1.t)("Подтверждение перевода"), confirm(react_1.default.createElement(react_1.default.Fragment, null,
                     info((0, i18n_js_1.t)("Получатель"), B.country(db, f.to)),
                     info((0, i18n_js_1.t)("Сумма"), B.fmt(Number(f.amount))),
@@ -2611,7 +2438,7 @@ class App extends react_1.default.Component {
             case 'deleteCountry': {
                 if (!this.isAdmin || a?.role !== 'leader')
                     return null;
-                const blocked = B.deletionBlocked(db, a.id), stale = a.balance !== m.expectedBalance;
+                const blocked = false, stale = a.balance !== m.expectedBalance;
                 return [(0, i18n_js_1.t)("Удаление государства"), react_1.default.createElement("form", { onSubmit: e => { e.preventDefault(); if (!blocked && !stale)
                             this.act((d, id) => B.deleteCountry(d, id, { id: a.id, disposition: f.disposition, confirmation: f.confirmation, expectedBalance: m.expectedBalance }), (0, i18n_js_1.t)("Государство удалено.")); } },
                         info((0, i18n_js_1.t)("Государство"), a.country),
@@ -2623,24 +2450,15 @@ class App extends react_1.default.Component {
                         react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Введите точное название государства.") }, this.input('confirmation', { required: true, autoComplete: 'off', placeholder: a.country })),
                         react_1.default.createElement("div", { className: "modal-actions" },
                             react_1.default.createElement(Button, { type: "button", kind: "secondary", onClick: this.close }, (0, i18n_js_1.t)("Отмена")),
-                            react_1.default.createElement(Button, { kind: "danger", disabled: blocked || stale || f.confirmation.trim() !== a.country }, (0, i18n_js_1.t)("Удалить государство"))))];
+                            react_1.default.createElement(Button, { kind: "danger", disabled: this.state.busy || !!this.state.cloudError || blocked || stale || f.confirmation.trim() !== a.country }, (0, i18n_js_1.t)("Удалить государство"))))];
             }
             case 'flag': return [(0, i18n_js_1.t)("Изменить флаг"), form(react_1.default.createElement(react_1.default.Fragment, null,
                     info((0, i18n_js_1.t)("Государство"), a.country),
                     this.flagPicker()), (d, id) => B.setFlag(d, id, a.id, f.flag), (0, i18n_js_1.t)("Флаг сохранён."), (0, i18n_js_1.t)("Сохранить"))];
             case 'account': return [(0, i18n_js_1.t)("Новый аккаунт государства"), react_1.default.createElement("form", { onSubmit: async (e) => { e.preventDefault(); if (this.state.busy || this.state.flagLoading)
-                        return; this.setState({ busy: true }); try {
-                        const credential = await B.makeCredential(f.password);
-                        this.act((d, id) => B.createAccount(d, id, { ...f, credential }), (0, i18n_js_1.t)("Аккаунт создан."));
-                    }
-                    catch (err) {
-                        this.notify(err.message, true);
-                    }
-                    finally {
-                        this.setState({ busy: false });
-                    } } },
+                        return; await this.act((d, id) => B.createAccount(d, id, f), (0, i18n_js_1.t)("Аккаунт создан.")); } },
                     react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Логин") }, this.input('login', { required: true, maxLength: 40, autoComplete: 'off', placeholder: 'CountryC' })),
-                    react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Пароль"), hint: (0, i18n_js_1.t)("Не менее 4 символов") }, this.input('password', { required: true, minLength: 4, maxLength: 128, type: 'password', autoComplete: 'new-password' })),
+                    react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Пароль"), hint: (0, i18n_js_1.t)("Не менее 12 символов") }, this.input('password', { required: true, minLength: 12, maxLength: 72, type: 'password', autoComplete: 'new-password' })),
                     react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Название страны") }, this.input('country', { required: true, maxLength: 80, placeholder: (0, i18n_js_1.t)("Название государства") })),
                     this.flagPicker(),
                     react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Стартовый капитал (f$)") }, this.input('balance', { required: true, type: 'number', min: 0, max: B.MAX, step: 1 })),
@@ -2653,24 +2471,15 @@ class App extends react_1.default.Component {
                     react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Сумма (f$)") }, this.input('amount', { required: true, type: 'number', min: 1, max: B.MAX, step: 1 })),
                     react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Причина операции") }, this.input('purpose', { required: true, maxLength: 240, placeholder: (0, i18n_js_1.t)("Причина эмиссии или списания") }))), (d, id) => B.adjust(d, id, { ...f, id: a.id }), (0, i18n_js_1.t)("Баланс обновлён."))];
             case 'password': return [(0, i18n_js_1.t)("Смена пароля"), react_1.default.createElement("form", { onSubmit: async (e) => { e.preventDefault(); if (this.state.busy)
-                        return; this.setState({ busy: true }); try {
-                        const c = await B.makeCredential(f.password);
-                        this.act((d, id) => B.resetPassword(d, id, a.id, c), (0, i18n_js_1.t)("Пароль изменён."));
-                    }
-                    catch (err) {
-                        this.notify(err.message, true);
-                    }
-                    finally {
-                        this.setState({ busy: false });
-                    } } },
+                        return; await this.act((d, id) => B.resetPassword(d, id, a.id, f.password), (0, i18n_js_1.t)("Пароль изменён.")); } },
                     info((0, i18n_js_1.t)("Счёт"), a.country),
-                    react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Новый пароль") }, this.input('password', { required: true, minLength: 4, maxLength: 128, type: 'password', autoComplete: 'new-password' })),
+                    react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Новый пароль") }, this.input('password', { required: true, minLength: 12, maxLength: 72, type: 'password', autoComplete: 'new-password' })),
                     react_1.default.createElement("div", { className: "modal-actions" },
                         react_1.default.createElement(Button, { type: "button", kind: "secondary", onClick: this.close }, (0, i18n_js_1.t)("Отмена")),
                         react_1.default.createElement(Button, { disabled: this.state.busy }, (0, i18n_js_1.t)("Сохранить пароль"))))];
             case 'freeze': return [a.frozen ? (0, i18n_js_1.t)("Разморозить счёт") : (0, i18n_js_1.t)("Заморозить счёт"), confirm(react_1.default.createElement(react_1.default.Fragment, null,
                     info((0, i18n_js_1.t)("Государство"), a.country),
-                    react_1.default.createElement("p", { className: "muted" }, a.frozen ? (0, i18n_js_1.t)("Государство снова сможет совершать операции.") : (0, i18n_js_1.t)("Переводы, получение средств и новые действия на бирже будут заблокированы."))), (d, id) => B.freeze(d, id, a.id), a.frozen ? (0, i18n_js_1.t)("Счёт разморожен.") : (0, i18n_js_1.t)("Счёт заморожен."))];
+                    react_1.default.createElement("p", { className: "muted" }, a.frozen ? (0, i18n_js_1.t)("Государство снова сможет совершать операции.") : (0, i18n_js_1.t)("Переводы, получение средств и новые действия на бирже будут заблокированы."))), (d, id) => B.freeze(d, id, a.id, !a.frozen), a.frozen ? (0, i18n_js_1.t)("Счёт разморожен.") : (0, i18n_js_1.t)("Счёт заморожен."))];
             case 'createPost': return [(0, i18n_js_1.t)("Новая публикация"), form(react_1.default.createElement(react_1.default.Fragment, null,
                     react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Категория") }, this.select('category', Object.entries(B.categories).map(([v, n]) => react_1.default.createElement("option", { key: v, value: v }, (0, i18n_js_1.t)(n))))),
                     react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Кто платит?") }, this.select('direction', [react_1.default.createElement("option", { key: "r", value: "receive" }, (0, i18n_js_1.t)("Мне платит другая страна")), react_1.default.createElement("option", { key: "p", value: "pay" }, (0, i18n_js_1.t)("Я плачу другой стране"))])),
@@ -2679,7 +2488,7 @@ class App extends react_1.default.Component {
                     react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Тип цены") }, this.select('priceType', [react_1.default.createElement("option", { key: "f", value: "fixed" }, (0, i18n_js_1.t)("Фиксированная")), react_1.default.createElement("option", { key: "n", value: "negotiable" }, (0, i18n_js_1.t)("Договорная"))])),
                     f.priceType === 'fixed' && react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Цена (f$)") }, this.input('price', { required: true, type: 'number', min: 1, max: B.MAX, step: 1 })),
                     react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Фото (необязательно)"), hint: (0, i18n_js_1.t)("JPG, PNG, WebP · до 10 МБ; фото сжимается") },
-                        react_1.default.createElement("input", { type: "file", accept: "image/jpeg,image/png,image/webp", onChange: e => this.postImage(e.target.files?.[0]) })),
+                        react_1.default.createElement("input", { type: "file", accept: "image/jpeg,image/png,image/webp", disabled: this.state.busy || this.state.flagLoading, onChange: e => this.postImage(e.target.files?.[0]) })),
                     f.image && react_1.default.createElement(react_1.default.Fragment, null,
                         react_1.default.createElement("img", { className: "social-image", src: f.image, alt: (0, i18n_js_1.t)("Предпросмотр") }),
                         react_1.default.createElement(Button, { type: "button", kind: "secondary", onClick: () => this.field('image', '') }, (0, i18n_js_1.t)("Убрать фото")))), (d, id) => B.createPost(d, id, f), (0, i18n_js_1.t)("Публикация создана."), (0, i18n_js_1.t)("Опубликовать"))];
@@ -2690,7 +2499,7 @@ class App extends react_1.default.Component {
                         info((0, i18n_js_1.t)("Публикация"), post.title),
                         post.priceType === 'fixed' ? info((0, i18n_js_1.t)("Цена"), B.fmt(post.price)) : react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Предлагаемая цена (f$)") }, this.input('amount', { required: true, type: 'number', min: 1, max: B.MAX, step: 1 })),
                         react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Сообщение (необязательно)") }, this.area('message', { maxLength: 500, rows: 3, placeholder: (0, i18n_js_1.t)("Условия или комментарий") })),
-                        react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Деньги не списываются до подтверждения оплаты."))), (d, id) => counter ? B.counterOffer(d, id, post.id, m.offerId, f.amount, f.message) : B.sendOffer(d, id, post.id, f.amount, f.message), (0, i18n_js_1.t)("Предложение отправлено."), (0, i18n_js_1.t)("Отправить"))];
+                        react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Деньги не списываются до подтверждения оплаты."))), (d, id) => counter ? B.counterOffer(d, id, post.id, m.offerId, f.amount, f.message, m.expectedOffer) : B.sendOffer(d, id, post.id, f.amount, f.message), (0, i18n_js_1.t)("Предложение отправлено."), (0, i18n_js_1.t)("Отправить"))];
             }
             case 'postOffers': {
                 const offers = post.offers.filter(o => post.owner === me.id || o.other === me.id), can = !this.isAdmin && !me.frozen;
@@ -2721,7 +2530,7 @@ class App extends react_1.default.Component {
                 return [(0, i18n_js_1.t)("Согласовать сделку"), confirm(react_1.default.createElement(react_1.default.Fragment, null,
                         info((0, i18n_js_1.t)("Публикация"), post.title),
                         info((0, i18n_js_1.t)("Сумма"), B.fmt(o.amount)),
-                        react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Остальные предложения будут закрыты. Плательщик сможет оплатить сделку отдельно."))), (d, id) => B.acceptOffer(d, id, post.id, o.id), (0, i18n_js_1.t)("Сделка согласована."), (0, i18n_js_1.t)("Принять"))];
+                        react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Остальные предложения будут закрыты. Плательщик сможет оплатить сделку отдельно."))), (d, id) => B.acceptOffer(d, id, post.id, o.id, m.expectedOffer), (0, i18n_js_1.t)("Сделка согласована."), (0, i18n_js_1.t)("Принять"))];
             }
             case 'buyPost':
             case 'payPost': {
@@ -2730,7 +2539,7 @@ class App extends react_1.default.Component {
                         info((0, i18n_js_1.t)("Публикация"), post.title),
                         info((0, i18n_js_1.t)("Сумма"), B.fmt(direct ? post.price : post.deal.amount)),
                         info((0, i18n_js_1.t)("Получатель"), B.country(db, direct ? post.owner : post.deal.payee)),
-                        react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Средства будут переведены и записаны в общий реестр."))), (d, id) => direct ? B.buyPost(d, id, post.id) : B.payPost(d, id, post.id), (0, i18n_js_1.t)("Сделка оплачена."), (0, i18n_js_1.t)("Оплатить"))];
+                        react_1.default.createElement("p", { className: "muted" }, (0, i18n_js_1.t)("Средства будут переведены и записаны в общий реестр."))), (d, id) => direct ? B.buyPost(d, id, post.id, m.expectedAmount) : B.payPost(d, id, post.id, m.expectedAmount), (0, i18n_js_1.t)("Сделка оплачена."), (0, i18n_js_1.t)("Оплатить"))];
             }
             case 'closePost': return [(0, i18n_js_1.t)("Закрыть публикацию"), confirm(react_1.default.createElement(react_1.default.Fragment, null,
                     info((0, i18n_js_1.t)("Публикация"), post.title),
@@ -2744,10 +2553,10 @@ class App extends react_1.default.Component {
                             react_1.default.createElement("small", { className: "muted" }, B.when(c.time))),
                         react_1.default.createElement("p", null, c.text),
                         this.isAdmin && react_1.default.createElement(Button, { kind: "danger", onClick: () => this.act((d, id) => B.deleteComment(d, id, post.id, c.id), (0, i18n_js_1.t)("Комментарий удалён."), false) }, (0, i18n_js_1.t)("Удалить")))) : react_1.default.createElement(Empty, { title: (0, i18n_js_1.t)("Нет комментариев"), description: (0, i18n_js_1.t)("Обсудите объявление первым.") }),
-                    !this.isAdmin && !me.frozen && post.status !== 'cancelled' && react_1.default.createElement("form", { onSubmit: e => { e.preventDefault(); if (this.act((d, id) => B.addComment(d, id, post.id, f.message), (0, i18n_js_1.t)("Комментарий опубликован."), false))
+                    !this.isAdmin && !me.frozen && post.status !== 'cancelled' && react_1.default.createElement("form", { onSubmit: async (e) => { e.preventDefault(); if (await this.act((d, id) => B.addComment(d, id, post.id, f.message), (0, i18n_js_1.t)("Комментарий опубликован."), false))
                             this.field('message', ''); } },
                         react_1.default.createElement(Field, { label: (0, i18n_js_1.t)("Ваш комментарий") }, this.area('message', { required: true, maxLength: 500, rows: 3 })),
-                        react_1.default.createElement(Button, null, (0, i18n_js_1.t)("Отправить"))),
+                        react_1.default.createElement(Button, { disabled: this.state.busy || !!this.state.cloudError }, (0, i18n_js_1.t)("Отправить"))),
                     react_1.default.createElement("div", { className: "modal-actions" },
                         react_1.default.createElement(Button, { kind: "secondary", onClick: this.close }, (0, i18n_js_1.t)("Закрыть"))))];
             default: return [(0, i18n_js_1.t)("Операция"), null];
@@ -2774,8 +2583,8 @@ class App extends react_1.default.Component {
                 react_1.default.createElement("div", { className: "network" },
                     react_1.default.createElement("span", { className: "live-dot" }),
                     react_1.default.createElement("div", null,
-                        react_1.default.createElement("strong", null, "FCB Local Network"),
-                        react_1.default.createElement("small", null, (0, i18n_js_1.t)("Локальное хранилище")))),
+                        react_1.default.createElement("strong", null, "FCB Cloud \u00B7 Beta 1"),
+                        react_1.default.createElement("small", null, (0, i18n_js_1.t)("Облачная база данных")))),
                 react_1.default.createElement("div", { className: "profile" },
                     react_1.default.createElement(Avatar, { account: me }),
                     react_1.default.createElement("div", null,
@@ -2798,7 +2607,7 @@ class App extends react_1.default.Component {
                     this.languageSwitch(),
                     react_1.default.createElement("span", { className: "system-status" },
                         react_1.default.createElement("span", { className: "live-dot" }),
-                        " LOCAL MODE"),
+                        " CLOUD MODE"),
                     react_1.default.createElement("span", { className: "header-currency" },
                         "f$ ",
                         react_1.default.createElement("small", null, "FlatWorld Dollar")),
@@ -2817,7 +2626,15 @@ class App extends react_1.default.Component {
                     react_1.default.createElement("div", { className: "page-date" },
                         react_1.default.createElement(lucide_react_1.Clock, { size: 16 }),
                         new Intl.DateTimeFormat((0, i18n_js_1.locale)(), { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date()))),
-                tab === 'dashboard' ? this.dashboard() : tab === 'ledger' ? this.ledger() : tab === 'market' ? this.market() : tab === 'messages' ? this.messagesPage() : tab === 'notifications' ? this.notificationsPage() : tab === 'ranking' ? this.ranking() : tab === 'investments' && !this.isAdmin ? this.investments() : tab === 'countries' || tab === 'myProfile' ? this.countryPage(tab) : this.admin(),
+                react_1.default.createElement("div", { className: "notice", style: { marginBottom: 16 } },
+                    (0, i18n_js_1.t)("Beta 1: проверка перед официальным запуском."),
+                    " ",
+                    react_1.default.createElement("button", { className: "btn secondary", disabled: s.busy, onClick: this.refreshCloud }, (0, i18n_js_1.t)("Обновить"))),
+                s.cloudError && react_1.default.createElement("div", { className: "notice danger" },
+                    (0, i18n_js_1.t)("Связь с сервером не подтверждена. Операции временно заблокированы."),
+                    " \u00B7 ",
+                    errorText[s.cloudError] ? (0, i18n_js_1.t)(errorText[s.cloudError]) : s.cloudError),
+                tab === 'dashboard' ? this.dashboard() : tab === 'ledger' ? this.ledger() : tab === 'messages' ? this.messagesPage() : tab === 'notifications' ? this.notificationsPage() : tab === 'ranking' ? this.ranking() : tab === 'market' ? this.market() : tab === 'investments' && !this.isAdmin ? this.investments() : tab === 'countries' || tab === 'myProfile' ? this.countryPage(tab) : this.admin(),
                 react_1.default.createElement("footer", null,
                     react_1.default.createElement("span", null, "\u00A9 FCB \u00B7 FlatWorld Central Bank"),
                     react_1.default.createElement("span", null, (0, i18n_js_1.t)("Независимая игровая финансовая система"))))),
